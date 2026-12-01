@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-01T00:33",
+"date": "2026-12-01T03:51",
 "seaoLus": 417,
 "retenus": 419,
 "nouveaux": 0,
@@ -72789,7 +72789,38 @@
 }
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-25"
+"fermeLe": "2026-11-25",
+"fourchette": "736 000 $ à 6 943 899 $",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-25T12:00",
+"soumissions": [
+{
+"nom": "XO Construction Inc.",
+"montant": 1548000.0
+},
+{
+"nom": "Romcobat Batiments Inc",
+"montant": 1574318.0
+},
+{
+"nom": "Construction Richelieu",
+"montant": 1653000.0
+},
+{
+"nom": "9496-1687 Québec inc.",
+"montant": 1743666.0
+},
+{
+"nom": "SETCO INC.",
+"montant": 1798898.0
+},
+{
+"nom": "MAÇONNERIE RAINVILLE & FRÈRES INC.",
+"montant": 1997174.0
+}
+]
+}
 },
 {
 "id": "1b959290-83ff-4f6d-be3a-a8a481469f5e",
@@ -73773,7 +73804,29 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-25"
+"fermeLe": "2026-11-25",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-27T15:23",
+"soumissions": [
+{
+"nom": "A.G.S. ENTREPRENEUR GÉNÉRAL INC.",
+"montant": 137960.88
+},
+{
+"nom": "CANMAX CONSTRUCTION INC.",
+"montant": 214727.31
+},
+{
+"nom": "Les Industries DG Inc.",
+"montant": 252007.95
+},
+{
+"nom": "CONSTRUCTION PIERRE LALANDE INC.",
+"montant": 255777.0
+}
+]
+}
 },
 {
 "id": "f7f553fd-5ecc-4f4d-818a-2132b7e4176c",
@@ -77791,7 +77844,38 @@
 }
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-30"
+"fermeLe": "2026-11-30",
+"fourchette": null,
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-30T10:50",
+"soumissions": [
+{
+"nom": "GNR Corbus inc",
+"montant": 2993000.0
+},
+{
+"nom": "CONSTRUCTIONS GUY SÉBAS INC.",
+"montant": 3147000.0
+},
+{
+"nom": "GROUPE PLOMBACTION INC.",
+"montant": 3190500.0
+},
+{
+"nom": "ENTREPRENEURS EN MÉCANIQUE A.J.R. INC.",
+"montant": 3260760.0
+},
+{
+"nom": "LE GROUPE CENTCO INC.",
+"montant": 3494000.0
+},
+{
+"nom": "Ventilation MFC",
+"montant": 3973450.0
+}
+]
+}
 },
 {
 "id": "cbce38de-bd5f-4bd4-a135-b7cd2c360ae1",
