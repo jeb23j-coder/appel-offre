@@ -36106,7 +36106,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "Le projet consiste à réaménager un espace vacant au 12e étage pour créer deux nouvelles salles de classe séparées par un mur amovible, ainsi que la création d'un nouveau corridor. La durée prévue du contrat est de 3 mois pour un montant estimé à 329 445,14 $.",
+"pointsAttention": [
+"Visite des lieux non obligatoire"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un aménagement de bâtiment qui pourrait nécessiter des travaux de maçonnerie ou de menuiserie (murs, cloisons), mais le cœur semble être l'aménagement intérieur et les systèmes (ventilation), ce qui rend la pertinence moyenne.",
+"version": 3
+}
 },
 {
 "id": "1739819d-c766-41fd-8f87-0055337635ca",
@@ -36166,7 +36178,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel de qualification concerne la conception et la construction progressive de la Paroi étanche d'une digue 1 pour Hydro-Québec. Il s'agit d'une phase de développement de l'ingénierie collaborative.",
+"pointsAttention": [
+"délai de 12 mois"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Bien que le projet soit de grande envergure, l'avis se concentre sur la conception et l'ingénierie, et non directement sur l'exécution de la maçonnerie ou de la charpenterie.",
+"version": 3
+}
 },
 {
 "id": "b225990b-dd50-44cd-854b-b21cb717660c",
@@ -36240,7 +36264,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement de cuves et l'aménagement de conciergeries dans 12 écoles (28 cuves).",
+"pointsAttention": [
+"aucune"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet n'a aucun lien avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "e390e199-3854-4745-82ce-da3f8816bef9",
@@ -36314,7 +36350,19 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Le projet consiste à effectuer des travaux de réparation sur le réseau de drainage afin de prévenir les risques de fuite et d'assurer l'intégrité des installations et la biosécurité du bâtiment.",
+"pointsAttention": [
+"non"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet concerne le drainage et non les métiers de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "d7896730-a58a-4c7e-8744-02c3fbe8e01d",
@@ -36399,7 +36447,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la fourniture et l'installation d'équipements de jeux extérieurs pour un pavillon d'école primaire. Le montant estimé est de 85 000 $ pour un projet prévu sur trois mois.",
+"pointsAttention": [
+"délai court (3 mois)"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat n'a aucun lien avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "3e19b313-b1f6-40d6-a7c4-7339ef5a10bb",
@@ -36476,7 +36536,19 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux de système intérieur pour la rénovation d'un théâtre, incluant les plafonds, les fonds de clouage, les soufflages et les finis. La construction du plancher de scène est exclue de la soumission.",
+"pointsAttention": [
+"non précisé"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne des travaux de finition intérieure (plafonds, cloisons sèches) qui ne correspondent pas au cœur de métier de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "4c2e6a3e-aeca-4cb1-9fc2-234ecf0ad96b",
@@ -36571,7 +36643,20 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 60,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne la réfection de l'enveloppe extérieure d'une école et l'ajout de ventilation. Le montant estimé est de 3 500 000 $ et la durée prévue est de 18 mois.",
+"pointsAttention": [
+"Visite obligatoire le 7 décembre 2026 à 13 h.",
+"Durée de projet prévue de 18 mois."
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le projet implique la réfection de l'enveloppe extérieure, ce qui touche à la maçonnerie et potentiellement à la charpenterie/menuiserie, et il est pertinent pour l'entreprise.",
+"version": 3
+}
 },
 {
 "id": "012798df-91c2-422b-aa09-86850d90b3c7",
@@ -36654,7 +36739,19 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Cet appel d'offres concerne la sollicitation de services d'entrepreneurs spécialisés en plomberie pour des travaux dans les bâtiments du Centre de services scolaire de Montréal. Le contrat est estimé à 4 700 000 $ sur une durée prévue de 12 mois.",
+"pointsAttention": [
+"Contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres concerne exclusivement les travaux de plomberie et n'a aucun lien avec les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "469e49cf-65bb-4652-80cc-b6480c4b7ca7",
@@ -36718,7 +36815,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la démolition de la rampe d'accès de la chaufferie du CH Sacré Coeur. Les travaux sont prévus pour une durée de 16 semaines, débutant le 1er mai 2027.",
+"pointsAttention": [
+"Visite non obligatoire le 8 décembre 2026 à 11h00."
+],
+"recommandation": "No-go",
+"mode": "Sous-traitance",
+"raison": "Le contrat concerne la démolition et n'implique ni maçonnerie ni charpenterie/menuiserie comme travail principal.",
+"version": 3
+}
 },
 {
 "id": "b3f02e8a-508f-4024-8040-35d4963735c8",
@@ -36783,7 +36892,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux d'entretien, réparation et installation de plomberie et de tuyauterie dans les établissements d'un Centre de services scolaire. Le contrat est valide pour une période d'un an.",
+"pointsAttention": [
+"Contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Ce contrat concerne la plomberie et la tuyauterie, ce qui est hors du domaine de la maçonnerie, de la charpenterie et de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "c743f508-b3ef-4841-9e2b-0b3a31aa30cd",
@@ -36866,7 +36987,19 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la réfection de l'ascenseur principal au Centre d'hébergement Laflèche, incluant des travaux électriques. La durée prévue est de 13 mois pour un montant estimé de 700 000 $.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne la réparation d'un ascenseur et des travaux électriques, ce qui n'est pas dans le cœur de métier de la maçonnerie/charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "1a44f884-6583-4a91-9138-bbe364d084c2",
@@ -36950,7 +37083,19 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 20,
+"type": "Hors sujet",
+"resume": "Le projet concerne la réfection des bassins, le remplacement de l'isolation, la réfection du système d'étanchéité et le remplacement de la membrane de toiture d'un édifice scolaire. Il prévoit également l'installation d'une nouvelle échelle d'accès.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet est centré sur la toiture et l'étanchéité, ce qui n'est pas le cœur de métier de la maçonnerie ou de la charpenterie-menuiserie.",
+"version": 3
+}
 },
 {
 "id": "26645f20-e9bc-465f-b3bc-953812f7d50f",
@@ -37052,7 +37197,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 95,
+"type": "Maçonnerie",
+"resume": "Le projet consiste à changer les portes extérieures, les fenêtres et le revêtement de brique de la façade avant d'une école polyvalente. Cela inclut l'étanchéisation des murs extérieurs par le changement du revêtement de brique.",
+"pointsAttention": [
+"Délai de 10 mois"
+],
+"recommandation": "Go",
+"mode": "Soumission directe",
+"raison": "Le cœur du contrat concerne la réfection de la façade et le changement du revêtement de brique, ce qui correspond directement aux compétences de maçonnerie et de briquetage.",
+"version": 3
+}
 },
 {
 "id": "8a44ff2c-aec8-4344-88f2-2310117e09a5",
@@ -37126,7 +37283,19 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Le contrat concerne le remplacement du système de régulation automatique d'un édifice pour un système de chauffage, ventilation et climatisation (CVC). Il implique la fourniture, l'installation et la programmation de nouveaux contrôleurs et interfaces.",
+"pointsAttention": [
+"délai court (2 mois)"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne des travaux de CVC et de régulation, ce qui n'est pas dans le cœur de métier de la maçonnerie/brique ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "55baf239-bb60-46d6-8d11-203a65ca78ef",
@@ -37200,7 +37369,19 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement de la toiture et des appareils mécaniques sur le toit du Centre Strathearn à Montréal. La durée prévue du projet est de 8 mois.",
+"pointsAttention": [
+"Visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne la toiture et les appareils mécaniques, ce qui n'est pas le cœur de métier de la maçonnerie/charpenterie/menuiserie recherchée.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
