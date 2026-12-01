@@ -38668,7 +38668,29 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-26"
+"fermeLe": "2026-11-26",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-26T10:18",
+"soumissions": [
+{
+"nom": "L.K. INDUSTRIES INC.",
+"montant": 179159.79
+},
+{
+"nom": "BELLEMARE COUVERTURES LTÉE",
+"montant": 218446.75
+},
+{
+"nom": "J. Raymond et Fils Inc.",
+"montant": 248688.63
+},
+{
+"nom": "Construction NCP",
+"montant": 324229.5
+}
+]
+}
 },
 {
 "id": "bcf71d8a-461d-405d-8e56-c5117ea2958a",
@@ -40576,7 +40598,29 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-30"
+"fermeLe": "2026-11-30",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-30T10:38",
+"soumissions": [
+{
+"nom": "Construction Citadelle Inc.",
+"montant": 1096825.0
+},
+{
+"nom": "LES ENTREPRISES QUÉBECHAB LTÉE",
+"montant": 1184000.0
+},
+{
+"nom": "MENUISERIE D. POULIOT INC.",
+"montant": 1239000.0
+},
+{
+"nom": "Constructions Envergure Inc.",
+"montant": 1252000.0
+}
+]
+}
 },
 {
 "id": "eec71020-fb0d-4492-b277-f2ea5a868511",
@@ -40742,7 +40786,53 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-30"
+"fermeLe": "2026-11-30",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-30T15:22",
+"soumissions": [
+{
+"nom": "LES TERRASSEMENTS MARCEL ET FILS 2024 INC.",
+"montant": 73087.31
+},
+{
+"nom": "PAYSAGISTE RIVE-SUD LTÉE",
+"montant": 86030.04
+},
+{
+"nom": "ORANGE PAYSAGEMENT INC.",
+"montant": 108936.51
+},
+{
+"nom": "MARC-ANDRÉ PAYSAGISTE INC.",
+"montant": 114960.28
+},
+{
+"nom": "7574479 CANADA INC.",
+"montant": 140984.64
+},
+{
+"nom": "PAYSAGES CHARBONNEAU INC.",
+"montant": 151456.57
+},
+{
+"nom": "PÉPINIÈRE JARDIN 2000 INC.",
+"montant": 160332.64
+},
+{
+"nom": "CONCEPTION PLHP INC.",
+"montant": 167500.94
+},
+{
+"nom": "Les entretiens de pelouse Eco-Verdure inc.",
+"montant": 178852.07
+},
+{
+"nom": "RELLOCON INC.",
+"montant": 236526.57
+}
+]
+}
 },
 {
 "id": "aa9460e6-4876-412d-8800-3113658548d9",
@@ -41194,5 +41284,198 @@
 },
 "fermeArchive": true,
 "fermeLe": "2026-11-30"
+},
+{
+"id": "dcdee981-8c8d-430e-9d36-d269a12fd217",
+"numero": "1",
+"titre": "Projet de reconstruction du refuge Magoshan",
+"organisme": "Camp familial St-Urbain",
+"regions": [
+"Lanaudière"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "4",
+"surDemande": true,
+"fermeture": "2026-11-30T23:45",
+"publie": "2026-10-28T12:10",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "DESCRIPTION DU PROJET:\nLE REFUGE MAGOSHAN, DU CAMP FAMILIAL ST-URBAIN, ACCUEILLE DES JEUNES DE\nFAMILLES DÉFAVORISÉS, DEPUIS SA CONSTRUCTION EN 1929. LA CONCEPTION\nMÊME DU REFUGE AVEC SES DESSINS ET ÉCRITURES GRAVÉS SUR SES MURS EST\nIMPORTANTE DANS L'HISTOIRE DU CAMP FAMILIAL ST-URBAIN, CAR ELLE TÉMOIGNE\nDU TEMPS PASSÉ À ABRITER DES JEUNES.\nMALGRÉ SA VALEUR INESTIMABLE, LE REFUGE MONTRENT DE NOMBREUX SIGNES\nDE VIEILLISSEMENT ET DE DÉGRADATION QUI REQUIERENT D'ÊTRE ADRESSÉS.\nCONSIDÉRANT CELA, LE CAMP A DÉTERMINÉ QUE LA MEILLEURE OPTION ÉTAIT DE\nDÉMOLIR LE REFUGE ACTUEL ET D'EN RECONSTRUIRE UN NOUVEAU, AU MÊME\nENDROIT. DE PLUS, POUR RÉPONDRE AUX BESOINS GRANDISSANTS DU CAMP, LE\nNOUVEAU REFUGE DOIT OFFRIR PLUS D'ESPACE.\nLE REFUGE EXISTANT SERA DÉMOLI AVEC PRÉCAUTION AFIN DE RÉCUPÉRER DES\nÉLÉMENTS CARACTÉRISTIQUES ET DE LES INTÉGRER AU NOUVEAU REFUGE. DES\nFRAGMENTS DE BOIS GRAVÉS D'ÉCRITURE ET DE DESSINS SERONT INCORPORÉS À\nLA NOUVELLE CONSTRUCTION. LA MATÉRIALITÉ ET LE PROFIL DU BÂTIMENT\nEXISTANT SERONT REPRIS DANS LA NOUVELLE PROPOSITION. LE REVÊTEMENT DE\nTOITURE SERA EN ACIER FINI NATUREL \"GALVALUME\" & LE REVÊTEMENT MURAL\nEXTÉRIEUR SERA EN PIN DE STYLE \"BOIS ROND\". CERTAINS ÉLÉMENTS SERONT\nCORRIGÉS, COMME PAR EXEMPLE L'ANGLE DE LA PENTE DU TOIT QUI NE PERMET\nPAS ACTUELLEMENT L'ÉVACUATION DE LA NEIGE.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=dcdee981-8c8d-430e-9d36-d269a12fd217",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2026-11-30 Au plus tard 23:45 Heure légale du Québec",
+"adresseDepot": null,
+"ouverture": null,
+"adresseOuverture": null
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-10-28T13:00",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"reconstruction"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"reconstruction",
+"abri",
+"bois",
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"reconstruction",
+"abri",
+"bois",
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"abri",
+"bois",
+"bâtiment",
+"reconstruction"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 80,
+"type": "Maçonnerie",
+"resume": "Le projet consiste à démolir et reconstruire un refuge existant datant de 1929. La reconstruction implique la reprise de la matérialité et du profil du bâtiment existant, avec un revêtement mural extérieur en pin de style \"bois rond\".",
+"pointsAttention": [
+"Contrat sur demande"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le projet implique une reconstruction majeure où la maçonnerie (revêtement mural) et potentiellement la charpente/menuiserie (structure, toiture) sont centrales.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-01"
+},
+{
+"id": "c6412d96-c3b8-420e-b9e4-61d49e3105cc",
+"numero": "PS26-0739P",
+"titre": "Travaux de dépannage 24hrs/7jrs pour les alarmes surveillées",
+"organisme": "Commission Scolaire English-Montreal",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": 1134000,
+"dureeMois": "12",
+"surDemande": true,
+"fermeture": "2026-12-01T00:00",
+"publie": "2026-11-11T15:14",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72101500 - Services de maintenance et de réparation des bâtiments",
+"72151500 - Installations électriques",
+"72151705 - Maintenance d’équipement de systèmes de sécurité électronique ou de surveillance"
+],
+"description": "La CSEM requiert les services d’un (1) entrepreneur pour des services ponctuels de dépannage pour des alarmes reçues et signaux surveillés pour tous ses bâtiments, notamment les systèmes électriques, alarmes de surveillance de tension, systèmes d’alarmes incendie, système de gicleurs, système d’alarme antivol, système de détection de gaz, système de contrôle CVCA, alarmes de chaudières, alarmes de contrôle de pompes, commandes et alarmes de commutateur de transfert de générateur et horloges mères.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=c6412d96-c3b8-420e-b9e4-61d49e3105cc",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-01 Au plus tard 00:00 Heure légale du Québec",
+"adresseDepot": "6000, avenue Fielding Montréal QC CAN H3X1T4",
+"ouverture": "2026-12-01 14:30 Heure légale du Québec",
+"adresseOuverture": "6000, avenue Fielding Montréal QC CAN H3X1T4"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables."
+],
+"vuLe": "2026-11-11T16:44",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne des services de dépannage 24/7 pour divers systèmes d'alarmes et de sécurité dans les bâtiments de la Commission Scolaire English-Montreal.",
+"pointsAttention": [
+"Contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres concerne des services de maintenance et de dépannage de systèmes de sécurité, ce qui n'est pas dans le domaine de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-01"
 }
 ]
