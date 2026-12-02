@@ -37052,7 +37052,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la modernisation d'un ascenseur et les travaux connexes à l'école le Tremplin. La durée prévue est de 12 mois pour un montant estimé de 400 000 $.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne la modernisation d'un ascenseur et non les métiers de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "d6881f99-e26e-48b7-8038-ad91fc032ffc",
@@ -37131,7 +37143,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la rénovation des finis intérieurs (plafonds, planchers, mobiliers, éclairage, alarmes incendie) de l'école Chanoine-Joseph-Théorêt. La durée prévue est de 7 mois pour un montant estimé de 1 928 268 $.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne exclusivement des travaux de finition intérieure et n'inclut ni maçonnerie ni charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "65677fb1-865b-4474-9110-d56ee831811b",
@@ -37223,7 +37247,19 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "Le contrat concerne la réfection de la toiture et des travaux d'enveloppe d'un bâtiment résidentiel à Montréal. Les travaux incluent le remplacement de la couverture, des équipements mécaniques, des garde-corps de balcon, des portes extérieures et fenêtres, ainsi que la porte de garage.",
+"pointsAttention": [
+"délai court (6 mois)"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le contrat touche à des éléments de menuiserie (portes, fenêtres) et d'enveloppe, mais le cœur n'est pas la maçonnerie ou la charpenterie principale.",
+"version": 3
+}
 },
 {
 "id": "89989f70-c560-4557-a637-277e7473add8",
@@ -37299,7 +37335,19 @@
 "pierre"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la fourniture, la livraison et l'installation de nouveaux équipements de jeux pour le parc Jean Béliveau. Le contrat est prévu pour une durée de 12 mois.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat ne concerne pas les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
