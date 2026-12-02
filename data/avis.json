@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-02T03:32",
+"date": "2026-12-02T07:54",
 "seaoLus": 416,
 "retenus": 418,
-"nouveaux": 14,
+"nouveaux": 0,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -35960,7 +35960,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Bâtiment (nos métiers en partie)",
@@ -36034,7 +36034,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -36108,7 +36108,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -36193,7 +36193,7 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 10,
 "type": "Hors sujet",
@@ -36270,7 +36270,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -36357,7 +36357,7 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 10,
 "type": "Hors sujet",
@@ -36453,7 +36453,7 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 60,
 "type": "Maçonnerie",
@@ -36529,7 +36529,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -36614,7 +36614,7 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Bâtiment (nos métiers en partie)",
@@ -36698,7 +36698,7 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -36794,7 +36794,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 20,
 "type": "Hors sujet",
@@ -36885,7 +36885,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Hors sujet",
@@ -36972,7 +36972,7 @@
 "agrandissement"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Bâtiment (nos métiers en partie)",
@@ -37052,7 +37052,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -73366,7 +73366,45 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-25"
+"fermeLe": "2026-11-25",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-26T13:10",
+"soumissions": [
+{
+"nom": "RA Léveillé Inc.",
+"montant": 984368.0
+},
+{
+"nom": "XO Construction Inc.",
+"montant": 1014475.0
+},
+{
+"nom": "CONSTRUCTION G.C.P. INC.",
+"montant": 1064793.25
+},
+{
+"nom": "GROUPE ERM INC.",
+"montant": 1076030.0
+},
+{
+"nom": "SETCO INC.",
+"montant": 1148000.0
+},
+{
+"nom": "ROLAND GRENIER CONSTRUCTION LIMITÉE",
+"montant": 1148215.0
+},
+{
+"nom": "Groupe Balex inc.",
+"montant": 1279600.0
+},
+{
+"nom": "9496-1687 Québec inc.",
+"montant": 1620590.0
+}
+]
+}
 },
 {
 "id": "8421595d-179a-4eb8-bb0a-da12a94a6ddb",
@@ -74885,7 +74923,25 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-26"
+"fermeLe": "2026-11-26",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-26T14:09",
+"soumissions": [
+{
+"nom": "Construction Ludec Inc.",
+"montant": 844090.11
+},
+{
+"nom": "3469051 CANADA INC.",
+"montant": 1400970.38
+},
+{
+"nom": "Construction MLSR inc.",
+"montant": 1675000.0
+}
+]
+}
 },
 {
 "id": "b5985bd7-164a-4d0a-9b46-4b4e0fdf3746",
@@ -75713,7 +75769,25 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-26"
+"fermeLe": "2026-11-26",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-26T11:36",
+"soumissions": [
+{
+"nom": "ARDEC CONSTRUCTION INC.",
+"montant": 562000.0
+},
+{
+"nom": "Xe Solutions inc.",
+"montant": 604620.0
+},
+{
+"nom": "9355-3139 Québec inc.",
+"montant": 624600.0
+}
+]
+}
 },
 {
 "id": "e19a1caa-818d-42ce-a31e-d578166caa52",
@@ -76139,7 +76213,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-26"
+"fermeLe": "2026-11-26",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-26T14:48",
+"soumissions": [
+{
+"nom": "Constructions M.J.D. inc.",
+"montant": 113789.61
+},
+{
+"nom": "CONSTRUCTION LOGITECH INC.",
+"montant": 124949.08
+},
+{
+"nom": "Construction Interlag",
+"montant": 128542.05
+},
+{
+"nom": "CONSTRUCTION PIERRE LALANDE INC.",
+"montant": 167777.0
+},
+{
+"nom": "GROUPE ERM INC.",
+"montant": 182465.33
+}
+]
+}
 },
 {
 "id": "9f67c835-a509-434c-a364-c522224b3049",
@@ -76389,7 +76489,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-26"
+"fermeLe": "2026-11-26",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-26T11:31",
+"soumissions": [
+{
+"nom": "3955788 CANADA INC.",
+"montant": 706250.0
+},
+{
+"nom": "Call Fred Inc ( Appelle Fred )",
+"montant": 720320.0
+},
+{
+"nom": "6739741 CANADA INC.",
+"montant": 882680.5
+},
+{
+"nom": "D.L.S. CONSTRUCTION INC.",
+"montant": 1011084.0
+},
+{
+"nom": "LALONDE CANTIN CONSTRUCTION & ASSOCIÉS CANADA INC.",
+"montant": 1091142.5
+}
+]
+}
 },
 {
 "id": "c0c1684a-b629-4a36-89a3-129fcc24dac0",
