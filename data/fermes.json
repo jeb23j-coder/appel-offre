@@ -38739,7 +38739,21 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-26"
+"fermeLe": "2026-11-26",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-26T11:19",
+"soumissions": [
+{
+"nom": "POINTCO INC.",
+"montant": 1257310.97
+},
+{
+"nom": "9042-5976 QUÉBEC INC.",
+"montant": 1439500.0
+}
+]
+}
 },
 {
 "id": "58c7de20-f897-4627-af3d-6b0ea1d1d61b",
@@ -39089,7 +39103,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-26"
+"fermeLe": "2026-11-26",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-30T14:59",
+"soumissions": [
+{
+"nom": "ENTREPRISE D'ÉLECTRICITÉ GIKAR INC.",
+"montant": 313791.0
+},
+{
+"nom": "ENTREPRISE D'ÉLECTRICITÉ SIROIS INC.",
+"montant": 325548.04
+},
+{
+"nom": "SHIPSHAW ÉLECTRIQUE (1990) LTÉE",
+"montant": 332135.43
+},
+{
+"nom": "Groupe Morin Construction",
+"montant": 335437.0
+},
+{
+"nom": "GESTICONFORT INC.",
+"montant": 371462.5
+}
+]
+}
 },
 {
 "id": "fc4236f0-a619-422c-a472-4b1b4760f888",
@@ -39163,7 +39203,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-26"
+"fermeLe": "2026-11-26",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-27T13:43",
+"soumissions": [
+{
+"nom": "Le Groupe ADE Montréal inc.",
+"montant": 115549.88
+},
+{
+"nom": "JMV ENVIRONNEMENT INC.",
+"montant": 120033.9
+},
+{
+"nom": "9363-9888 Québec Inc.",
+"montant": 122735.81
+},
+{
+"nom": "9083-0126 QUÉBEC INC.",
+"montant": 136101.66
+},
+{
+"nom": "Groupe construction mh",
+"montant": 215858.7
+}
+]
+}
 },
 {
 "id": "541dba66-0bee-4edf-be90-c377208a0836",
@@ -41922,7 +41988,25 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-02"
+"fermeLe": "2026-12-02",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-01T13:46",
+"soumissions": [
+{
+"nom": "LES COUVERTURES ST-LÉONARD INC.",
+"montant": 752500.0
+},
+{
+"nom": "COUVERTURE MONTRÉAL-NORD LTÉE",
+"montant": 960990.0
+},
+{
+"nom": "Toiture Perreault Inc.",
+"montant": 1140054.4
+}
+]
+}
 },
 {
 "id": "7efe5fbf-e64a-4ac5-a19c-206fd09985f8",
@@ -43103,6 +43187,94 @@
 "recommandation": "No-go",
 "mode": "Aucun",
 "raison": "Le contrat concerne la démolition et n'implique ni maçonnerie ni charpenterie/menuiserie comme travail principal.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-02"
+},
+{
+"id": "2a356b26-9a72-450a-a6e1-3802d3dd7daf",
+"numero": "20260205AO",
+"titre": "Remplacement de systèmes de cloche d'appel - Multi-sites",
+"organisme": "Santé Québec Nord-de-l'Île-de-Montréal – Universitaire",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Lettre de garantie irrévocable, 10%",
+"estimation": 212327.92,
+"dureeMois": "2",
+"surDemande": false,
+"fermeture": "2026-11-25T10:00",
+"publie": "2026-10-26T15:59",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "Titre de l’appel d’offres : Remplacement de systèmes de cloche d'appel - \nMulti-sites\nNuméro de l’appel d’offres : 20260205AO\nOrganisme public :\nSanté Québec Nord-de-l’Île-de-Montréal - Universitaire\n555, boulevard Gouin Ouest,\nMontréal (Québec) H3L 1K5\nDescription sommaire du projet :\nDans le cadre du renouvellement des\ninfrastructures de son parc immobilier, Santé Québec Nord-de-l’Île-de-Montréal-Universitaire\n(ci-après l’Établissement) entreprendra le remplacement de systèmes de cloche\nd’appel dans plusieurs de ses installations : Centre d'hébergement Notre-Dame-de-la-Merci, CHSLD de Saint-Laurent et CHSLD\nSaint-Joseph de la Providence.\nvisé par les travaux :\n · \n Centre d'hébergement Notre-Dame-de-la-Merci\n (3e étage – Ailes A et B)\n 555, Boul\n Gouin O.\n Montréal,\n (Québec)\n H3L 1K5\n · \n CHSLD de Saint-Laurent \n (R.D.C. –\n Ailes E et F)\n 1275,\n Boul. de la Côte-Vertu\n Saint-Laurent,\n (Québec)\n H4L 4V2\n · \n CHSLD Saint-Joseph de la Providence \n (1er et 2e\n étage)\n 11844,\n avenue du Bois-de-Boulogne\n Montréal,\n (Québec)\n H3M 2X7\nDélai de réalisation des travaux : Du 04 janvier 2026 ou la date la\nplus proche au plus tard deux (02) mois après le début des travaux.\nQuestion et clarification:\nLes SOUMISSIONNAIRES qui désirent recevoir de l’information ou des\nprécisions sur cet appel d’offres doivent le faire par écrit (courriel) en\ncommuniquant avec la personne de contact indiqué dans cet appel d'offres et en\nprenant soin de mentionner le titre et le numéro de l’appel d’offres (Remplacement de systèmes de cloches d’appel\n– Multi-sites - 20260205AO). L’organisme public peut, à la condition qu’il\nen fasse mention dans les documents d’AOP, se réserver la possibilité de ne pas\nconsidérer une demande de précision qui n’entraîne pas de modification aux\ndocuments d’appel d’offres formulée par un fournisseur si cette demande lui est\ntransmise 5 jours ouvrables ou moins avant la date et l’heure limites\nfixées pour la réception des soumissions.\nVisite des lieux :\nUne visite des lieux est prévue\nen date du 17 novembre 2026 à Une visite des lieux non\nobligatoire est prévue le 17 novembre 2026 à 8:00. Le point de\nrassemblement pour cette visite pour le Site #1, est fixé au 555 Boul\nGouin O, Centre d'hébergement Notre-Dame-de-la-Merci, en la ville\nde Montréal, province de Québec, H3L 1K5.\nUne visite des lieux non obligatoire\nest prévue le 17 novembre 2026 à 9:30. Le point de rassemblement\npour cette visite pour le Site #3, est fixé au 11844, avenue du\nBois-de-Boulogne, CHSLD Saint-Joseph-de-la-Providence, en la ville\nde Montréal, province de Québec, H3M 2X7.\n Une visite des lieux non obligatoire\nest prévue le 17 novembre 2026 à 11:00. Le point de\nrassemblement pour cette visite pour le Site #2, est fixé au 1275,\nBoulevard de la Côte-Vertu, CHSLD de Saint-Laurent, en la ville\nde Montréal, province de Québec, H4L 4V2.\nLes SOUMISSIONNAIRES sont conviés à participer à la visite des lieux\nofferte par l’ORGANISME PUBLIC. La visite n'est pas obligatoire mais le fait de",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=2a356b26-9a72-450a-a6e1-3802d3dd7daf",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-11-25 Au plus tard 10:00 Heure légale du Québec",
+"adresseDepot": "7070 Boul. Perras Montréal QC CAN H1E1A4",
+"ouverture": "2026-11-25 10:15 Heure légale du Québec",
+"adresseOuverture": "7070 Boul. Perras Montréal QC CAN H1E1A4"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-10-26T16:18",
+"source": "SEAO",
+"visiteObligatoire": true,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"bois"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"bois"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bois"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement des systèmes de cloche d'appel dans plusieurs installations de Santé Québec Nord-de-l'Île-de-Montréal-Universitaire. Les travaux sont prévus sur trois sites différents.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Ce contrat n'a aucun lien avec les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
 "version": 3
 },
 "fermeArchive": true,
