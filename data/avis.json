@@ -35960,7 +35960,20 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne la construction complète d'une nouvelle école primaire. Le projet inclut les travaux de préparation du site, les fondations, la structure, l'enveloppe du bâtiment, les systèmes mécaniques et électriques, ainsi que les aménagements intérieurs et extérieurs.",
+"pointsAttention": [
+"Délai de 36 mois",
+"Montant estimé élevé (25,9 M$)"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un bâtiment majeur où la maçonnerie et la charpenterie seront probablement des lots importants, mais le titre général est la construction complète, nécessitant une vérification de la répartition des lots.",
+"version": 3
+}
 },
 {
 "id": "a9bc2839-997d-4a01-aba6-16237637cd19",
@@ -36021,7 +36034,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'avis concerne une séance d'information et une visite du site pour un projet de rénovation du Pavillon Michel-Sarrazin. La description ne détaille pas les travaux principaux.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet décrit ne mentionne ni maçonnerie ni charpenterie/menuiserie comme travaux principaux.",
+"version": 3
+}
 },
 {
 "id": "7b0355a3-a96c-4714-ae90-2ec171bd4525",
@@ -36083,7 +36108,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Cet appel d'offres concerne les travaux de remplacement du système d'appel de garde d'un CHSLD. Les travaux sont prévus entre le 1er février et le 31 mars 2027 pour un montant estimé de 220 000 $.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne un système d'appel de garde et n'a aucun lien avec les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "e703e489-691b-4694-abeb-f24f76cafae8",
@@ -36156,7 +36193,19 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la fabrication, la livraison et l'installation d'ameublement intégré (mobilier bar, comptoirs) et l'installation de finis muraux en placage de chêne blanc. Il n'y a aucune mention de travaux de maçonnerie, charpenterie ou menuiserie.",
+"pointsAttention": [
+"aucune"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet est centré sur l'ameublement et les finis intérieurs, et n'inclut aucun des corps de métier ciblés (maçonnerie ou charpenterie/menuiserie).",
+"version": 3
+}
 },
 {
 "id": "353ccd7f-3591-4701-bab2-1d60fed6bab2",
@@ -36221,7 +36270,21 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la sélection d'entrepreneurs spécialisés en électricité pour des travaux courants de construction et d'urgence. Les mandats sont inférieurs à 25 000,00 $ et exigent une disponibilité 24/7.",
+"pointsAttention": [
+"Contrat sur demande",
+"Travaux d'urgence (24/7)",
+"Mandats inférieurs à 25 000,00 $"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres concerne exclusivement l'électricité et n'a aucun lien avec les métiers de la maçonnerie/briquetage ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "acdddea2-d096-498e-98c0-6dd23fc765ca",
@@ -36294,7 +36357,19 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne l'inspection et la réparation des équipements de cirque dans les établissements du Centre de services scolaire des Trois-Lacs. L'entrepreneur devra fournir la main-d'œuvre, l'équipement et les matériaux nécessaires pour ces travaux.",
+"pointsAttention": [
+"délai court (travaux à compléter avant le 8 mars 2027)"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat ne concerne pas les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "73ee823e-54e5-4a51-8770-42bcf3bdd7ee",
@@ -36378,7 +36453,19 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 60,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne des travaux de rénovation de logements dans le parc immobilier de l'Office régional d'habitation. Les travaux peuvent inclure de la démolition, de la menuiserie, de la finition intérieure, de la plomberie et l'électricité.",
+"pointsAttention": [
+"Contrat sur demande"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le contrat inclut la menuiserie et la finition intérieure, ce qui est pertinent, mais il est mentionné que d'autres corps de métier (plomberie, électricité) sont également inclus.",
+"version": 3
+}
 },
 {
 "id": "1f897aa6-a957-4ea6-9bde-82ecad6c43dc",
@@ -36442,7 +36529,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement d'une génératrice et la mise à niveau du réseau électrique pour la Villa Bonheur. Le montant estimé est de 3 800 000 $ sur une durée prévue de 20 mois.",
+"pointsAttention": [
+"Aucun"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat ne concerne pas les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "d03a9ecd-b2d3-459d-b394-5df82d09c43c",
@@ -36515,7 +36614,19 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne l'aménagement d'une salle pour accueillir 13 chariots au CHSLD Sainte-Croix. La durée de réalisation prévue est de 111 jours pour un montant estimé à 691 547 $.",
+"pointsAttention": [
+"Délai de réalisation de 111 jours"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un aménagement de bâtiment qui pourrait nécessiter des travaux de maçonnerie ou de charpenterie, mais le titre ne spécifie pas clairement que ces métiers sont le cœur du contrat.",
+"version": 3
+}
 },
 {
 "id": "8aa3ab0a-9f5d-410a-9dfb-bda09ef82e46",
@@ -36587,7 +36698,19 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux de démolition de bâtiments pour le Ministère des Ressources naturelles et des Forêts dans plusieurs localités du Bas-Saint-Laurent, de la Mauricie et de Lanaudière. La durée prévue du contrat est de 3 mois.",
+"pointsAttention": [
+"visite du site facultative"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres concerne la démolition de bâtiments et n'a aucun lien avec les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "77c97251-347a-411a-9eb9-c755aa29b96b",
@@ -36671,7 +36794,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 20,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le désamiantage, l'étanchéité et l'installation d'un réseau de drain français dans le vide sanitaire d'une école primaire. Les travaux incluent la création d'ouvertures dans les murs de fondation, la décontamination du calorifuge et la réparation des déficiences structurales du vide sanitaire.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet ne concerne pas directement les métiers de la maçonnerie ou de la charpenterie/menuiserie, mais plutôt des travaux d'étanchéité et de fondation.",
+"version": 3
+}
 },
 {
 "id": "b18beab4-f70d-42bf-852d-8501d1527926",
@@ -36750,7 +36885,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la rénovation de la chaufferie et le remplacement de l'entrée électrique d'une école primaire. Les travaux sont prévus sur une durée s'étendant de mai 2027 à octobre 2028.",
+"pointsAttention": [
+"Visite des lieux le 10 décembre 2026"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet est centré sur les systèmes CVC et l'électricité, et ne met pas l'accent sur la maçonnerie ou la charpenterie comme métier principal.",
+"version": 3
+}
 },
 {
 "id": "ed4aadf1-c3d2-4a67-9fbf-1fc263539fea",
@@ -36825,7 +36972,20 @@
 "agrandissement"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "Il s'agit d'un appel d'offres pour la deuxième étape d'un agrandissement et réaménagement du Collège Ahuntsic à Montréal. Le montant estimé est de 121 millions de dollars et la durée prévue est de 47 mois.",
+"pointsAttention": [
+"Délai de soumission (non spécifié dans l'avis, mais typique des appels d'offres)",
+"Montant très élevé (121 M$)"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un agrandissement de bâtiment qui nécessitera probablement des travaux de maçonnerie et/ou de charpenterie/menuiserie, mais l'avis ne spécifie pas clairement que ces métiers sont le cœur du contrat.",
+"version": 3
+}
 },
 {
 "id": "9176c0f1-bbd3-4fdd-be46-ca0f08376d5e",
@@ -36892,7 +37052,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux de mise aux normes des conduites de drainage de toiture de la Centrale de traitement d’eau (CTE). La durée prévue est de 3 mois.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne la plomberie et le drainage, ce qui est hors du champ d'expertise de la maçonnerie/charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
