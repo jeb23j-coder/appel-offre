@@ -34755,7 +34755,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement de l'éclairage du Centre sportif Léonard-Grondin. La durée prévue est de 3 mois.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres concerne uniquement l'installation électrique et non les métiers de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "9a197432-778d-4bac-a9fe-f6af5776af3f",
@@ -34837,7 +34849,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la réfection des toitures en bardeaux d'asphalte et toits plats pour trois écoles primaires. La durée prévue est de 10 mois avec un montant estimé de 398 000 $.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne principalement la toiture et n'inclut pas les métiers de la maçonnerie ou de la charpenterie/menuiserie comme cœur de métier.",
+"version": 3
+}
 },
 {
 "id": "f992ec4a-9a9e-4158-b50d-cdac246348f7",
@@ -34899,7 +34923,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement des serrures et du cléage au CHSLD et Centre Paul-Gilbert à Lévis. Les travaux sont prévus sur une durée de 12 mois et ont un montant estimé de 315 000 $.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat ne concerne pas les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
