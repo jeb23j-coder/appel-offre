@@ -35227,7 +35227,19 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la réfection et la mise aux normes des systèmes de génératrices.",
+"pointsAttention": [
+"aucune"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet n'a aucun lien avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "44058df0-c7fc-47de-90d1-6f339fea8dc9",
@@ -35291,7 +35303,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 20,
+"type": "Hors sujet",
+"resume": "Le projet concerne le réaménagement des salles de réunion, le changement des luminaires et les travaux de peinture.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet ne mentionne aucun travail principal lié à la maçonnerie ou à la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "e581bada-fc8a-4feb-b487-e7c7630d97e5",
@@ -35351,7 +35375,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne l'entretien, la réparation et la mise au point des équipements de plomberie à l'aéroport de Chibougamau-Chapais.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne exclusivement la plomberie, ce qui n'est pas dans le cœur de métier de la briqueteur-maçon et charpentier-menuisier.",
+"version": 3
+}
 },
 {
 "id": "67afa6ce-8235-46fc-8271-e75cb985d464",
@@ -35427,7 +35463,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne l'aménagement de terrain, la pose de drains et le nivellement de sol pour le Pavillon MGR Pelletier. La description mentionne spécifiquement l'école.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne principalement l'aménagement de terrain et les travaux de drainage, sans mention claire de travaux majeurs en maçonnerie ou charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
