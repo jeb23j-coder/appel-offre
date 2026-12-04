@@ -33898,7 +33898,19 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Le projet consiste à remplacer le système de clés mécaniques d'un Cégep pour améliorer la sécurité. Cela implique le remplacement de cylindres, de serrures cylindriques et de plaques de finition.",
+"pointsAttention": [
+"Toute interruption temporaire de l'utilisation d'une porte névralgique devra être autorisée préalablement."
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres concerne exclusivement des travaux de serrurerie et n'a aucun lien avec la maçonnerie, la charpenterie ou la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "7bd9b4c1-29db-42f9-ab83-e707da383638",
@@ -33981,7 +33993,19 @@
 "pierre"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 95,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne les travaux divers et l'entretien d'un édifice centenaire, incluant le rejointement des joints endommagés et le remplacement des pierres et des briques endommagées.",
+"pointsAttention": [
+"Visite obligatoire"
+],
+"recommandation": "Go",
+"mode": "Soumission directe",
+"raison": "Le contrat concerne directement la maçonnerie (rejointoiement et remplacement de briques et pierres) et correspond parfaitement aux intérêts de l'entreprise.",
+"version": 3
+}
 },
 {
 "id": "51c5d071-3f3a-4007-86c6-b1b9b5e1dad1",
@@ -34075,7 +34099,23 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 40,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux de fondations, de construction de murs coulés en place, d'installations de charpentes d'acier et travaux de génie civil pour des postes électriques. Le montant estimé se situe entre 5 et 10 millions de dollars.",
+"pointsAttention": [
+"visite obligatoire",
+"délai court",
+"cote de sécurité",
+"milieu occupé",
+"contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Sous-traitance",
+"raison": "Le cœur du contrat est le génie civil et l'électricité, et non la maçonnerie ou la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "4475e921-9c51-44a8-82ce-708a8f2364d1",
@@ -34152,7 +34192,21 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne l'agrandissement temporaire d'une école secondaire par l'ajout de huit classes, d'une palestre, de bureaux administratifs et d'un corridor. Les travaux se dérouleront dans un bâtiment occupé durant la période scolaire.",
+"pointsAttention": [
+"Les travaux se dérouleront dans un bâtiment occupé durant la période scolaire.",
+"Les dates du calendrier scolaire de l'école secondaire de l'érablière du CSSS seront importantes pour le déroulement des travaux afin de minimiser les impacts sur les usagers.",
+"Aucune coupure de service ne sera permise pendant les jours de classe."
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un agrandissement de bâtiment qui implique potentiellement des travaux de maçonnerie et/ou de charpenterie/menuiserie, mais le titre et la description ne précisent pas que ces métiers sont le cœur du contrat.",
+"version": 3
+}
 },
 {
 "id": "38dcedcc-ce1b-4988-b825-855fa6b2b694",
@@ -34216,7 +34270,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Le projet consiste au remplacement complet des chauffe-eau existants, incluant le démantèlement des unités et l'installation des nouveaux équipements avec les raccordements mécaniques et électriques.",
+"pointsAttention": [
+"non"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet concerne le remplacement de chauffe-eau et n'a aucun lien avec la maçonnerie, la charpenterie ou la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "b3ed7279-f9ce-445d-9e5d-5246bc500e5e",
@@ -34291,7 +34357,19 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Cet appel d'offres concerne l'excavation, le remblai, la démolition, le civil et le tunnel pour la rénovation des édifices D et E – Phase 1. La durée prévue est de 36 mois pour un montant estimé de 158 855 $.",
+"pointsAttention": [
+"Contrat sur demande : non"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres concerne des travaux de génie civil (démolition, excavation) et n'a aucun lien avec les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "5959dd40-f254-4f75-94dc-061a24390a42",
@@ -34366,7 +34444,19 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le resurfaçage de la toiture du Centre du bâtiment, incluant le remplacement d'une trappe d'accès et l'installation de lignes de vie. L'entreprise soumissionnaire doit être reconnue comme entrepreneur couvreur autorisé.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne exclusivement les travaux de couverture et d'étanchéité, ce qui n'est pas le cœur de métier de la maçonnerie/briquetage et charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "9792714d-e62b-43a3-b56a-74b148f560f5",
@@ -34447,7 +34537,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne la rénovation de locaux pédagogiques pour une école, impliquant la démolition et la construction de nouvelles cloisons, ainsi que des réaménagements en mécanique et finitions.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un bâtiment où les travaux de cloisonnement (menuiserie) sont mentionnés, mais le cœur n'est pas clairement la maçonnerie ou la charpenterie principale.",
+"version": 3
+}
 },
 {
 "id": "f640d6f3-7ebf-41e1-87cb-bb07776f75f4",
@@ -34559,7 +34661,20 @@
 "réfection des façades"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 90,
+"type": "Maçonnerie",
+"resume": "Le contrat concerne la réfection complète des façades de l'école Sainte-Thérèse d'Amos, incluant la démolition du parement existant et la construction d'un nouveau parement en maçonnerie et aluminium. Les travaux comprennent également le remplacement de portes et cadres ainsi que des travaux extérieurs.",
+"pointsAttention": [
+"Délai de 18 mois",
+"Montant estimé de 5 000 000 $"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le cœur du contrat est la réfection de la façade impliquant directement la maçonnerie, ce qui correspond parfaitement à l'expertise de l'entreprise.",
+"version": 3
+}
 },
 {
 "id": "8c01ab56-4a74-4fbe-8280-88f88d9df376",
@@ -34619,7 +34734,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "Le contrat vise la conception, la fabrication, la livraison, l'installation et la mise en service d'un complexe modulaire temporaire. La mise en service est prévue pour juin 2027.",
+"pointsAttention": [
+"Montant estimé non publié"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet concerne la construction et l'installation d'un bâtiment, ce qui pourrait inclure des lots de maçonnerie ou de charpenterie, mais le rôle exact de l'entreprise n'est pas précisé.",
+"version": 3
+}
 },
 {
 "id": "156f1dc6-0103-4692-a1b8-4a6df0300552",
@@ -34710,7 +34837,19 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la rénovation de salles de bains au Centre de carrière Western Québec à Gatineau. Le montant estimé est de 275 000 $ et la durée prévue est de 4 mois.",
+"pointsAttention": [
+"Visite des lieux prévue le 7 décembre 2026 à 10h00."
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est une rénovation de bâtiment, mais le cœur des travaux n'est pas clairement la maçonnerie ou la charpenterie, il faut vérifier si ces corps de métier sont inclus dans les travaux de rénovation des salles de bains.",
+"version": 3
+}
 },
 {
 "id": "9b7e5acd-a37a-4e85-85ca-7ab48642add0",
@@ -34800,7 +34939,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne la réfection des classes du niveau primaire de l'École Golden Valley. Le montant estimé est de 550 000 $ et la durée prévue est de 5 mois.",
+"pointsAttention": [
+"Visite des lieux non obligatoire le 9 décembre 2026 à 15h00."
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un bâtiment nécessitant des travaux de réfection, ce qui peut inclure des lots de maçonnerie ou de charpenterie, mais le titre ne spécifie pas clairement le cœur du contrat.",
+"version": 3
+}
 },
 {
 "id": "47951b0b-a1a6-45e9-9983-2c30692ddea5",
@@ -34874,7 +35025,19 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux de protection incendie pour la rénovation et le maintien d'actifs du Théâtre Duceppe. Le soumissionnaire devra prévoir la démolition d'éléments prévus à sa division.",
+"pointsAttention": [
+"non précisé"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet est centré sur la protection incendie et la démolition, ce qui n'est pas le cœur de métier de la maçonnerie/charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "d4f20f7f-05e0-40ba-929b-6e5ba34e5fef",
@@ -34958,7 +35121,23 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la construction d'une station service autonome, impliquant la fourniture et l'installation de réservoirs, tuyauterie, pompes et la fabrication de tabliers et dalles en béton.",
+"pointsAttention": [
+"visite obligatoire",
+"délai court",
+"cote de sécurité",
+"milieu occupé",
+"contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet est centré sur les travaux de génie civil et de mécanique/plomberie, sans lien direct avec la maçonnerie ou la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "351916d8-ead0-485f-a23e-2bbc4ac5f7a9",
@@ -35031,7 +35210,19 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux de plomberie pour la rénovation du Théâtre Duceppe. La démolition des appareils de plomberie est exclue.",
+"pointsAttention": [
+"non précisé"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne exclusivement la plomberie, ce qui est hors du champ d'expertise de la maçonnerie/charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
