@@ -34957,7 +34957,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 30,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux d'aménagement extérieur incluant le pavage, les clôtures et un mur de soutènement pour l'école Fleur-des-Neiges. La durée prévue est de 12 mois avec un montant estimé de 600 000 $.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne principalement des travaux d'aménagement extérieur (pavage, clôtures, mur de soutènement) et n'inclut pas le cœur de métier de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
