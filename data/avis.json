@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-04T17:21",
-"seaoLus": 389,
-"retenus": 391,
-"nouveaux": 0,
+"date": "2026-12-04T20:32",
+"seaoLus": 390,
+"retenus": 392,
+"nouveaux": 1,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -34884,6 +34884,80 @@
 "raison": "Le contrat concerne exclusivement la plomberie, ce qui est hors du champ d'expertise de la maçonnerie/charpenterie/menuiserie.",
 "version": 3
 }
+},
+{
+"id": "c6c1c199-306d-4c2f-870f-d5e2c5179114",
+"numero": "02823M501",
+"titre": "Travaux d'aménagement extérieur - Pavage, clôtures et mur de soutènement - École Fleur-des-Neiges",
+"organisme": "Centre de services scolaire des Laurentides.",
+"regions": [
+"Laurentides"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, 10%",
+"estimation": 600000,
+"dureeMois": "12",
+"surDemande": false,
+"fermeture": "2027-02-02T10:30",
+"publie": "2026-12-04T20:23",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "Le Centre de services scolaire des Laurentides désire obtenir des soumissions pour les travaux d'aménagement extérieur - Pavage, clôtures et mur de soutènement à l'école Fleur-des-Neiges à Ste-Agathe-des-Monts.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=c6c1c199-306d-4c2f-870f-d5e2c5179114",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-02-02 Avant 10:30 Heure légale du Québec",
+"adresseDepot": "13 rue St-Antoine Sainte-Agathe-des-Monts QC CAN J8C2C3",
+"ouverture": "2027-02-02 10:30 Heure légale du Québec",
+"adresseOuverture": "13 rue St-Antoine Sainte-Agathe-des-Monts QC CAN J8C2C3"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-12-04T20:30",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"école"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"école"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"école"
+],
+"motsOk": true,
+"nouveau": true
 },
 {
 "id": "merx-3495149355",
@@ -75768,7 +75842,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-30"
+"fermeLe": "2026-11-30",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-02T16:03",
+"soumissions": [
+{
+"nom": "SCI CONNEXION INC.",
+"montant": 801914.33
+},
+{
+"nom": "Plan Group Inc.",
+"montant": 859982.33
+},
+{
+"nom": "10489336 Canada Inc.",
+"montant": 1098394.39
+},
+{
+"nom": "Xsolutions",
+"montant": 1108912.47
+},
+{
+"nom": "ECMOR INC.",
+"montant": 1421577.63
+}
+]
+}
 },
 {
 "id": "2e78c6c0-8f97-465a-9308-0f00f81ad3eb",
@@ -77311,7 +77411,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-02"
+"fermeLe": "2026-12-02",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-02T15:30",
+"soumissions": [
+{
+"nom": "CDR inc.",
+"montant": 249173.39
+},
+{
+"nom": "Gestion Symbiox Inc.",
+"montant": 285129.66
+},
+{
+"nom": "LES CONSTRUCTIONS BENOIT DOYON INC.",
+"montant": 298235.96
+},
+{
+"nom": "CONSTRUCTION FILIATRAULT INC.",
+"montant": 308657.57
+},
+{
+"nom": "PLOMBERIE AUMOND INC.",
+"montant": 507039.75
+}
+]
+}
 },
 {
 "id": "125ccbce-2545-4b64-810a-c36ed8dc5ba5",

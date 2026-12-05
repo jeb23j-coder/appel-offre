@@ -40711,7 +40711,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-30"
+"fermeLe": "2026-11-30",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-02T16:03",
+"soumissions": [
+{
+"nom": "SCI CONNEXION INC.",
+"montant": 801914.33
+},
+{
+"nom": "Plan Group Inc.",
+"montant": 859982.33
+},
+{
+"nom": "10489336 Canada Inc.",
+"montant": 1098394.39
+},
+{
+"nom": "Xsolutions",
+"montant": 1108912.47
+},
+{
+"nom": "ECMOR INC.",
+"montant": 1421577.63
+}
+]
+}
 },
 {
 "id": "2e78c6c0-8f97-465a-9308-0f00f81ad3eb",
@@ -42254,7 +42280,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-02"
+"fermeLe": "2026-12-02",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-02T15:30",
+"soumissions": [
+{
+"nom": "CDR inc.",
+"montant": 249173.39
+},
+{
+"nom": "Gestion Symbiox Inc.",
+"montant": 285129.66
+},
+{
+"nom": "LES CONSTRUCTIONS BENOIT DOYON INC.",
+"montant": 298235.96
+},
+{
+"nom": "CONSTRUCTION FILIATRAULT INC.",
+"montant": 308657.57
+},
+{
+"nom": "PLOMBERIE AUMOND INC.",
+"montant": 507039.75
+}
+]
+}
 },
 {
 "id": "125ccbce-2545-4b64-810a-c36ed8dc5ba5",
