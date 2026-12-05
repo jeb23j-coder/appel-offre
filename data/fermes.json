@@ -43329,7 +43329,26 @@
 }
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-03"
+"fermeLe": "2026-12-03",
+"fourchette": null,
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-02T15:35",
+"soumissions": [
+{
+"nom": "Gestion Symbiox Inc.",
+"montant": 1513193.02
+},
+{
+"nom": "Construction Girard",
+"montant": 1768249.0
+},
+{
+"nom": "CONSTRUCTION FILIATRAULT INC.",
+"montant": 1947543.0
+}
+]
+}
 },
 {
 "id": "982de85e-14fb-4663-9750-ca23ffbae0e0",
@@ -48356,5 +48375,96 @@
 },
 "fermeArchive": true,
 "fermeLe": "2026-12-04"
+},
+{
+"id": "4d3a628e-ec9d-483d-a79b-7cbbafd9eacc",
+"numero": "AI20261016",
+"titre": "Entrepreneur général - Modernisation de l'Hôpital Maisonneuve-Rosemont - Construction du pavillon principal en mode de réalisation Conception-Construction-Progressif (CCP)",
+"organisme": "Société québécoise des infrastructures",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’appel d’intérêt",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": null,
+"surDemande": false,
+"fermeture": "2026-12-04T23:45",
+"publie": "2026-11-04T12:04",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
+"72120000 - Construction de bâtiments non résidentiels",
+"72121403 - Construction d’hôpitaux"
+],
+"description": "AVIS D’APPEL D’INTÉRÊT\nEntrepreneur Général\nMODERNISATION DE\nL’HÔPITAL MAISONNEUVE-ROSEMONT\n Construction du pavillon principal en mode de réalisation\nConception-Construction-Progressif (CCP)\nAppel d’intérêt no AI20261016\nLe présent appel d’intérêt ne constitue\npas un appel d’offres ni une invitation à soumissionner. De plus, il ne\nreprésente pas une orientation gouvernementale. Cette démarche de la Société a\npour unique but de recueillir de l’information relativement à l’intérêt des\nacteurs de l’industrie de la construction à offrir à la Société les prestations\ndécrites.\n1. OBJET\nDE L’APPEL D’INTÉRÊT\nLa\nSociété québécoise des infrastructures (ci-après la « Société ») invite les\nentrepreneurs généraux intéressés à participer au projet de Construction du\nPavillon principal de l’Hôpital Maisonneuve-Rosemont (ci-après le « projet ») à\nmanifester leur intérêt. Le mode envisagé est le suivant :\nconception-construction progressif (ci-après le « CCP »). \nL’objectif principal du présent appel\nd’intérêt est de sonder le marché auprès des entrepreneurs généraux et d’autres\npartenaires potentiels afin de mieux déceler les enjeux et opportunités que ces\nderniers anticipent en lien avec le déploiement envisagé du mode CCP adapté\npour le projet HMR, incluant leur intérêt à être signataire du contrat. \nAucun contrat ne sera conclu directement\navec une entreprise du fait de sa participation au présent appel d’intérêt.\nToutefois, à la suite des résultats de cette démarche, un processus\nd’approvisionnement pourrait être lancé afin de retenir éventuellement les\nentreprises qui participeront au projet. Les modalités du Projet ou de sa\nréalisation figurant à un éventuel processus d’approvisionnement pourraient\négalement différer du présent appel d’intérêt. \nLe fait de répondre au présent appel\nd’intérêt n’est pas une condition préalable pour conclure un contrat ou pour\nêtre autorisé à participer aux étapes subséquentes d’un éventuel processus\nd’approvisionnement.\n2. RÈGLES À L’INTENTION DES ENTREPRISES\n2.1 Modification de l’appel d’intérêt\nLa\nSociété se réserve le droit d’apporter des modifications aux documents de\nl’appel d’intérêt avant la date limite fixée pour la réception des réponses ou\nde modifier la date limite de réception des réponses. Ces modifications font\nalors partie intégrante des documents de l’appel d’intérêt et sont transmises,\nau moyen d’addendas, aux Entreprises qui se sont procuré les documents de\nl’appel d’intérêt par le biais du système électronique d’appel d’offres (SEAO)\nou par MERX.\n2.2 Langue de communication\nLes formulaires, ainsi que la documentation pertinente\nrelative à la présentation de l’Entreprise doivent être en français. Le cas\néchéant, toutes les réponses aux renseignements supplémentaires exigés de la\npart de la Société doivent également être fournies en français.\n2.3 Demande d’information\nL’entreprise\nintéressée (ci-après l’« Entreprise ») qui désire recevoir de l’information ou\ndes précisions au regard de l’appel d’intérêt peu",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=4d3a628e-ec9d-483d-a79b-7cbbafd9eacc",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt papier (en personne ou par la poste)",
+"lienAutreSysteme": null,
+"limite": "2026-12-04 Au plus tard 23:45 Heure légale du Québec",
+"adresseDepot": null,
+"ouverture": null,
+"adresseOuverture": null
+},
+"conditions": [],
+"vuLe": "2026-11-04T13:28",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"construction d"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"construction d"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"construction d"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "Il s'agit d'un appel d'intérêt pour un projet de modernisation et construction du pavillon principal d'un hôpital. L'objectif est de sonder le marché auprès des entrepreneurs généraux intéressés à participer à la conception-construction progressive (CCP).",
+"pointsAttention": [
+"visite obligatoire",
+"délai court",
+"cote de sécurité",
+"milieu occupé",
+"contrat sur demande"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un grand projet de bâtiment où la maçonnerie et la charpenterie sont probablement des lots importants, mais l'avis est un appel d'intérêt et non un appel d'offres direct.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-05"
 }
 ]
