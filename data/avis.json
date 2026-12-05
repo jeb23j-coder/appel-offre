@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-05T14:08",
+"date": "2026-12-05T17:10",
 "seaoLus": 389,
 "retenus": 391,
 "nouveaux": 0,
@@ -75461,7 +75461,17 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-27"
+"fermeLe": "2026-11-27",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-30T12:07",
+"soumissions": [
+{
+"nom": "MFT & Fils inc.",
+"montant": 1613850.0
+}
+]
+}
 },
 {
 "id": "84bd1ab9-b148-44e5-9bd9-f83aebac8b58",
