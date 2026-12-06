@@ -169,6 +169,7 @@ header .scan { margin: 2px 0 0; font-size: .74rem; color: var(--nuit-muted); fon
 .resultats li b { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
 .resultats li:first-child { color: var(--p1); font-weight: 600; }
 .tag.merx { background: var(--nuit); color: #fff; border-color: transparent; font-weight: 700; }
+.tag.canada { background: #b3261e; color: #fff; border-color: transparent; font-weight: 700; }
 .tag.att { background: var(--p3-soft); color: var(--p3); border-color: transparent; font-weight: 600; }
 .bas { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: .86rem; padding-top: 4px; border-top: 1px dashed var(--line); }
 .bas a { color: var(--brique); font-weight: 700; text-decoration: none; }
@@ -253,6 +254,7 @@ header .scan { margin: 2px 0 0; font-size: .74rem; color: var(--nuit-muted); fon
     <button class="tab" type="button" data-v="resultats">🔔 Résultats de mes critères<span class="n" id="n-resultats"></span></button>
     <button class="tab" type="button" data-v="suivis">★ Suivis<span class="n" id="n-suivis"></span></button>
     <button class="tab" type="button" data-v="desires">♥ Désirés<span class="n" id="n-desires"></span></button>
+    <button class="tab" type="button" data-v="canada">🍁 Achats Canada<span class="n" id="n-canada"></span></button>
     <button class="tab" type="button" data-v="fermes">🏁 Contrats fermés<span class="n" id="n-fermes"></span></button>
     <button class="tab" type="button" data-v="concurrents">📊 Concurrents</button>
   </nav>
@@ -348,8 +350,9 @@ header .scan { margin: 2px 0 0; font-size: .74rem; color: var(--nuit-muted); fon
   if (barreOnglets) new MutationObserver(majSuite).observe(barreOnglets, { subtree: true, childList: true, characterData: true });
   requestAnimationFrame(majSuite);
 
-  let avis = [], meta = {}, vue = "resultats";
-  const VUES = ["tous", "criteres", "resultats", "suivis", "desires", "fermes", "concurrents"];
+  let avis = [], meta = {}, vue = "resultats", canadaMaj = "";
+  const VUES = ["tous", "criteres", "resultats", "suivis", "desires", "canada", "fermes", "concurrents"];
+  const federal = (a) => a.source === "Achats Canada";
   if (VUES.includes(location.hash.slice(1))) vue = location.hash.slice(1);  // lien direct vers un onglet
   const SEUIL_NOTIF = 60; // même seuil que les notifications par courriel et cellulaire
 
@@ -441,8 +444,9 @@ header .scan { margin: 2px 0 0; font-size: .74rem; color: var(--nuit-muted); fon
     return true;
   }
   const dansVue = (a) => vue === "suivis" ? !!st(a).suivi : vue === "desires" ? !!st(a).desire : vue === "fermes" ? !!a.fermeArchive
+    : vue === "canada" ? federal(a)
     : vue === "resultats" ? score(a) >= 40 : !a.fermeArchive;
-  const tri = (v) => v === "resultats" || v === "tous"  // meilleurs scores selon vos critères en premier
+  const tri = (v) => v === "resultats" || v === "tous" || v === "canada"  // meilleurs scores selon vos critères en premier
     ? (x, y) => score(y) - score(x) || (x.fermeture || "").localeCompare(y.fermeture || "")
     : v === "fermes"  // les plus récemment fermés d'abord, ceux qui ont des résultats en premier
     ? (x, y) => (!!y.resultats - !!x.resultats) || (y.fermeture || "").localeCompare(x.fermeture || "")
@@ -517,6 +521,7 @@ header .scan { margin: 2px 0 0; font-size: .74rem; color: var(--nuit-muted); fon
 
     const tags = el("div", "tags");
     if (a.source === "Merx") tags.appendChild(el("span", "tag merx", "Merx"));
+    if (federal(a)) tags.appendChild(el("span", "tag canada", "🍁 Fédéral"));
     if (sc >= SEUIL_NOTIF) tags.appendChild(el("span", "tag att", "🔔 Notifié"));
     if (a.visiteObligatoire) tags.appendChild(el("span", "tag att", "Visite obligatoire"));
     (pa(a).familles || []).forEach((f) => tags.appendChild(el("span", "tag", f)));
@@ -557,7 +562,8 @@ header .scan { margin: 2px 0 0; font-size: .74rem; color: var(--nuit-muted); fon
     }
 
     const bas = el("div", "bas");
-    if (a.lien) { const l = el("a", null, `Voir l'avis sur ${a.source === "Merx" ? "Merx" : "SEAO"} ↗`); l.href = a.lien; l.target = "_blank"; l.rel = "noopener"; bas.appendChild(l); }
+    if (federal(a) && a.contact) bas.appendChild(el("div", "aide", "Contact : " + a.contact));
+    if (a.lien) { const l = el("a", null, `Voir l'avis sur ${a.source === "Merx" ? "Merx" : federal(a) ? "AchatsCanada" : "SEAO"} ↗`); l.href = a.lien; l.target = "_blank"; l.rel = "noopener"; bas.appendChild(l); }
     if (a.description) { const d = el("details"); d.appendChild(el("summary", null, "Description complète")); d.appendChild(el("p", null, a.description)); bas.appendChild(d); }
     c.appendChild(bas);
     carte.append(cadran, c);
@@ -623,6 +629,7 @@ header .scan { margin: 2px 0 0; font-size: .74rem; color: var(--nuit-muted); fon
     $("n-resultats").textContent = ouverts.filter((a) => score(a) >= 40).length;
     $("n-suivis").textContent = avis.filter((a) => st(a).suivi).length;
     $("n-desires").textContent = avis.filter((a) => st(a).desire).length;
+    $("n-canada").textContent = ouverts.filter(federal).length;
     $("n-fermes").textContent = avis.filter((a) => a.fermeArchive).length;
     document.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-pressed", t.dataset.v === vue ? "true" : "false"));
     // Chiffres clés du profil dans l'en-tête
@@ -652,7 +659,8 @@ header .scan { margin: 2px 0 0; font-size: .74rem; color: var(--nuit-muted); fon
     const sansRecherche = vue === "resultats";
     $("barre").hidden = sansRecherche;
     const liste = avis.filter((a) => dansVue(a) && (sansRecherche || correspond(a)) && (perso || !ferme(a))).sort(tri(vue));
-    $("compte").textContent = avis.length ? `${liste.length} contrat${liste.length > 1 ? "s" : ""}` + (vue === "resultats" ? ` trouvés avec vos critères (score 40 et plus), du meilleur au moins bon · 🔔 = notifié (score ${SEUIL_NOTIF} et plus)` : "") : "";
+    $("compte").textContent = avis.length ? `${liste.length} contrat${liste.length > 1 ? "s" : ""}` + (vue === "canada"
+      ? ` fédéraux de construction au Québec et à Gatineau (AchatsCanada, données ouvertes du gouvernement du Canada${canadaMaj ? ", mis à jour " + quand(canadaMaj) : ""}), du meilleur score au moins bon` : "") + (vue === "resultats" ? ` trouvés avec vos critères (score 40 et plus), du meilleur au moins bon · 🔔 = notifié (score ${SEUIL_NOTIF} et plus)` : "") : "";
     const box = $("list"); box.innerHTML = "";
     if (!liste.length) {
       const v = el("div", "vide");
@@ -857,12 +865,17 @@ header .scan { margin: 2px 0 0; font-size: .74rem; color: var(--nuit-muted); fon
     fetch("data/fermes.json?v=" + Date.now(), sansCache).then((r) => r.json()).catch(() => []),
     fetch("data/details.json?v=" + Date.now(), sansCache).then((r) => r.json()).catch(() => ({})),
     fetch("data/merx.json?v=" + Date.now(), sansCache).then((r) => r.json()).catch(() => []),
+    fetch("data/achats_canada.json?v=" + Date.now(), sansCache).then((r) => r.json()).catch(() => ({})),
   ])
-    .then(([d, cfg, fermes, details, merx]) => {
+    .then(([d, cfg, fermes, details, merx, canada]) => {
+      // Avis fédéraux (AchatsCanada) : construction livrée au Québec, encore ouverts
+      canadaMaj = canada?.meta?.date || "";
+      const avisCanada = (canada?.avis || []).filter((a) => !ferme(a));
       avis = d.avis || [];
       // Avis Merx : affichés tout de suite, même avant le prochain balayage (seulement ceux encore ouverts)
       const deja = new Set(avis.map((a) => a.id));
       (merx || []).forEach((m) => { if (!deja.has(m.id) && !ferme(m)) avis.push({ ...m, source: "Merx" }); });
+      avisCanada.forEach((m) => { if (!deja.has(m.id)) avis.push(m); });
       // Fourchette de prix, cautionnements et dépôt (fichier complémentaire)
       avis.forEach((a) => { const x = (details || {})[a.id]; if (x) Object.keys(x).forEach((k) => { if (a[k] == null) a[k] = x[k]; }); });
       // Contrats fermés (résultats d'ouverture) qui ne sont pas déjà dans la liste

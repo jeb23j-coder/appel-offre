@@ -1,0 +1,43 @@
+name: Achats Canada (fédéral)
+
+on:
+  schedule:
+    # 4 fois par jour (AchatsCanada met son fichier des avis ouverts à jour chaque jour)
+    - cron: "15 10,14,18,22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: achats-canada
+  cancel-in-progress: false
+
+jobs:
+  achats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Lire les avis fédéraux de construction au Québec
+        run: python scanner/achats_canada.py
+
+      - name: Publier
+        run: |
+          git config user.name "appel-offre-bot"
+          git config user.email "appel-offre-bot@users.noreply.github.com"
+          git add data/achats_canada.json
+          git diff --cached --quiet && { echo "Rien de nouveau"; exit 0; }
+          git commit -m "Achats Canada $(date -u +%F)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep $((i * 15))
+          done
+          exit 1
