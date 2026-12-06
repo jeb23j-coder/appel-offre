@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-05T17:10",
+"date": "2026-12-05T19:46",
 "seaoLus": 389,
 "retenus": 391,
 "nouveaux": 0,
@@ -75195,7 +75195,25 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-27"
+"fermeLe": "2026-11-27",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-27T11:50",
+"soumissions": [
+{
+"nom": "CERATA \"SEPT-ILES\" INC.",
+"montant": 376152.21
+},
+{
+"nom": "TC3 Construction inc.",
+"montant": 526502.72
+},
+{
+"nom": "PRO-FLEX COTE-NORD",
+"montant": 631212.75
+}
+]
+}
 },
 {
 "id": "e07528dd-3fdb-4909-8ff2-24ab988dd0cc",
