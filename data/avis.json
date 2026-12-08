@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-07T19:22",
-"seaoLus": 383,
-"retenus": 385,
-"nouveaux": 9,
+"date": "2026-12-07T23:01",
+"seaoLus": 384,
+"retenus": 386,
+"nouveaux": 1,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -33676,7 +33676,7 @@
 "fenêtre"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 20,
 "type": "Hors sujet",
@@ -33773,7 +33773,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -33850,7 +33850,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -33941,7 +33941,7 @@
 "fenêtre"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Maçonnerie",
@@ -34045,7 +34045,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 10,
 "type": "Hors sujet",
@@ -34136,7 +34136,7 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Hors sujet",
@@ -34246,7 +34246,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 40,
 "type": "Hors sujet",
@@ -34339,7 +34339,7 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -34424,7 +34424,7 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Hors sujet",
@@ -34437,6 +34437,98 @@
 "raison": "Le projet est centré sur un complexe aquatique et ne mentionne pas explicitement les travaux de maçonnerie ou de charpenterie/menuiserie comme cœur du contrat.",
 "version": 3
 }
+},
+{
+"id": "c9495e0d-1acd-4325-abfc-4736e3a646dd",
+"numero": "AO261130-39",
+"titre": "Saint-Joseph _Remplacement de balcons, du pavage de la cour d’école et rénovation intérieure",
+"organisme": "Centre de services scolaire des Navigateurs",
+"regions": [
+"Chaudière-Appalaches"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, 10%",
+"estimation": 2133314,
+"dureeMois": "7",
+"surDemande": false,
+"fermeture": "2027-01-15T13:30",
+"publie": "2026-12-07T21:06",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "Les travaux visent la réfection extérieure et le\nréaménagement intérieur de l'école. À l'extérieur, le projet comprend le\nremplacement d'un balcon ainsi que la réfection du pavage de la cour d'école,\nincluant l'aménagement d'un bassin de rétention. À l'intérieur, les\ninterventions consistent à rénover deux secteurs par le retrait de matériaux\ncontenant de l'amiante, le remplacement de luminaires ainsi que l'installation\nde nouveau mobilier intégré comprenant de nouveaux éviers.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=c9495e0d-1acd-4325-abfc-4736e3a646dd",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-01-15 Au plus tard 13:30 Heure légale du Québec",
+"adresseDepot": "1860, 1re Rue Lévis QC CAN G6W5M6",
+"ouverture": "2027-01-15 13:45 Heure légale du Québec",
+"adresseOuverture": "1860, 1re Rue Lévis QC CAN G6W5M6"
+},
+"conditions": [
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-12-07T22:59",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"réfection extérieure",
+"réfection"
+],
+"motsOk": false,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"réfection extérieure",
+"réfection",
+"balcon",
+"rénovation",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"réfection extérieure",
+"réfection",
+"balcon",
+"rénovation",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"balcon",
+"réfection",
+"réfection extérieure",
+"rénovation",
+"école"
+],
+"motsOk": true,
+"nouveau": true
 },
 {
 "id": "merx-3495149355",
@@ -74263,7 +74355,21 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-27"
+"fermeLe": "2026-11-27",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-27T11:09",
+"soumissions": [
+{
+"nom": "9417-4547 Québec inc.",
+"montant": 117900.0
+},
+{
+"nom": "CONSTRUCTION ALBERT INC.",
+"montant": 194900.0
+}
+]
+}
 },
 {
 "id": "b661a55b-11d0-4dc5-9120-72ea550f4e8b",
@@ -74375,7 +74481,25 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-27"
+"fermeLe": "2026-11-27",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-27T14:50",
+"soumissions": [
+{
+"nom": "ATWILL-MORIN QUÉBEC INC.",
+"montant": 341958.0
+},
+{
+"nom": "MAÇONNERIE MURPHY INC.",
+"montant": 390600.0
+},
+{
+"nom": "TRO-CHAÎNES INC.",
+"montant": 423790.0
+}
+]
+}
 },
 {
 "id": "c088c645-1178-4a1a-9746-4a4512e9ff72",

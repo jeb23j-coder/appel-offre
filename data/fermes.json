@@ -39653,7 +39653,21 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-27"
+"fermeLe": "2026-11-27",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-27T11:09",
+"soumissions": [
+{
+"nom": "9417-4547 Québec inc.",
+"montant": 117900.0
+},
+{
+"nom": "CONSTRUCTION ALBERT INC.",
+"montant": 194900.0
+}
+]
+}
 },
 {
 "id": "b661a55b-11d0-4dc5-9120-72ea550f4e8b",
@@ -39765,7 +39779,25 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-27"
+"fermeLe": "2026-11-27",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-27T14:50",
+"soumissions": [
+{
+"nom": "ATWILL-MORIN QUÉBEC INC.",
+"montant": 341958.0
+},
+{
+"nom": "MAÇONNERIE MURPHY INC.",
+"montant": 390600.0
+},
+{
+"nom": "TRO-CHAÎNES INC.",
+"montant": 423790.0
+}
+]
+}
 },
 {
 "id": "c088c645-1178-4a1a-9746-4a4512e9ff72",
