@@ -32692,7 +32692,20 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 90,
+"type": "Maçonnerie",
+"resume": "Le projet consiste en la réfection des fenêtres et de l'enveloppe extérieure de la façade arrière et latérale gauche de l'école St-Étienne. La durée prévue pour ce projet est de 4 mois et le montant estimé est de 610 000 $.",
+"pointsAttention": [
+"VISITE DES LIEUX : Une visite facultative est prévue.",
+"Contrat sur demande : non"
+],
+"recommandation": "Go",
+"mode": "Soumission directe",
+"raison": "Le projet est centré sur la réfection de l'enveloppe extérieure et des fenêtres, ce qui correspond directement aux compétences en maçonnerie (façade) et menuiserie (fenêtres).",
+"version": 3
+}
 },
 {
 "id": "0747f442-6169-4696-9964-ba812718b72c",
@@ -32774,7 +32787,19 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la rénovation et la reconfiguration des salles de toilettes et le remplacement de la céramique du plancher dans le bâtiment de l'Hôtel de Ville. La durée prévue est de 12 mois.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet ne concerne pas directement les métiers de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "482572b9-9217-4457-9caa-92c0e082a718",
@@ -32838,7 +32863,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement d'un ventilateur et l'ajout de volets dans les conduits d'un hôpital. Les travaux devraient durer environ six mois et le montant estimé est de 400 000 $.",
+"pointsAttention": [
+"visite d’information"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne des travaux de maintenance et d'installation de systèmes techniques, ce qui n'est pas dans le domaine de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "d277efc0-cc0c-4a46-aa3b-348b5ee982fe",
@@ -32901,7 +32938,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la modernisation des ascenseurs 1 et 2. La durée prévue est de 10 mois.",
+"pointsAttention": [
+"Contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet concerne la modernisation d'ascenseurs et n'a aucun lien avec la maçonnerie, la charpenterie ou la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "d0567caa-7cf5-469c-846a-d86ee008708e",
@@ -32974,7 +33023,19 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne des travaux de construction pour la correction d'une déficience au niveau de la pharmacie centrale de l'hôpital Charles LeMoyne. La durée prévue pour la réalisation des travaux est de 7 semaines.",
+"pointsAttention": [
+"Visite d'information obligatoire à l'hôpital Charles LeMoyne le 12 janvier 2027 à 9h00."
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est de construction de bâtiment, ce qui peut inclure des lots de maçonnerie ou charpenterie, mais le titre ne spécifie pas clairement que ces métiers sont le cœur du contrat.",
+"version": 3
+}
 },
 {
 "id": "40223648-ff16-4afc-981e-661f66724295",
@@ -33050,7 +33111,19 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux de réaménagement et de remplacement de la table de macroscopie et de l'ESB (enceinte de sécurité biologique) à l'Hôpital de Val-d'Or. Les travaux incluent l'installation de ventilateurs, travaux électriques et systèmes automatisés, ainsi qu'un réaménagement fonctionnel des espaces.",
+"pointsAttention": [
+"Contrat sur demande : non"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne des travaux d'installation et de réaménagement de systèmes techniques et de bâtiments, sans lien direct avec la maçonnerie, la charpenterie ou la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "bf45352a-3e3e-4fc6-b39b-422451e52f6f",
@@ -33115,7 +33188,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la fourniture et l'installation de meubles en acier inoxydable dans six établissements scolaires. Les travaux incluent la démolition, la peinture et le revêtement de sol.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne l'aménagement intérieur et la menuiserie/finition intérieure, mais ne touche ni à la maçonnerie ni à la charpenterie, ce qui est hors de la cible principale.",
+"version": 3
+}
 },
 {
 "id": "81a3bb7f-0146-46a4-a4e8-bdbd26dc8546",
@@ -33192,7 +33277,19 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement des composantes d'un système d'alarme incendie pour un immeuble du Centre de services scolaire de Saint-Hyacinthe. Le montant estimé est de 134 000 $ pour un projet prévu sur deux mois.",
+"pointsAttention": [
+"Visite des lieux non-obligatoire sur demande le 7 janvier 2027."
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Ce contrat n'a aucun lien avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "b7a05bfb-53b8-4450-83f0-e451ed693070",
@@ -33284,7 +33381,21 @@
 "restauration"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 85,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne la restauration des façades et le remplacement/installation de nouvelles fenêtres pour le Cégep Vanier College sur une période de trois ans (2027-2029). Le montant estimé est de 4 000 000 $.",
+"pointsAttention": [
+"visite obligatoire (recommandée)",
+"délai de soumission court (avant le 28 Janvier 2027)",
+"cautionnement de soumission requis"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le contrat implique clairement des travaux de maçonnerie (restauration de façades) et de menuiserie (installation de fenêtres), ce qui correspond au cœur de métier de l'entreprise.",
+"version": 3
+}
 },
 {
 "id": "0a47f042-5804-4dbf-af6c-d90b97896f66",
@@ -33357,7 +33468,19 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement du système d'appel de garde dans un centre d'hébergement et de réadaptation, incluant des travaux électriques. La durée prévue est de 6 mois pour un montant estimé de 450 000 $.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet n'implique ni maçonnerie, ni charpenterie/menuiserie, et se concentre sur des travaux électriques.",
+"version": 3
+}
 },
 {
 "id": "ed449e40-e4fc-4253-8efa-fc525a96abe1",
@@ -33433,7 +33556,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement de la chaussée du stationnement, du drainage et des surfaces piétonnières pour l'école John F. Kennedy. Les travaux incluent des travaux de voirie, de drainage et électriques.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet est axé sur les travaux de voirie et d'aménagement extérieur, ce qui n'est pas le cœur de métier de la maçonnerie/charpenterie.",
+"version": 3
+}
 },
 {
 "id": "9a0b7a29-2690-449a-ab1e-02c01ee5cdb9",
@@ -33514,7 +33649,19 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 20,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la construction de deux toilettes publiques à Montréal. La durée prévue du projet est de 6 mois.",
+"pointsAttention": [
+"Visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet ne concerne ni la maçonnerie/briquetage ni la charpenterie/menuiserie, mais plutôt la construction d'installations sanitaires.",
+"version": 3
+}
 },
 {
 "id": "c216e6a4-3637-41ef-9dbe-684dcb57c1d0",
@@ -33607,7 +33754,19 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 85,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne la réfection de l'enveloppe des trois tours d'un parc équestre, incluant le changement de revêtement, l'ajout d'isolation, la reconstruction des escaliers, et le remplacement des portes et fenêtres.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le projet inclut des travaux majeurs de réfection de l'enveloppe (maçonnerie/revêtement) et la reconstruction d'escaliers, ce qui correspond directement aux intérêts de l'entreprise.",
+"version": 3
+}
 },
 {
 "id": "604c0320-dea4-4ca6-8253-0f8dbfb0eb17",
@@ -33667,7 +33826,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne l'installation de câblage informatique structuré pour divers sites de Santé Québec Chaudière-Appalaches. Les travaux visent les installations des hôpitaux, centres jeunesse, CLSC, CHSLD et sites administratifs.",
+"pointsAttention": [
+"Contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres concerne l'installation de câblage informatique et n'a aucun lien avec les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "4df30a07-5a05-4309-a0b9-b03c16c10e48",
@@ -33755,7 +33926,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne l'ajout d'un système CVCA (chauffage, ventilation, climatisation) à une école, incluant l'ajout d'unités de ventilation, de puits de mécanique et de travaux de plafond suspendu.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet est centré sur les systèmes CVC et les travaux connexes, ce qui n'est pas le cœur de métier de la maçonnerie/briquetage ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "15349290-d64b-4bf8-a73c-29689b160539",
@@ -33819,7 +34002,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le réaménagement des chambres de patients au 3e centre de Santé Québec-Institut de Cardiologie de Montréal. La durée prévue est de 5 mois avec un montant estimé de 689 042,09 $.",
+"pointsAttention": [
+"Contrat sur demande : non"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet concerne un réaménagement de chambres de patients dans un établissement de santé, ce qui n'est pas directement lié aux métiers de la maçonnerie, du briquetage ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "fb42d727-2437-4b7c-82cc-419a11788aed",
@@ -33901,7 +34096,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Le contrat concerne le retrait et l'installation d'un nouveau revêtement de plancher sportif dans le gymnase d'une école. Il inclut la réfection des lignes de jeu et du marquage.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne la pose de planchers et non les métiers de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
