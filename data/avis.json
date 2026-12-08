@@ -33676,7 +33676,20 @@
 "fenêtre"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 20,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement de fenêtres pour la Société de télédiffusion du Québec à Montréal. Le contrat est estimé à 3 406 760 $ et la durée prévue est de 12 mois.",
+"pointsAttention": [
+"visite obligatoire",
+"port de bottes de sécurité requis pour la visite des lieux"
+],
+"recommandation": "No-go",
+"mode": "Soumission directe",
+"raison": "Le contrat concerne uniquement le remplacement de fenêtres, ce qui n'est pas le cœur de métier de la briqueteur-maçon et charpentier-menuisier.",
+"version": 3
+}
 },
 {
 "id": "55dbf4b9-3218-42f8-8134-16223a7d5c34",
@@ -33760,7 +33773,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne l'amélioration de la cour d'école, incluant le remplacement de modules de jeux, l'installation de mobilier urbain, les équipements sportifs, le gazon et le marquage au sol.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet ne concerne ni la maçonnerie/briquetage ni la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "89981164-15b1-4a20-96a0-79c4b97a7d16",
@@ -33825,7 +33850,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la fourniture, la livraison et la mise en place de revêtements de sol et de céramique, incluant la céramique au sol, murale, les revêtements de comptoirs et les plinthes.",
+"pointsAttention": [
+"non précisé"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne exclusivement les revêtements de sol et de céramique, ce qui n'est pas dans le cœur de métier de la maçonnerie/briquetage et charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "302f8d6f-cc16-489a-b65d-4f0a2858cea6",
@@ -33904,7 +33941,19 @@
 "fenêtre"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne le changement de fenêtres et la rénovation de l'escalier du deuxième étage. La durée prévue est de 2 mois.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le contrat touche à la menuiserie (fenêtres) et à la charpenterie (escalier), ce qui est pertinent, mais le cœur du contrat n'est pas exclusivement la maçonnerie ou la charpenterie.",
+"version": 3
+}
 },
 {
 "id": "84afbfc1-5e37-4ddd-a2c2-c167fc2d9cd8",
@@ -33996,7 +34045,20 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la réfection du plancher de bois du gymnase de l'école secondaire Ozias-Leduc, incluant sablage, vernissage et lignage du plancher. Les travaux sont prévus sur une durée de 14 mois.",
+"pointsAttention": [
+"Visites des lieux offertes (15 et 17 décembre 2026).",
+"Délai de soumission de 60 jours."
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet concerne la rénovation d'un plancher de bois et n'inclut pas les métiers principaux recherchés (maçonnerie ou charpenterie/menuiserie).",
+"version": 3
+}
 },
 {
 "id": "3f98f5a5-fbc1-486b-a190-106a04cab8ff",
@@ -34074,7 +34136,20 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "Il s'agit d'un appel d'offres pour la construction d'une caserne d'incendie à Opitciwan. Le projet est prévu pour durer 12 mois.",
+"pointsAttention": [
+"Visite des lieux : Le site des travaux peut être visité en tout temps, sans rendez-vous.",
+"Cautionnement de soumission : Soumission accompagnée d'un chèque visé (10% du montant) ou d'un cautionnement de soumission (50% du prix du contrat)."
+],
+"recommandation": "No-go",
+"mode": "Sous-traitance",
+"raison": "Le projet est une construction de bâtiment, mais l'avis ne spécifie pas si la maçonnerie ou la charpenterie est le cœur du contrat, ce qui rend la pertinence incertaine pour une recommandation directe.",
+"version": 3
+}
 },
 {
 "id": "8fd4b1aa-285e-4f98-b62f-d6dd2046ed0c",
@@ -34171,7 +34246,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 40,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement des planchers et des portes des gymnases d'une école secondaire, incluant la démolition, la reconstruction des planchers, l'ajout de panneaux acoustiques muraux et la réparation de blocs de béton. La durée prévue est de 6 mois pour un montant estimé de 2 015 000 $.",
+"pointsAttention": [
+"visite non obligatoire le 8 janvier 2027 à 9 h 00"
+],
+"recommandation": "No-go",
+"mode": "Sous-traitance",
+"raison": "Le cœur du contrat concerne les planchers et les portes, et non la maçonnerie ou la charpenterie, bien qu'il y ait des travaux de blocs de béton.",
+"version": 3
+}
 },
 {
 "id": "80122016-0802-41a7-af39-0fca77bda188",
@@ -34252,7 +34339,19 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la réfection de la dalle de l'atelier mécanique aux ateliers municipaux de Drummondville. Le projet est prévu pour une durée de 4 mois.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne la réfection d'une dalle et n'a aucun lien avec les métiers de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "c22ec36e-f818-4ddc-8eef-637289f443ad",
@@ -34325,7 +34424,19 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la construction d'un complexe aquatique. La description mentionne la construction du complexe aquatique au 644 rue du collège, Saint-Théophile.",
+"pointsAttention": [
+"Contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet est centré sur un complexe aquatique et ne mentionne pas explicitement les travaux de maçonnerie ou de charpenterie/menuiserie comme cœur du contrat.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
