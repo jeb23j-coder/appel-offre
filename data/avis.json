@@ -34192,7 +34192,20 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 30,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne l'ajout d'une section électrique (735-315 Kv) pour le Poste aux Outardes. Les travaux incluent la construction de bases en béton armé, la charpente d'acier, le drainage et l'installation d'appareillage électrique.",
+"pointsAttention": [
+"Montant estimé entre 40 000 000 $ et 60 000 000 $",
+"Durée prévue de 37 mois"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat est principalement axé sur les travaux électriques et le génie civil, et non sur la maçonnerie ou la charpenterie/menuiserie comme cœur de métier.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
