@@ -34291,7 +34291,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne la réfection des escaliers intérieurs de l'école Fleur-Soleil à Mont-Tremblant. La durée prévue pour ces travaux est de 12 mois, avec un montant estimé de 250 000 $.",
+"pointsAttention": [
+"délai de 12 mois"
+],
+"recommandation": "À vérifier",
+"mode": "Soumission directe",
+"raison": "Bien que le travail principal soit sur les escaliers, la réfection d'escaliers peut impliquer des travaux de maçonnerie ou de menuiserie (finition intérieure), ce qui rend la pertinence moyenne.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
