@@ -46751,7 +46751,53 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-04"
+"fermeLe": "2026-12-04",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-04T14:41",
+"soumissions": [
+{
+"nom": "CONSTRUCTION HÉBERT & HÉBERT INC.",
+"montant": 2587587.0
+},
+{
+"nom": "Entreprises Philippe Denis Inc.",
+"montant": 2740752.69
+},
+{
+"nom": "CONSTRUCTION SAVCO INC.",
+"montant": 2887498.71
+},
+{
+"nom": "PROCOVA INC.",
+"montant": 2908000.0
+},
+{
+"nom": "NORGEREQ LTÉE",
+"montant": 2960000.0
+},
+{
+"nom": "CORPORATION DE CONSTRUCTION GERMANO",
+"montant": 2968744.0
+},
+{
+"nom": "L'ARCHEVÊQUE & RIVEST LIMITÉE",
+"montant": 2977000.0
+},
+{
+"nom": "SUTERA INC.",
+"montant": 2996966.0
+},
+{
+"nom": "CONSTRUCTION DENIS & GHYSLAINE GAGNON INC.",
+"montant": 3310000.0
+},
+{
+"nom": "Seguin Morris Inc.",
+"montant": 4627781.89
+}
+]
+}
 },
 {
 "id": "1294fcb0-5b06-4398-b5f6-7f65c62c8469",
@@ -48571,7 +48617,17 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-07"
+"fermeLe": "2026-12-07",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-08T09:25",
+"soumissions": [
+{
+"nom": "TECKSOL DGE INC.",
+"montant": 679955.2
+}
+]
+}
 },
 {
 "id": "7e354656-4e37-427d-8a42-c7813395a33a",

@@ -1,8 +1,8 @@
 {
 "meta": {
-"date": "2026-12-08T20:11",
-"seaoLus": 381,
-"retenus": 383,
+"date": "2026-12-08T23:01",
+"seaoLus": 382,
+"retenus": 384,
 "nouveaux": 1,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
@@ -34192,7 +34192,7 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 30,
 "type": "Hors sujet",
@@ -34206,6 +34206,92 @@
 "raison": "Le contrat est principalement axé sur les travaux électriques et le génie civil, et non sur la maçonnerie ou la charpenterie/menuiserie comme cœur de métier.",
 "version": 3
 }
+},
+{
+"id": "31fdaa82-d360-4163-a806-eda825c72260",
+"numero": "00517M502",
+"titre": "Travaux de réfection des escaliers intérieurs - École Fleur-Soleil",
+"organisme": "Centre de services scolaire des Laurentides.",
+"regions": [
+"Laurentides"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, 10%",
+"estimation": 250000,
+"dureeMois": "12",
+"surDemande": false,
+"fermeture": "2027-02-02T11:00",
+"publie": "2026-12-08T20:22",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "Le Centre de services scolaire désire obtenir des soumissions pour les travaux de réfection des escaliers intérieurs à l'école Fleur-Soleil à Mont-Tremblant.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=31fdaa82-d360-4163-a806-eda825c72260",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-02-02 Avant 11:00 Heure légale du Québec",
+"adresseDepot": "13 rue St-Antoine Sainte-Agathe-des-Monts QC CAN J8C2C3",
+"ouverture": "2027-02-02 11:00 Heure légale du Québec",
+"adresseOuverture": "13 rue St-Antoine Sainte-Agathe-des-Monts QC CAN J8C2C3"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-12-08T22:59",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"réfection"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"réfection",
+"escalier",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"réfection",
+"escalier",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"escalier",
+"réfection",
+"école"
+],
+"motsOk": true,
+"nouveau": true
 },
 {
 "id": "merx-3495149355",
@@ -81130,7 +81216,53 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-04"
+"fermeLe": "2026-12-04",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-04T14:41",
+"soumissions": [
+{
+"nom": "CONSTRUCTION HÉBERT & HÉBERT INC.",
+"montant": 2587587.0
+},
+{
+"nom": "Entreprises Philippe Denis Inc.",
+"montant": 2740752.69
+},
+{
+"nom": "CONSTRUCTION SAVCO INC.",
+"montant": 2887498.71
+},
+{
+"nom": "PROCOVA INC.",
+"montant": 2908000.0
+},
+{
+"nom": "NORGEREQ LTÉE",
+"montant": 2960000.0
+},
+{
+"nom": "CORPORATION DE CONSTRUCTION GERMANO",
+"montant": 2968744.0
+},
+{
+"nom": "L'ARCHEVÊQUE & RIVEST LIMITÉE",
+"montant": 2977000.0
+},
+{
+"nom": "SUTERA INC.",
+"montant": 2996966.0
+},
+{
+"nom": "CONSTRUCTION DENIS & GHYSLAINE GAGNON INC.",
+"montant": 3310000.0
+},
+{
+"nom": "Seguin Morris Inc.",
+"montant": 4627781.89
+}
+]
+}
 },
 {
 "id": "1294fcb0-5b06-4398-b5f6-7f65c62c8469",
@@ -82950,7 +83082,17 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-07"
+"fermeLe": "2026-12-07",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-08T09:25",
+"soumissions": [
+{
+"nom": "TECKSOL DGE INC.",
+"montant": 679955.2
+}
+]
+}
 },
 {
 "id": "7e354656-4e37-427d-8a42-c7813395a33a",
