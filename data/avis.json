@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-08T17:16",
-"seaoLus": 380,
-"retenus": 382,
-"nouveaux": 17,
+"date": "2026-12-08T20:11",
+"seaoLus": 381,
+"retenus": 383,
+"nouveaux": 1,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -32692,7 +32692,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 90,
 "type": "Maçonnerie",
@@ -32787,7 +32787,7 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 10,
 "type": "Hors sujet",
@@ -32863,7 +32863,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -32938,7 +32938,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -33023,7 +33023,7 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Bâtiment (nos métiers en partie)",
@@ -33111,7 +33111,7 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 10,
 "type": "Hors sujet",
@@ -33188,7 +33188,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -33277,7 +33277,7 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -33381,7 +33381,7 @@
 "restauration"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 85,
 "type": "Maçonnerie",
@@ -33468,7 +33468,7 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -33556,7 +33556,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -33649,7 +33649,7 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 20,
 "type": "Hors sujet",
@@ -33754,7 +33754,7 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 85,
 "type": "Maçonnerie",
@@ -33826,7 +33826,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -33926,7 +33926,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 10,
 "type": "Hors sujet",
@@ -34002,7 +34002,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Hors sujet",
@@ -34096,7 +34096,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -34109,6 +34109,90 @@
 "raison": "Le contrat concerne la pose de planchers et non les métiers de la maçonnerie ou de la charpenterie/menuiserie.",
 "version": 3
 }
+},
+{
+"id": "98fcaf18-040d-466b-9875-c3a17eea2946",
+"numero": "AM011960",
+"titre": "Côte-Nord - Poste aux Outardes - Ajout d'une section 735-315 Kv",
+"organisme": "Hydro-Québec.",
+"regions": [
+"Côte-Nord"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Garantie de soumission: 10.00 %",
+"estimation": null,
+"dureeMois": "37",
+"surDemande": false,
+"fermeture": "2027-02-01T14:00",
+"publie": "2026-12-08T17:55",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
+"72120000 - Construction de bâtiments non résidentiels",
+"72121506 - Construction de centrales électriques"
+],
+"description": "Objet : Côte-Nord - Poste aux Outardes - Ajout d'une section 735-315 Kv\nÀ titre indicatif et sans engagement d'Hydro-Québec, l'ordre de grandeur incluant les options est : entre 40 000 000 $ et 60 000 000 $\nDate limite de réception des plaintes : 04/01/2027\nCommunication des plaintes : https://www.hydroquebec.com/sefco2016/fournisseurs/fourn-plainte.html\nDemande d'information : Doit être adressée au responsable au minimum trois jours ouvrables avant la date et l'heure limites fixées pour la réception des soumissions\nDescription de l'objet : Les travaux faisant l'objet du présent contrat comprennent principalement à l’ajout d’une section 315-735 kV comprenant des travaux d’architecture, de génie civil, d’appareillage électrique et de commande, et ce, en employant du personnel qualifié et en conformité avec les exigences des documents du contrat.\nDe plus, le contrat comprend les travaux suivants :\n•Installation d’un remonte charge;\n•Travaux de remblai d’infrastructure;\n•Construction de bases en béton armé et installation de bases de béton préfabriquées;\n•Charpente d’acier;\n•Drainage;\n•D’installation d’appareillage électrique;\n•Travaux de panneaux de commande;\n•Démantèlement et installation de câble.\nJanete De Toledo, Celeste\nJANETEDETOLEDO.CELESTE@HYDROQUEBEC.COM\nPoste : 7540\nVous pouvez consulter les documents liés à cet avis et soumissionner à partir du lien suivant :\nhttps://fournisseurs.hydroquebec.com/page.aspx/fr/bpm/process_manage_extranet/28144\nHydro-Québec ne s'engage à accepter aucune des propositions reçues.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=98fcaf18-040d-466b-9875-c3a17eea2946",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2027-02-01 Au plus tard 14:00 Heure légale du Québec",
+"adresseDepot": "1500, Robert-Bourassa, 8e Montréal QC CAN H3A3S7",
+"ouverture": null,
+"adresseOuverture": "1500, Robert-Bourassa, 8e Montréal QC CAN H3A3S7"
+},
+"conditions": [],
+"vuLe": "2026-12-08T20:09",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"béton"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"béton",
+"charpente",
+"construction d"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"béton",
+"charpente",
+"construction d"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"béton",
+"charpente",
+"construction d"
+],
+"motsOk": true,
+"nouveau": true
 },
 {
 "id": "merx-3495149355",
@@ -41451,510 +41535,6 @@
 ]
 },
 "estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "9066e683-48d8-453e-be10-6e4c2149d7b6",
-"source": "SEAO",
-"numero": "2026CNT045",
-"titre": "Travaux de réfection de l'entrée principale du stationnement de l'Hôpital de St-Geoges.",
-"organisme": "Santé Québec Chaudière-Appalaches",
-"regions": [
-"Chaudière-Appalaches"
-],
-"fermeture": "2026-09-09T15:00",
-"publie": "2026-08-21T13:37",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=9066e683-48d8-453e-be10-6e4c2149d7b6",
-"fermeArchive": true,
-"fermeLe": "2026-09-09",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-09T15:16",
-"soumissions": [
-{
-"nom": "EXCAVATIONS LAPOINTE & FILS INC.",
-"montant": 318946.06
-},
-{
-"nom": "LES PAVAGES DE BEAUCE LIMITEE",
-"montant": 343436.82
-},
-{
-"nom": "9060-1535 QUÉBEC INC.",
-"montant": 367462.3
-}
-]
-},
-"estimation": 312000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "bb9033b8-53a4-41b6-88de-8511c54eb426",
-"source": "SEAO",
-"numero": "CO2026-6998-AO",
-"titre": "Réhabilitation de fenêtres existantes – CHSLD Donald Berman",
-"organisme": "Santé Québec Centre-Ouest-de-l’Île-de-Montréal Universitaire",
-"regions": [
-"Montréal"
-],
-"fermeture": "2026-09-09T15:00",
-"publie": "2026-08-03T10:00",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=bb9033b8-53a4-41b6-88de-8511c54eb426",
-"fermeArchive": true,
-"fermeLe": "2026-09-09",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-15T11:35",
-"soumissions": [
-{
-"nom": "VITRERIE R.D. LTÉE",
-"montant": 143942.21
-},
-{
-"nom": "CONSTRUCTION DURADEV INC.",
-"montant": 432300.0
-}
-]
-},
-"estimation": 350000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "31f6361e-158f-43c9-9471-7700fb10f78f",
-"source": "SEAO",
-"numero": "HPROG-P230047-C",
-"titre": "Rénovation majeure - Place Pierre-Georges Roy - Phase 1",
-"organisme": "L'office d'habitation Municipal de Lévis",
-"regions": [
-"Capitale-Nationale",
-"Chaudière-Appalaches"
-],
-"fermeture": "2026-09-09T14:00",
-"publie": "2026-06-29T13:12",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=31f6361e-158f-43c9-9471-7700fb10f78f",
-"fermeArchive": true,
-"fermeLe": "2026-09-09",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-10T08:06",
-"soumissions": [
-{
-"nom": "LÉVESQUE & ASSOCIÉS CONSTRUCTION INC.",
-"montant": 3287000.0
-},
-{
-"nom": "CANEVAS CONSTRUCTION INC.",
-"montant": 3337000.0
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "72c50bc4-7297-4ae0-81a6-0828ac4598b1",
-"source": "SEAO",
-"numero": "26-7653",
-"titre": "Reconstruction du Foyer de Groupe Limoilou",
-"organisme": "Santé Québec Capitale-Nationale – Universitaire",
-"regions": [
-"Capitale-Nationale"
-],
-"fermeture": "2026-09-09T14:00",
-"publie": "2026-08-13T13:45",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=72c50bc4-7297-4ae0-81a6-0828ac4598b1",
-"fermeArchive": true,
-"fermeLe": "2026-09-09",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-10T11:19",
-"soumissions": [
-{
-"nom": "LÉVESQUE & ASSOCIÉS CONSTRUCTION INC.",
-"montant": 1350120.0
-},
-{
-"nom": "CONSTRUCTION JC-7 INC.",
-"montant": 1459777.0
-},
-{
-"nom": "ACTION ESTIMATION INC.",
-"montant": 1745900.0
-},
-{
-"nom": "SM CONSTRUCTION INC.",
-"montant": 1819210.84
-},
-{
-"nom": "CONSTRUCTION DURAND INC.",
-"montant": 1833393.55
-}
-]
-},
-"estimation": 1200000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "0242f62c-02db-49ab-a354-43273e8e0da1",
-"source": "SEAO",
-"numero": "DS2026-109-03",
-"titre": "Travaux de réhabilitation des fossés et bassins de rétention",
-"organisme": "Société de Transport de l'Outaouais.",
-"regions": [
-"Outaouais"
-],
-"fermeture": "2026-09-09T14:00",
-"publie": "2026-08-21T14:53",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=0242f62c-02db-49ab-a354-43273e8e0da1",
-"fermeArchive": true,
-"fermeLe": "2026-09-09",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-10T08:53",
-"soumissions": [
-{
-"nom": "Les Pavage Lafleur & Fils Inc.",
-"montant": 292398.9
-},
-{
-"nom": "Les entreprises Le-Bo Construction inc.",
-"montant": 426135.7
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "7d2a489f-2290-4c59-9a9c-5f07669756e2",
-"source": "SEAO",
-"numero": "26-055 - 132247615",
-"titre": "Réfection de bassins de toiture - Collège Saint-Louis",
-"organisme": "Centre de services scolaire Marguerite-Bourgeoys",
-"regions": [
-"Montréal"
-],
-"fermeture": "2026-09-09T13:30",
-"publie": "2026-07-09T09:33",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=7d2a489f-2290-4c59-9a9c-5f07669756e2",
-"fermeArchive": true,
-"fermeLe": "2026-09-09",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-09T13:52",
-"soumissions": [
-{
-"nom": "Les Couvreurs Duro-Toit Inc.",
-"montant": 357000.0
-},
-{
-"nom": "Toiture Perreault Inc.",
-"montant": 437285.0
-},
-{
-"nom": "J. Raymond et Fils Inc.",
-"montant": 525000.0
-},
-{
-"nom": "LES COUVERTURES ST-LÉONARD INC.",
-"montant": 718100.0
-}
-]
-},
-"estimation": 419463,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "18504f67-c32a-43a8-bda0-875037402cd8",
-"source": "SEAO",
-"numero": "306959",
-"titre": "Travaux sur demande de menuiserie pour les logements occupés et aires communes",
-"organisme": "OMH de Montréal (OMHM)",
-"regions": [
-"Montréal"
-],
-"fermeture": "2026-09-09T11:00",
-"publie": "2026-08-03T15:20",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=18504f67-c32a-43a8-bda0-875037402cd8",
-"fermeArchive": true,
-"fermeLe": "2026-09-09",
-"nouveau": false
-},
-{
-"id": "66da4f72-3798-4071-9855-b7ad44c9cb07",
-"source": "SEAO",
-"numero": "1173",
-"titre": "Réfection de la toiture du chalet du Parc Primeau - Arrondissement de Montréal Nord.",
-"organisme": "Ville de Montréal - Arrondissement Montreal-Nord.",
-"regions": [
-"Montréal"
-],
-"fermeture": "2026-09-09T11:00",
-"publie": "2026-08-12T15:15",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=66da4f72-3798-4071-9855-b7ad44c9cb07",
-"fermeArchive": true,
-"fermeLe": "2026-09-09",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-09T11:42",
-"soumissions": [
-{
-"nom": "J. Raymond et Fils Inc.",
-"montant": 287322.53
-},
-{
-"nom": "LES COUVERTURES ST-LÉONARD INC.",
-"montant": 372404.03
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "7125af53-9958-4937-b74a-f2cb6e9baa32",
-"source": "SEAO",
-"numero": "CHE-2026-26-048",
-"titre": "RÉFECTION DE TOITURE-CENTRE COMMUNAUTAIRE DE CHEVERY",
-"organisme": "Municipalité de la Côte-Nord-du-Golfe-du-Saint-Laurent",
-"regions": [
-"Côte-Nord"
-],
-"fermeture": "2026-09-09T11:00",
-"publie": "2026-08-17T15:35",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=7125af53-9958-4937-b74a-f2cb6e9baa32",
-"fermeArchive": true,
-"fermeLe": "2026-09-09",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-11T11:56",
-"soumissions": [
-{
-"nom": "GROUPE D'INVESTISSEMENT ET DE DEVELOPPEMENT COMMUNAUTAIRE MECATINA INC.",
-"montant": 297325.35
-},
-{
-"nom": "KESI Construction (9210-5170 Québec Inc.)",
-"montant": 459069.88
-},
-{
-"nom": "LES ENTREPRISES PROTEAU ET GARNEAU INC.",
-"montant": 733570.62
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "a5373014-a663-4532-ab92-d171d25c6329",
-"source": "SEAO",
-"numero": "24-368",
-"titre": "CBG - Réfection de la toiture nord",
-"organisme": "Centre de services scolaire de Sorel-Tracy",
-"regions": [
-"Montérégie"
-],
-"fermeture": "2026-09-09T11:00",
-"publie": "2026-08-11T08:31",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=a5373014-a663-4532-ab92-d171d25c6329",
-"fermeArchive": true,
-"fermeLe": "2026-09-09",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-09T12:37",
-"soumissions": [
-{
-"nom": "Construction Sorel Ltée.",
-"montant": 623777.0
-},
-{
-"nom": "TOITURE ALPHA",
-"montant": 744000.0
-},
-{
-"nom": "LES COUVERTURES ST-LÉONARD INC.",
-"montant": 751700.0
-}
-]
-},
-"estimation": 575000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "536895c3-b4a7-4492-afdf-03f2bbcc8aea",
-"source": "SEAO",
-"numero": "Réno-01",
-"titre": "Réno-Logements, Cowansville et Lac-Brome",
-"organisme": "Centre de Services Régional de Montérégie-Est",
-"regions": [
-"Estrie",
-"Montréal",
-"Montérégie",
-"Centre-du-Québec"
-],
-"fermeture": "2026-09-09T10:30",
-"publie": "2026-08-19T12:15",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=536895c3-b4a7-4492-afdf-03f2bbcc8aea",
-"fermeArchive": true,
-"fermeLe": "2026-09-09",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-09T10:44",
-"soumissions": [
-{
-"nom": "Le Groupe Ultra",
-"montant": 381792.0
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "d92a974e-5c7c-488f-8fc0-450f126cbc41",
-"source": "SEAO",
-"numero": "2026-096-AO-GIR",
-"titre": "Remplacement de la toiture, des linteaux, des allèges, des scellants et travaux de peinture au 2290, rue Saint-Antoine Ouest, à Montréal",
-"organisme": "Société d'habitation et de développement de Montréal",
-"regions": [
-"Montréal"
-],
-"fermeture": "2026-09-09T10:30",
-"publie": "2026-08-05T10:16",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=d92a974e-5c7c-488f-8fc0-450f126cbc41",
-"fermeArchive": true,
-"fermeLe": "2026-09-09",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-10T14:36",
-"soumissions": [
-{
-"nom": "Groupe Balex inc.",
-"montant": 250185.6
-},
-{
-"nom": "Construction Camelot Inc.",
-"montant": 259153.65
-},
-{
-"nom": "XO Construction Inc.",
-"montant": 269731.35
-},
-{
-"nom": "CONSTRUCTION MACBEC INC.",
-"montant": 300274.46
-},
-{
-"nom": "MGB ASSOCIÉS INC.",
-"montant": 314737.16
-},
-{
-"nom": "CONSTRUCTION M.B. (2014) INC.",
-"montant": 348086.8
-},
-{
-"nom": "CONSTRUCTION J.-G. LESSARD & FILS INC.",
-"montant": 447252.75
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "70a14644-4326-4130-90b9-51a705ee0e63",
-"source": "SEAO",
-"numero": "24ODA803",
-"titre": "Agrandissement et réaménagement CPDA",
-"organisme": "W8banaki",
-"regions": [
-"Centre-du-Québec"
-],
-"fermeture": "2026-09-09T10:00",
-"publie": "2026-08-10T09:29",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=70a14644-4326-4130-90b9-51a705ee0e63",
-"fermeArchive": true,
-"fermeLe": "2026-09-09",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-10T06:13",
-"soumissions": [
-{
-"nom": "LIXM ENTREPRENEUR GÉNÉRAL INC.",
-"montant": 2307811.25
-},
-{
-"nom": "CR Nouvel-Air 2018 inc.",
-"montant": 2308745.0
-},
-{
-"nom": "Construction Richard Champagne Inc.",
-"montant": 2499228.32
-},
-{
-"nom": "Enexco inc.",
-"montant": 2519000.0
-},
-{
-"nom": "Construction Danoco inc.",
-"montant": 2696882.36
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "2cfa74d7-9eae-4e80-9fab-4638f33dedd6",
-"source": "SEAO",
-"numero": "085-240-43176",
-"titre": "085-240-43176 - École internationale Lucille-Teasdale - Modernisation de la sous-station électrique",
-"organisme": "Centre de services scolaire Marie-Victorin",
-"regions": [
-"Montérégie"
-],
-"fermeture": "2026-09-09T10:00",
-"publie": "2026-08-17T14:47",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=2cfa74d7-9eae-4e80-9fab-4638f33dedd6",
-"fermeArchive": true,
-"fermeLe": "2026-09-09",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-10T08:07",
-"soumissions": [
-{
-"nom": "J.L. PRIEST INC.",
-"montant": 359899.0
-},
-{
-"nom": "LA CIE ÉLECTRIQUE BRITTON LTÉE",
-"montant": 368965.0
-},
-{
-"nom": "SENTERRE INC.",
-"montant": 435500.35
-},
-{
-"nom": "Ebacher Électrique inc.",
-"montant": 497832.42
-}
-]
-},
-"estimation": 285000,
 "fourchette": null,
 "estimationVerifiee": true
 },
@@ -75405,7 +74985,25 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-30"
+"fermeLe": "2026-11-30",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-11-30T12:54",
+"soumissions": [
+{
+"nom": "CONSTRUCTION RDF",
+"montant": 173940.0
+},
+{
+"nom": "Construction L. Grenier",
+"montant": 234430.0
+},
+{
+"nom": "Construction Ludec Inc.",
+"montant": 314187.0
+}
+]
+}
 },
 {
 "id": "9a2a679e-715d-4959-bdd4-7f669c0cef62",
@@ -83097,7 +82695,49 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-07"
+"fermeLe": "2026-12-07",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-08T07:53",
+"soumissions": [
+{
+"nom": "9496-1687 Québec inc.",
+"montant": 1353206.0
+},
+{
+"nom": "Anjalec Construction Inc.",
+"montant": 1463674.0
+},
+{
+"nom": "CONSTRUCTION SAVCO INC.",
+"montant": 1529258.0
+},
+{
+"nom": "IMMOBILIER BELMON INC.",
+"montant": 1539839.53
+},
+{
+"nom": "LES CONSTRUCTIONS DANI BUCCI INC.",
+"montant": 1558333.0
+},
+{
+"nom": "NORGEREQ LTÉE",
+"montant": 1583000.0
+},
+{
+"nom": "ARDEC CONSTRUCTION INC.",
+"montant": 1642000.0
+},
+{
+"nom": "TROICÉ CONSTRUCTION INC.",
+"montant": 1706177.0
+},
+{
+"nom": "CONSTRUCTION L. MORIN INC.",
+"montant": 1706721.23
+}
+]
+}
 },
 {
 "id": "3f1b85d3-1db3-47d3-91fb-d29ac43d091a",
