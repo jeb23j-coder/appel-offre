@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-09T20:20",
+"date": "2026-12-10T00:30",
 "seaoLus": 375,
 "retenus": 377,
-"nouveaux": 15,
+"nouveaux": 0,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -32420,7 +32420,7 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 20,
 "type": "Hors sujet",
@@ -32495,7 +32495,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -32567,7 +32567,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -32658,7 +32658,7 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 20,
 "type": "Hors sujet",
@@ -32734,7 +32734,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -32850,7 +32850,7 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 90,
 "type": "Maçonnerie",
@@ -32955,7 +32955,7 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 40,
 "type": "Hors sujet",
@@ -33070,7 +33070,7 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 90,
 "type": "Maçonnerie",
@@ -33175,7 +33175,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Hors sujet",
@@ -33282,7 +33282,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 95,
 "type": "Maçonnerie",
@@ -33367,7 +33367,7 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Bâtiment (nos métiers en partie)",
@@ -33469,7 +33469,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 75,
 "type": "Bâtiment (nos métiers en partie)",
@@ -33561,7 +33561,7 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -33658,7 +33658,7 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Bâtiment (nos métiers en partie)",
@@ -33747,7 +33747,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -82946,7 +82946,49 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-07"
+"fermeLe": "2026-12-07",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-09T12:31",
+"soumissions": [
+{
+"nom": "D.L.S. CONSTRUCTION INC.",
+"montant": 0.0
+},
+{
+"nom": "Call Fred Inc ( Appelle Fred )",
+"montant": 382608.0
+},
+{
+"nom": "LALONDE CANTIN CONSTRUCTION & ASSOCIÉS CANADA INC.",
+"montant": 391600.0
+},
+{
+"nom": "6739741 CANADA INC.",
+"montant": 397790.0
+},
+{
+"nom": "DEFRAN INCORPORÉE",
+"montant": 430422.0
+},
+{
+"nom": "Glazer Construction Inc.",
+"montant": 439000.0
+},
+{
+"nom": "BOLESS INC.",
+"montant": 449900.0
+},
+{
+"nom": "Bouladier Entrepreneur Général (4138961 Canada Inc.)",
+"montant": 487222.0
+},
+{
+"nom": "TMR3 Couvreur Inc.",
+"montant": 499750.0
+}
+]
+}
 },
 {
 "id": "4fb2df84-bf51-4467-9e48-2d2421c54544",

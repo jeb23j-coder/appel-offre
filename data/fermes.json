@@ -49013,7 +49013,49 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-07"
+"fermeLe": "2026-12-07",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-09T12:31",
+"soumissions": [
+{
+"nom": "D.L.S. CONSTRUCTION INC.",
+"montant": 0.0
+},
+{
+"nom": "Call Fred Inc ( Appelle Fred )",
+"montant": 382608.0
+},
+{
+"nom": "LALONDE CANTIN CONSTRUCTION & ASSOCIÉS CANADA INC.",
+"montant": 391600.0
+},
+{
+"nom": "6739741 CANADA INC.",
+"montant": 397790.0
+},
+{
+"nom": "DEFRAN INCORPORÉE",
+"montant": 430422.0
+},
+{
+"nom": "Glazer Construction Inc.",
+"montant": 439000.0
+},
+{
+"nom": "BOLESS INC.",
+"montant": 449900.0
+},
+{
+"nom": "Bouladier Entrepreneur Général (4138961 Canada Inc.)",
+"montant": 487222.0
+},
+{
+"nom": "TMR3 Couvreur Inc.",
+"montant": 499750.0
+}
+]
+}
 },
 {
 "id": "4fb2df84-bf51-4467-9e48-2d2421c54544",
