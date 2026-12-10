@@ -32420,7 +32420,19 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 20,
+"type": "Hors sujet",
+"resume": "Le contrat concerne les travaux correctifs du réseau géothermique du centre administratif de Lebourgneuf, visant principalement le remplacement des équipements de chauffage et de climatisation par une nouvelle thermopompe. Le montant estimé se situe entre 500 000 $ et 1 000 000 $.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Ce contrat concerne principalement les travaux de chauffage/climatisation et non la maçonnerie ou la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "58225fab-e298-4e23-a9de-785c6be82234",
@@ -32483,7 +32495,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Le projet concerne l'aménagement d'une salle de serveurs dans un collège, et les travaux sont en milieu occupé. Le montant estimé est de 325 000 $ pour une durée prévue de 5 mois.",
+"pointsAttention": [
+"milieu occupé"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet n'implique aucun travail de maçonnerie, charpenterie ou menuiserie.",
+"version": 3
+}
 },
 {
 "id": "dbb43bb4-50e3-4daf-816e-686bd4cbc665",
@@ -32543,7 +32567,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Cet avis d'appel d'offres concerne des opportunités de soumission pour l'Aéroport de Montréal (ADM) et indique que les documents seront disponibles via une plateforme électronique. Il ne contient aucune description détaillée des travaux.",
+"pointsAttention": [
+"Aucun"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'avis ne décrit aucun travaux de maçonnerie, charpenterie ou menuiserie, et concerne l'infrastructure de l'aéroport.",
+"version": 3
+}
 },
 {
 "id": "68d066ab-89f4-4e3c-ac4c-79fd55056162",
@@ -32622,7 +32658,19 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 20,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la mise aux normes et la réfection d'un bassin de rétention d'eau pluviales pour l'École de technologie supérieure à Montréal. Le projet est estimé à 365 000 $ et la durée prévue est de 6 mois.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet n'est pas lié aux métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "642ab3ef-01a6-4278-b33a-73a725d52371",
@@ -32686,7 +32734,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la modification de la protection incendie (installation de gicleurs) pour des salles de télécom et de régie au Centre des congrès de Québec. La durée prévue est de 3 mois pour un montant estimé de 180 000 $.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet n'implique ni maçonnerie/briquetage ni charpenterie/menuiserie, ce qui est hors de la cible de l'entreprise.",
+"version": 3
+}
 },
 {
 "id": "fb288c62-5ab5-4eec-8d7b-1e831f079d1f",
@@ -32790,7 +32850,19 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 90,
+"type": "Maçonnerie",
+"resume": "Le projet consiste en la remise à neuf complète de l'enveloppe du Manoir Roger-Bernard, incluant le dégarnissage et la reconstruction des murs extérieurs avec ajout d'isolation et de parement, ainsi que le remplacement des fenêtres et portes extérieures. Les travaux touchent également le garage, les aménagements extérieurs et les rampes d'accès.",
+"pointsAttention": [
+"Milieu occupé (logements occupés par des personnes âgées)"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le projet est centré sur la réfection de l'enveloppe du bâtiment (maçonnerie et menuiserie/fenêtres) et correspond parfaitement aux critères recherchés.",
+"version": 3
+}
 },
 {
 "id": "7ba88aef-2ccf-4a0a-be78-3119e0715cc1",
@@ -32883,7 +32955,20 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 40,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne l'agrandissement et le réaménagement de locaux intérieurs d'environ 150 m² dans un bâtiment institutionnel occupé. Les travaux incluent la reconfiguration des espaces intérieurs, l'ajout/modification de cloisons et de portes, ainsi que la réfection des finis intérieurs (planchers, plafonds, peinture).",
+"pointsAttention": [
+"visite obligatoire",
+"milieu occupé"
+],
+"recommandation": "No-go",
+"mode": "Sous-traitance",
+"raison": "Le projet se concentre sur les finitions intérieures et les cloisons, ce qui n'est pas le cœur de métier de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "d0ccf9fb-0977-40cd-ad02-81378ad276ed",
@@ -32985,7 +33070,19 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 90,
+"type": "Maçonnerie",
+"resume": "Le projet consiste en une réhabilitation majeure d'un bâtiment scolaire incluant le remplacement de parements de brique extérieur et de fenêtres, ainsi que la rénovation de certaines parties intérieures. La durée prévue pour ce projet est de 5 mois.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le contrat inclut explicitement le remplacement de parements de brique, ce qui correspond directement au cœur de métier de la maçonnerie.",
+"version": 3
+}
 },
 {
 "id": "6d629987-28c1-4902-ac44-90a92b3e1323",
@@ -33078,7 +33175,20 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la rénovation intérieure de l'école primaire Carle, incluant la réfection des salles de bain, bureaux, reprographie et accès au toit, ainsi que les travaux mécaniques et électriques associés. La durée prévue pour les travaux est de deux mois.",
+"pointsAttention": [
+"Visite obligatoire prévue le 6 janvier 2027 à 9 h.",
+"Délai de travaux : début le 28 juin 2027, fin au plus tard le 20 août 2027. Interdiction de travaux du 24 juillet au 8 août 2027."
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Bien que le projet soit une rénovation intérieure, il inclut des travaux qui peuvent toucher à la maçonnerie ou à la charpenterie (selon la nature exacte des travaux de réfection des salles de bain et de l'accès au toit), ce qui justifie une vérification pour voir si l'entreprise peut soumissionner ou sous-traiter des lots pertinents.",
+"version": 3
+}
 },
 {
 "id": "08f6158d-2035-416b-a344-40b4d4d9bcf4",
@@ -33172,7 +33282,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 95,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne le rejointoiement de la maçonnerie de l'École Jean-Nicolet. Le projet est estimé à 521 084,34 $ et la durée prévue est de 6 mois.",
+"pointsAttention": [
+"Rencontre d’information / visite des lieux recommandée."
+],
+"recommandation": "Go",
+"mode": "Soumission directe",
+"raison": "Le contrat est directement lié à un métier principal (rejointoiement de maçonnerie) et l'entreprise est qualifiée dans ce domaine.",
+"version": 3
+}
 },
 {
 "id": "d644c3ff-e3f5-421d-8673-fca112d1dae6",
@@ -33245,7 +33367,19 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne la rénovation des blocs sanitaires aux 1er et 2e étages du pavillon Lucien-Brault. La durée prévue est de 4 mois pour un montant estimé de 500 000 $.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un bâtiment nécessitant des travaux de rénovation, mais la description ne spécifie pas clairement que la maçonnerie ou la charpenterie est le travail principal.",
+"version": 3
+}
 },
 {
 "id": "23b9082d-d7ff-4791-bf38-ff971ad41d69",
@@ -33335,7 +33469,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 75,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "Le projet concerne le remplacement de panneaux de distribution et d'éclairage ainsi que la réfection de l'enveloppe extérieure d'une école primaire. La durée prévue est de 3 mois et le montant estimé est de 1013519 $.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le contrat inclut la réfection de l'enveloppe extérieure, ce qui touche à la maçonnerie et/ou la charpenterie, et il s'agit d'un projet scolaire.",
+"version": 3
+}
 },
 {
 "id": "b565d07a-ab0c-4d3f-8e0c-b654b3b6f506",
@@ -33415,7 +33561,20 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Le contrat concerne la réfection d'un plancher de biofiltration (biodrof) dans une station de traitement des eaux usées. Les travaux incluent le démantèlement, l'inspection, la réparation et la reconstruction du plancher selon les plans du fabricant.",
+"pointsAttention": [
+"délai court",
+"contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat ne concerne ni la maçonnerie/briquetage ni la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "6e65110b-370c-45b5-8719-a04ad28d6ec1",
@@ -33499,7 +33658,20 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne la réfection et le réaménagement des locaux au RDC Est du siège social de la SAQ, incluant l'adaptation des infrastructures architecturales, mécaniques, électriques, etc. Le projet est divisé en plusieurs phases sur une durée prévue de 11 mois.",
+"pointsAttention": [
+"Délai de réalisation en plusieurs phases",
+"Impératifs opérationnels et calendrier serré"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le contrat est un projet de construction/réfection de bâtiment où les métiers de maçonnerie et charpenterie/menuiserie pourraient être inclus dans les lots, mais le titre général est trop large pour être une recommandation directe.",
+"version": 3
+}
 },
 {
 "id": "d63bbdc4-2ea3-4cbe-84c0-4134a359441c",
@@ -33575,7 +33747,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la modernisation des contrôles du chauffage, la centralisation des systèmes mécaniques, la ventilation de la chaufferie et des interventions connexes en architecture, structure et électricité, incluant des travaux en présence d'amiante.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet est centré sur le chauffage, la ventilation et l'électricité, et n'a pas de lien direct avec la maçonnerie ou la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
