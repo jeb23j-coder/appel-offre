@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-10T00:30",
+"date": "2026-12-10T03:04",
 "seaoLus": 375,
 "retenus": 377,
 "nouveaux": 0,
@@ -74753,7 +74753,29 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-30"
+"fermeLe": "2026-11-30",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-03T14:30",
+"soumissions": [
+{
+"nom": "Soucy Aquatik inc.",
+"montant": 328368.6
+},
+{
+"nom": "Groupe Mécano Inc.",
+"montant": 337732.16
+},
+{
+"nom": "CIMENT PROJETÉ ET PISCINES ORLÉANS INC. (Historique 1)",
+"montant": 370840.37
+},
+{
+"nom": "PISCINES ET SPAS POSEIDON INC.",
+"montant": 482883.5
+}
+]
+}
 },
 {
 "id": "dcdee981-8c8d-430e-9d36-d269a12fd217",
