@@ -30988,7 +30988,19 @@
 "fenêtre"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 60,
+"type": "Maçonnerie",
+"resume": "Le projet implique l'ajout de contreventements à l'intérieur du bâtiment et le remplacement de certaines fenêtres. La durée prévue est de 3 mois pour un montant estimé à 220 000 $.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "Go",
+"mode": "Soumission directe",
+"raison": "Le projet inclut le remplacement de fenêtres, ce qui touche à la menuiserie, et l'ajout de contreventements qui peut impliquer des travaux de maçonnerie ou de structure, ce qui est pertinent pour l'entreprise.",
+"version": 3
+}
 },
 {
 "id": "6c487481-225c-48d8-9b99-e9a7b67204ce",
@@ -31085,7 +31097,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 100,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne la réfection de la maçonnerie de l'école Sutton Elementary. Les travaux incluent spécifiquement la maçonnerie, le briquetage et le rejointoiement.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "Go",
+"mode": "Soumission directe",
+"raison": "Le contrat est centré sur la maçonnerie et le briquetage, ce qui correspond parfaitement aux compétences de l'entreprise.",
+"version": 3
+}
 },
 {
 "id": "25a5159c-9481-4f3d-9a56-33eeb91c3def",
@@ -31145,7 +31169,23 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la fourniture, la conception, l'installation et la mise en service d'un système d'éclairage DEL sportif sur la structure existante du Centre sportif Desjardins.",
+"pointsAttention": [
+"visite obligatoire",
+"délai court",
+"cote de sécurité",
+"milieu occupé",
+"contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet concerne l'éclairage et les travaux électriques, ce qui n'est pas dans le domaine de la maçonnerie, du briquetage ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "a65b575d-27e3-4321-9ec1-d9e79ec29521",
@@ -31211,7 +31251,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne l'entretien préventif des disjoncteurs 600V pour un immeuble à Montréal. La durée prévue du contrat est de 12 mois pour un montant estimé de 400 000 $.",
+"pointsAttention": [
+"Aucun"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres concerne l'entretien électrique et non les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "a53beaa2-f6de-440d-9053-b07674fed259",
@@ -31302,7 +31354,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 60,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne la rénovation de l'enveloppe et le remplacement des fenêtres d'une école de 6189 m² à Montréal. La durée prévue pour la réalisation des travaux est de 68 semaines.",
+"pointsAttention": [
+"Visite obligatoire le 06 janvier 2027 à 10h00"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est centré sur la rénovation de l'enveloppe du bâtiment, ce qui implique potentiellement des travaux de maçonnerie (façade) et/ou de menuiserie (fenêtres), mais le cœur n'est pas exclusivement l'un ou l'autre des métiers.",
+"version": 3
+}
 },
 {
 "id": "e807bee3-b874-4db8-976b-7bc55878fa57",
@@ -31379,7 +31443,19 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la réfection de plusieurs bassins de toiture. Les travaux sont situés à Saint-Hyacinthe.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne exclusivement la toiture et n'inclut aucun des corps de métier ciblés (maçonnerie ou charpenterie/menuiserie).",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
