@@ -49692,7 +49692,37 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-08"
+"fermeLe": "2026-12-08",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-10T08:35",
+"soumissions": [
+{
+"nom": "P4 Construction",
+"montant": 2827289.88
+},
+{
+"nom": "JOMACO inc.",
+"montant": 3164049.1
+},
+{
+"nom": "CORPORATION DE CONSTRUCTION GERMANO",
+"montant": 3232831.0
+},
+{
+"nom": "Anjalec Construction Inc.",
+"montant": 3288691.0
+},
+{
+"nom": "9140-2594 QUÉBEC INC.",
+"montant": 3348800.0
+},
+{
+"nom": "MAÇONNERIE RAINVILLE & FRÈRES INC.",
+"montant": 3844994.0
+}
+]
+}
 },
 {
 "id": "2c365c0a-73b0-41e2-b564-a6c0bf7ee2c5",
