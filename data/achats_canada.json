@@ -1,76 +1,12 @@
 {
  "meta": {
-  "date": "2026-12-09T19:56",
+  "date": "2026-12-10T22:33",
   "source": "AchatsCanada (CanadaBuys), données ouvertes du gouvernement du Canada",
   "licence": "Licence du gouvernement ouvert – Canada",
   "url": "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
-  "lus": 973
+  "lus": 978
  },
  "avis": [
-  {
-   "id": "ac-cb-345-47503948",
-   "source": "Achats Canada",
-   "numero": "9K001-S27-0120",
-   "titre": "Refit Fauteuils de bureau",
-   "organisme": "Agence de développement économique du Canada pour les régions du Québec (DEC)",
-   "regions": [
-    "Gaspésie–Îles-de-la-Madeleine"
-   ],
-   "typeAvis": "Demande de propositions",
-   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "001",
-   "cautionSoumission": "Voir les documents",
-   "estimation": null,
-   "fermeture": "2026-12-10T14:00",
-   "publie": "2026-11-25",
-   "debutPrevu": "2026-12-24",
-   "categorie": "Fédéral – construction",
-   "unspsc": [
-    "Mobilier de bureau",
-    "Service d'installation ou de reconfiguration de mobilier de bureau"
-   ],
-   "livraison": [
-    "Québec",
-    "Gaspé",
-    "Québec (sauf RCN)",
-    "Gaspésie–Îles-de-la-Madeleine"
-   ],
-   "contact": "Alexandre Parenteau · alexandre.parenteau@dec-ced.gc.ca · (438) 458-3156",
-   "description": "Le présent APM est émis conformément à l’arrangement en matière d’approvisionnement (AMA) no E60PQ-120001/H de TPSGC, et il concerne un besoin des catégories suivantes définies dans l’AMA :\r\n\r\n- Catégorie Fauteuils de bureau\r\n\r\nDéveloppement économique Canada pour les régions du Québec a un besoin d’acheter des produits d’ameublement et de les faire livrer et installer à Gaspé, Québec, Gaspésie-Îles-de-la-Madeleine avant le 15 mars 2027.\r\n\r\nLe présent APM concerne un besoin devant faire l’objet d’une demande de soumissions auprès des fournisseurs généraux (titulaires d’un AMA). Toutefois, si 2 entreprises autochtones ou plus présentent une soumission, le marché est réservé dans le cadre de la SAEA (seules les entreprises autochtones qui ont présenté une soumission seraient évaluées).\r\n\r\nCe besoin comporte des exigences relatives à la sécurité. Pour obtenir de plus amples renseignements, consulter le document de demande de soumissions.",
-   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-345-47503948"
-  },
-  {
-   "id": "ac-cb-112-78372178",
-   "source": "Achats Canada",
-   "numero": "9K001-S27-0117",
-   "titre": "Refit Mobilier de bureau Gaspésie",
-   "organisme": "Agence de développement économique du Canada pour les régions du Québec (DEC)",
-   "regions": [
-    "Gaspésie–Îles-de-la-Madeleine"
-   ],
-   "typeAvis": "Demande de propositions",
-   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "001",
-   "cautionSoumission": "Voir les documents",
-   "estimation": null,
-   "fermeture": "2026-12-10T14:00",
-   "publie": "2026-11-25",
-   "debutPrevu": "2026-12-24",
-   "categorie": "Fédéral – construction",
-   "unspsc": [
-    "Mobilier de bureau",
-    "Service d'installation ou de reconfiguration de mobilier de bureau"
-   ],
-   "livraison": [
-    "Québec",
-    "Gaspésie–Îles-de-la-Madeleine",
-    "Québec (sauf RCN)",
-    "Gaspé"
-   ],
-   "contact": "Alexandre Parenteau · alexandre.parenteau@dec-ced.gc.ca · (438) 458-3156",
-   "description": "Le présent APM est émis conformément à l’arrangement en matière d’approvisionnement (AMA) no E60PQ-140003/D de TPSGC, et il concerne un besoin des catégories suivantes définies dans l’AMA :\r\n\r\n- Catégorie 1 : Système panneaux d’interconnexion et de poste de travail;\r\n- Catégorie 2 : Produits pour les surfaces de travail;\r\n- Catégorie 3 : Produits de classement et de rangement;\r\n- Catégorie 6 : Produits de collaboration.\r\n\r\nDéveloppement économique Canada pour les régions du Québec a un besoin d’acheter des produits d’ameublement et de les faire livrer et installer à Gaspé, Québec, Gaspésie-Îles-de-la-Madeleine avant le 15 mars 2027.\r\n\r\nLe présent APM concerne un besoin devant faire l’objet d’une demande de soumissions auprès des fournisseurs généraux (titulaires d’un AMA).\r\nToutefois, si 2 entreprises autochtones ou plus présentent une soumission, le marché est réservé dans le cadre de la SAEA (seules les entreprises autochtones qui ont présenté une soumission seraient évaluées).\r\n\r\nCe besoin comporte des exigences relatives à la sécurité. Pour obtenir de plus amples renseignements, consulter le document de demande de soumissions. \r\n\r\nLes ficher CAO seront fournis sur demande. Veuillez nous contacter à l'adresse suivante : approvisionnements@dec-ced.gc.ca et mettre en Cc alexandre.parenteau@dec-ced.gc.ca. Nous vous répondrons dans un délai de 24 heures.",
-   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-112-78372178"
-  },
   {
    "id": "ac-cb-800-75831340",
    "source": "Achats Canada",
@@ -293,7 +229,7 @@
    ],
    "typeAvis": "Demande de propositions",
    "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "006",
+   "modification": "007",
    "cautionSoumission": "Voir les documents",
    "estimation": null,
    "fermeture": "2026-12-17T14:00",
@@ -375,14 +311,14 @@
    ],
    "livraison": [
     "Colombie-Britannique",
-    "Ontario (sauf RCN)",
     "Canada",
+    "Ontario (sauf RCN)",
+    "Saskatchewan",
+    "Terre-Neuve-et-Labrador",
     "Nouvelle-Écosse",
     "Île-du-Prince-Édouard",
     "Région de la capitale nationale (RCN)",
-    "Terre-Neuve-et-Labrador",
     "Nouveau-Brunswick",
-    "Saskatchewan",
     "Alberta",
     "Québec (sauf RCN)",
     "Manitoba"
@@ -459,7 +395,7 @@
    ],
    "typeAvis": "Demande de propositions",
    "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "001",
+   "modification": "002",
    "cautionSoumission": "Voir les documents",
    "estimation": null,
    "fermeture": "2027-01-07T14:00",
@@ -563,8 +499,8 @@
    ],
    "livraison": [
     "Canada",
-    "Région de la capitale nationale (RCN)",
-    "Ottawa"
+    "Ottawa",
+    "Région de la capitale nationale (RCN)"
    ],
    "contact": "Alexandra Cleave · acleave@bch-mc.ca",
    "description": "Cette demande de propositions (DDP) est lancée afin d’obtenir les services professionnels d’un entrepreneur pour la propriété située au 1495, chemin Heron, à Ottawa (Ontario).",
@@ -631,6 +567,39 @@
    "contact": "Marc-Antoine Cuerrier · marc-antoine.cuerrier@bgis.com · (343) 571-8867",
    "description": "La Société souhaite retenir les services d’un gérant de construction (le « Gérant de construction ») pour la réalisation des travaux liés au réaménagement d’un ancien site de Transports Canada connu sous le nom de Pointe-de-Longueuil, situé à Longueuil (Québec).\r\n\r\nLa présente demande de propositions (la « DDP ») vise à solliciter des propositions de services de gérance de construction pour la planification, la coordination et l'exécution des travaux associés au Projet.\r\n\r\nLe Projet sera réalisé selon une approche phasée. Sous réserve de l’obtention des autorisations et approbations requises, la première phase devrait débuter au printemps 2027 et comprendra notamment les travaux préparatoires, les activités de réhabilitation environnementale, ainsi que la conception et la réalisation des infrastructures horizontales nécessaires au développement futur du Site.\r\n\r\nLe Gérant de construction agira à titre de responsable de la gestion globale des travaux. À ce titre, il assurera notamment la planification et la coordination des activités de chantier, la gestion de la logistique et de la circulation, la mise en œuvre et le suivi des mesures de santé et sécurité, le soutien aux processus d’approvisionnement et d’attribution des contrats, ainsi que la supervision de l’exécution des travaux d’infrastructure.\r\n\r\nLe réaménagement complet du Site est prévu sur un horizon d’environ 10 à 15 ans et sera réalisé en plusieurs phases subséquentes. À terme, le Projet donnera lieu à la création d’un quartier à usage mixte intégrant des composantes résidentielles, commerciales, institutionnelles, communautaires et des espaces publics de qualité, contribuant ainsi à la revitalisation et au développement durable du secteur.",
    "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-189-50499867"
+  },
+  {
+   "id": "ac-cb-498-86450743",
+   "source": "Achats Canada",
+   "numero": "BCH2026-250-01-001",
+   "titre": "Services de gestion de la construction - Pointe-de-Longueuil",
+   "organisme": "Société immobilière du Canada Limitée (SIC)",
+   "regions": [
+    "Montérégie"
+   ],
+   "typeAvis": "Demande de propositions",
+   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
+   "modification": "001",
+   "cautionSoumission": "Voir les documents",
+   "estimation": null,
+   "fermeture": "2027-02-05T16:00",
+   "publie": "2026-12-09",
+   "debutPrevu": null,
+   "categorie": "Fédéral – construction",
+   "unspsc": [
+    "Services de construction lourde",
+    "Services de construction de routes et d'autoroutes",
+    "Services de construction d'infrastructure et services d'asphaltage et de surfaçage",
+    "Services d'aménagement de terrain",
+    "Services de location et de crédit-bail de machinerie et de matériel de construction"
+   ],
+   "livraison": [
+    "Québec (sauf RCN)",
+    "Canada"
+   ],
+   "contact": "Marc-Antoine Cuerrier · marc-antoine.cuerrier@bgis.com · (343) 571-8867",
+   "description": "Avis#1\r\nLes documents suivants sont publiés à titre d'information générale: \r\n\r\nPresentation: Optional Information Session \r\nNom du document: \r\nRFP BCH2026-250-01 Optional Information Session EN BCH 2026-12-07.PDF \r\n\r\nPrésentation: Session d’information facultative \r\nNom du document: \r\nDDP BCH2026-250-01 Session d’Information facultative FR MC 2026-12-07.PDF",
+   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-498-86450743"
   },
   {
    "id": "ac-WS4128712580-Doc4128852077",
