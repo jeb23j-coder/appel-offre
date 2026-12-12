@@ -48746,7 +48746,25 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-07"
+"fermeLe": "2026-12-07",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-10T08:41",
+"soumissions": [
+{
+"nom": "LES ENTREPRISES N.R. BROSSEAU INC.",
+"montant": 418400.0
+},
+{
+"nom": "RALVEC CONSTRUCTION INC",
+"montant": 438777.0
+},
+{
+"nom": "CORENOV CONSTRUCTEURS INC.",
+"montant": 454450.0
+}
+]
+}
 },
 {
 "id": "d06d1b26-34cf-48cd-8754-f0bd2898bc0a",
