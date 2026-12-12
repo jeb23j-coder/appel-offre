@@ -1,80 +1,12 @@
 {
  "meta": {
-  "date": "2026-12-10T22:33",
+  "date": "2026-12-11T22:25",
   "source": "AchatsCanada (CanadaBuys), données ouvertes du gouvernement du Canada",
   "licence": "Licence du gouvernement ouvert – Canada",
   "url": "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
   "lus": 978
  },
  "avis": [
-  {
-   "id": "ac-cb-800-75831340",
-   "source": "Achats Canada",
-   "numero": "1000272850",
-   "titre": "Projet de conformité de la sécurité matérielle – RCN",
-   "organisme": "Ministère des Services aux Autochtones (SAC)",
-   "regions": [
-    "Outaouais"
-   ],
-   "typeAvis": "Demande de propositions",
-   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "005",
-   "cautionSoumission": "Voir les documents",
-   "estimation": null,
-   "fermeture": "2026-12-11T12:00",
-   "publie": "2026-11-09",
-   "debutPrevu": null,
-   "categorie": "Fédéral – construction",
-   "unspsc": [
-    "Systèmes de sécurité ou de contrôle d'accès",
-    "Services d'installation de systèmes de sécurité et de protection",
-    "Services de systèmes de sécurité"
-   ],
-   "livraison": [
-    "Région de la capitale nationale (RCN)"
-   ],
-   "contact": "Sumanvir Sahota-Chhokar · sumanvir.sahota-chhokar@sac-isc.gc.ca · (431) 575-1497",
-   "description": "Services aux Autochtones Canada (SAC) sollicite des soumissions pour la fourniture de services intégrés de modernisation des systèmes de sécurité électronique, de services professionnels, de services consultatifs techniques, de conception, d’installation, d’intégration, de programmation, de mise en service, de déclassement, d’entretien et de soutien du cycle de vie dans des installations ministérielles situées dans la région de la capitale nationale (RCN), sur demande.\r\n\r\nLa Période du contrat est à partir de la date du Contrat jusqu'au trois (3) ans plus tard, avec option de prolongation de la durée du contrat d’au plus deux (2) périodes supplémentaires d’un (1) an inclusivement.\r\n\r\nLa présente demande d’offres comporte des exigences relatives à la sécurité. Pour plus d’informations, consultez la section sur les attestations de sécurité dans « Exigences concernant l’offrant », et la section sur la sécurité dans le contrat subséquent.\r\n\r\nVeuillez consulter la demande de propositions (DDP) pour tous les termes, conditions et exigences.",
-   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-800-75831340"
-  },
-  {
-   "id": "ac-cb-608-76914904",
-   "source": "Achats Canada",
-   "numero": "1000273230",
-   "titre": "Installation de bornes de recharge pour véhicules électriques",
-   "organisme": "Ministère de la Santé (SC)",
-   "regions": [
-    "Montérégie"
-   ],
-   "typeAvis": "Demande de propositions",
-   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "001",
-   "cautionSoumission": "Voir les documents",
-   "estimation": null,
-   "fermeture": "2026-12-11T14:00",
-   "publie": "2026-11-16",
-   "debutPrevu": "2027-01-04",
-   "categorie": "Fédéral – construction",
-   "unspsc": [
-    "Systèmes de recharge pour véhicules électriques",
-    "Fil électrique, câble et distribution électrique",
-    "Câbles électrique et accessoires",
-    "Équipements, composants et fournitures électriques",
-    "Boîtiers et coffrets électriques, fixations et accessoires",
-    "Équipements de mesures et d'essais électriques",
-    "Services électriques",
-    "Services de construction d'édifices commerciaux et d'immeubles à bureaux",
-    "Service de pose de câbles électriques",
-    "Services spécialisés dans les installations électriques"
-   ],
-   "livraison": [
-    "Québec (sauf RCN)",
-    "Canada"
-   ],
-   "contact": "Rene Beauchamp · rene.beauchamp@hc-sc.gc.ca",
-   "description": "Les travaux faisant l'objet du présent contrat comprennent, sans s’y limiter, la fourniture de\r\ntous les matériaux ( à l’exception des bornes de recharge VE), la main-d’oeuvre, l’outillage et\r\nles équipements pour effectuer l’installation de prises pour véhicules électriques, au bâtiment\r\nsitué au 1001, rue St-Laurent Ouest, Longueuil.\r\n\r\nIl y aura une visite des lieux le 26 novembre 2026 à 10 :00 am heure local. Les soumissionnaires intéressés doivent se rendre à l’entrée du 1001, Saint-Laurent, Longueuil, Qc.\r\nLa visite des lieux pour ce projet est facultative. Le représentant du soumissionnaire doit envoyer un courriel à rene.beauchamp@hc-sc.gc.ca au plus tard 48 heures avant la visite des lieux.",
-   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-608-76914904"
-  },
   {
    "id": "ac-WS5918290264-Doc5918342189",
    "source": "Achats Canada",
@@ -115,7 +47,7 @@
    ],
    "typeAvis": "Demande de propositions",
    "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "004",
+   "modification": "005",
    "cautionSoumission": "Voir les documents",
    "estimation": null,
    "fermeture": "2026-12-15T14:00",
@@ -247,6 +179,108 @@
    "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110028475?anId=ANONYMOUS"
   },
   {
+   "id": "ac-cb-112-78372178",
+   "source": "Achats Canada",
+   "numero": "9K001-S27-0117",
+   "titre": "Refit Mobilier de bureau Gaspésie",
+   "organisme": "Agence de développement économique du Canada pour les régions du Québec (DEC)",
+   "regions": [
+    "Gaspésie–Îles-de-la-Madeleine"
+   ],
+   "typeAvis": "Demande de propositions",
+   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
+   "modification": "002",
+   "cautionSoumission": "Voir les documents",
+   "estimation": null,
+   "fermeture": "2026-12-17T14:00",
+   "publie": "2026-11-25",
+   "debutPrevu": "2026-12-24",
+   "categorie": "Fédéral – construction",
+   "unspsc": [
+    "Mobilier de bureau",
+    "Service d'installation ou de reconfiguration de mobilier de bureau"
+   ],
+   "livraison": [
+    "Québec",
+    "Gaspésie–Îles-de-la-Madeleine",
+    "Québec (sauf RCN)",
+    "Gaspé"
+   ],
+   "contact": "Alexandre Parenteau · alexandre.parenteau@dec-ced.gc.ca · (438) 458-3156",
+   "description": "Le présent APM est émis conformément à l’arrangement en matière d’approvisionnement (AMA) no E60PQ-140003/D de TPSGC, et il concerne un besoin des catégories suivantes définies dans l’AMA :\r\n\r\n- Catégorie 1 : Système panneaux d’interconnexion et de poste de travail;\r\n- Catégorie 2 : Produits pour les surfaces de travail;\r\n- Catégorie 3 : Produits de classement et de rangement;\r\n- Catégorie 6 : Produits de collaboration.\r\n\r\nDéveloppement économique Canada pour les régions du Québec a un besoin d’acheter des produits d’ameublement et de les faire livrer et installer à Gaspé, Québec, Gaspésie-Îles-de-la-Madeleine avant le 15 mars 2027.\r\n\r\nLe présent APM concerne un besoin devant faire l’objet d’une demande de soumissions auprès des fournisseurs généraux (titulaires d’un AMA).\r\nToutefois, si 2 entreprises autochtones ou plus présentent une soumission, le marché est réservé dans le cadre de la SAEA (seules les entreprises autochtones qui ont présenté une soumission seraient évaluées).\r\n\r\nCe besoin comporte des exigences relatives à la sécurité. Pour obtenir de plus amples renseignements, consulter le document de demande de soumissions. \r\n\r\nLes ficher CAO seront fournis sur demande. Veuillez nous contacter à l'adresse suivante : approvisionnements@dec-ced.gc.ca et mettre en Cc alexandre.parenteau@dec-ced.gc.ca. Nous vous répondrons dans un délai de 24 heures.",
+   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-112-78372178"
+  },
+  {
+   "id": "ac-cb-345-47503948",
+   "source": "Achats Canada",
+   "numero": "9K001-S27-0120",
+   "titre": "Refit Fauteuils de bureau",
+   "organisme": "Agence de développement économique du Canada pour les régions du Québec (DEC)",
+   "regions": [
+    "Gaspésie–Îles-de-la-Madeleine"
+   ],
+   "typeAvis": "Demande de propositions",
+   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
+   "modification": "003",
+   "cautionSoumission": "Voir les documents",
+   "estimation": null,
+   "fermeture": "2026-12-17T14:00",
+   "publie": "2026-11-25",
+   "debutPrevu": "2026-12-24",
+   "categorie": "Fédéral – construction",
+   "unspsc": [
+    "Mobilier de bureau",
+    "Service d'installation ou de reconfiguration de mobilier de bureau"
+   ],
+   "livraison": [
+    "Gaspé",
+    "Québec (sauf RCN)",
+    "Gaspésie–Îles-de-la-Madeleine",
+    "Québec"
+   ],
+   "contact": "Alexandre Parenteau · alexandre.parenteau@dec-ced.gc.ca · (438) 458-3156",
+   "description": "Le présent APM est émis conformément à l’arrangement en matière d’approvisionnement (AMA) no E60PQ-120001/H de TPSGC, et il concerne un besoin des catégories suivantes définies dans l’AMA :\r\n\r\n- Catégorie Fauteuils de bureau\r\n\r\nDéveloppement économique Canada pour les régions du Québec a un besoin d’acheter des produits d’ameublement et de les faire livrer et installer à Gaspé, Québec, Gaspésie-Îles-de-la-Madeleine avant le 15 mars 2027.\r\n\r\nLe présent APM concerne un besoin devant faire l’objet d’une demande de soumissions auprès des fournisseurs généraux (titulaires d’un AMA). Toutefois, si 2 entreprises autochtones ou plus présentent une soumission, le marché est réservé dans le cadre de la SAEA (seules les entreprises autochtones qui ont présenté une soumission seraient évaluées).\r\n\r\nCe besoin comporte des exigences relatives à la sécurité. Pour obtenir de plus amples renseignements, consulter le document de demande de soumissions.",
+   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-345-47503948"
+  },
+  {
+   "id": "ac-cb-608-76914904",
+   "source": "Achats Canada",
+   "numero": "1000273230",
+   "titre": "Installation de bornes de recharge pour véhicules électriques",
+   "organisme": "Ministère de la Santé (SC)",
+   "regions": [
+    "Montérégie"
+   ],
+   "typeAvis": "Demande de propositions",
+   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
+   "modification": "002",
+   "cautionSoumission": "Voir les documents",
+   "estimation": null,
+   "fermeture": "2026-12-18T14:00",
+   "publie": "2026-11-16",
+   "debutPrevu": "2027-01-04",
+   "categorie": "Fédéral – construction",
+   "unspsc": [
+    "Systèmes de recharge pour véhicules électriques",
+    "Fil électrique, câble et distribution électrique",
+    "Câbles électrique et accessoires",
+    "Équipements, composants et fournitures électriques",
+    "Boîtiers et coffrets électriques, fixations et accessoires",
+    "Équipements de mesures et d'essais électriques",
+    "Services électriques",
+    "Services de construction d'édifices commerciaux et d'immeubles à bureaux",
+    "Service de pose de câbles électriques",
+    "Services spécialisés dans les installations électriques"
+   ],
+   "livraison": [
+    "Québec (sauf RCN)",
+    "Canada"
+   ],
+   "contact": "Rene Beauchamp · rene.beauchamp@hc-sc.gc.ca",
+   "description": "Les travaux faisant l'objet du présent contrat comprennent, sans s’y limiter, la fourniture de\r\ntous les matériaux ( à l’exception des bornes de recharge VE), la main-d’oeuvre, l’outillage et\r\nles équipements pour effectuer l’installation de prises pour véhicules électriques, au bâtiment\r\nsitué au 1001, rue St-Laurent Ouest, Longueuil.\r\n\r\nIl y aura une visite des lieux le 26 novembre 2026 à 10 :00 am heure local. Les soumissionnaires intéressés doivent se rendre à l’entrée du 1001, Saint-Laurent, Longueuil, Qc.\r\nLa visite des lieux pour ce projet est facultative. Le représentant du soumissionnaire doit envoyer un courriel à rene.beauchamp@hc-sc.gc.ca au plus tard 48 heures avant la visite des lieux.",
+   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-608-76914904"
+  },
+  {
    "id": "ac-WS5967738782-Doc5973178348",
    "source": "Achats Canada",
    "numero": "WS5967738782",
@@ -310,18 +344,18 @@
     "Services de systèmes de sécurité"
    ],
    "livraison": [
-    "Colombie-Britannique",
-    "Canada",
     "Ontario (sauf RCN)",
+    "Canada",
+    "Colombie-Britannique",
     "Saskatchewan",
+    "Alberta",
     "Terre-Neuve-et-Labrador",
     "Nouvelle-Écosse",
     "Île-du-Prince-Édouard",
     "Région de la capitale nationale (RCN)",
-    "Nouveau-Brunswick",
-    "Alberta",
     "Québec (sauf RCN)",
-    "Manitoba"
+    "Manitoba",
+    "Nouveau-Brunswick"
    ],
    "contact": "Timothy Berg · timothy.berg@cra-arc.gc.ca · (343) 294-7324",
    "description": "L’Agence du revenu du Canada (ARC) a besoin de pièces et de main-d’œuvre (soutien technique, programmation, installation, service et entretien) sur demande pour son système de sécurité intégré (SSI) aux emplacements de l’ARC partout au Canada.\r\n\r\nL’ARC envisage de convertir jusqu’à 51 sites utilisant actuellement une combinaison de systèmes de détection d’intrusion de contrôle de sécurité numérique et de systèmes de contrôle d’accès Kantech en une plateforme unifiée de contrôle d’intrusion et d’accès Kantech. Le nombre de sites indiqué ci-dessous représente les plans de conversion actuels prévus de l’ARC à des fins de planification et d’estimation seulement et ne constitue pas un engagement à convertir un nombre précis de sites.\r\n\r\nL’ARC a besoin des biens et services mentionnés ci-dessus dans les régions suivantes :\r\n1. Région de la capitale nationale (RCN) – jusqu’à 11 sites identifiés pour une conversion potentielle ;\r\n2. Ontario – jusqu’à 13 sites identifiés pour une conversion potentielle ;\r\n3. Québec – jusqu’à un site identifiés pour une conversion potentielle ;\r\n4. Atlantique – jusqu’à 4 sites identifiés pour une conversion potentielle ; et\r\n5. Ouest – jusqu’à 22 sites identifiés pour une conversion potentielle.\r\n\r\nLes soumissionnaires peuvent présenter une soumission pour une (1) ou plusieurs régions identifiées dans la présente DDP.\r\n\r\nUne (1) seule soumission est requise, quel que soit le nombre de régions pour lesquelles le soumissionnaire présente une soumission. La soumission du soumissionnaire doit indiquer clairement chaque région pour laquelle il propose de fournir les biens et services requis. Pour chaque soumission par région, le soumissionnaire doit fournir tous les renseignements exigés par la présente DDP, y compris les renseignements techniques, les renseignements sur les ressources et les prix propres à la région, dans le format prescrit dans les documents de demande de soumissions.\r\n\r\nLe besoin, l’expérience de projet, la certification, la qualification de l’entreprise ou d’autres éléments de la soumission qui ne sont pas propres à une région ne doivent être soumis qu’une seule fois et seront évalués pour toutes les régions incluses dans la soumission du soumissionnaire.\r\n\r\nSoumissions pour plusieurs régions :\r\nLes exigences propres à une région seront évaluées uniquement pour la région concernée. Les exigences qui ne sont pas propres à une région seront évaluées une fois et s’appliqueront à toutes les régions incluses dans la soumission du soumissionnaire.\r\n\r\nL’ARC évaluera chaque région de façon indépendante. Lorsqu’un soumissionnaire ne satisfait pas à une exigence propre à une région, l’ARC peut déclarer la soumission non recevable pour cette région seulement.\r\n\r\nIl est entendu que le fait de déterminer qu’une soumission est non recevable pour une (1) région ne rendra pas en soi la soumission du soumissionnaire non recevable pour toute autre région pour laquelle une soumission a été présentée, pourvu que toutes les exigences applicables à ces régions soient respectées.\r\n\r\nL’ARC a l’intention d’attribuer jusqu’à cinq (5) contrats pour répondre à ce besoin. Un soumissionnaire peut se voir attribuer un contrat pour une (1) région, plusieurs régions ou les cinq (5) régions. La durée du ou des contrats subséquents sera de trois (3) années fermes. Le ou les contrats comprendront quatre (4) options irrévocables d’un an pour en prolonger la durée. Le ou les contrats comprendront également des dispositions permettant à l’ARC d’ajouter, de supprimer ou de modifier des produits et des sites.\r\n\r\nUne soumission doit respecter les exigences de la demande de soumissions et satisfaire à tous les critères d’évaluation obligatoires pour être déclarée recevable. Pour chaque région, la soumission recevable ayant obtenu la note combinée la plus élevée pour le mérite technique et le prix sera recommandée pour l’attribution d’un contrat. Chaque région sera évaluée séparément. Lorsqu’un même soumissionnaire est classé au premier rang pour plusieurs régions, l’ARC attribuera un seul contrat couvrant les régions pour lesquelles ce soumissionnaire est le soumissionnaire recevable le mieux classé.\r\n\r\nLe Processus de conformité des soumissions et de correction (PCSC) défini dans la partie 4.2 s'appliquera.\r\n\r\nLes documents de proposition et les renseignements à l’appui doivent être présentés en français ou en anglais.\r\n\r\nLes questions doivent être adressées par écrit à l’autorité contractante par courriel : Timothy.Berg@cra-arc.gc.ca\r\n\r\nLes soumissions doivent être soumises en utilisant le service « Connect » fourni par la Société canadienne des postes. Lors de la réponse, la proposition DOIT être remise à :\r\n\r\nAgence du revenu du Canada\r\nUnité de réception des soumissions \r\nBRUg@cra-arc.gc.ca\r\n\r\nLes soumissions ne seront pas acceptées si elles sont envoyées directement à cette adresse courriel. Cette adresse électronique doit être utilisée pour demander à l’Agence d’ouvrir une conversation Connexion postel, comme indiqué dans les instructions uniformisées 2003. Les soumissionnaires ne doivent pas utiliser leur propre contrat de licence pour le service Connexion postel pour entamer une conversation Connexion postel avec l’Agence.\r\n\r\nL’Agence se réserve le droit de négocier avec les fournisseurs au sujet de tout approvisionnement.\r\n\r\nDes exigences en matière de sécurité sont associées à cette exigence. Pour des renseignements supplémentaires, consulter le document de demande de soumissions.\r\n\r\nLe présent approvisionnement est assujetti au Programme de contrats fédéraux (PCF) pour l’équité en matière d’emploi.\r\n\r\nLa présente demande de soumissions 1000536720/B annulé et remplace le numéro de la demande de soumissions précédente 1000536720/A datée du 2026-03-27 avec date de clôture 2026-05-19 à 14 h HAE.\r\n\r\nCette demande de soumissions est ouverte uniquement aux fournisseurs canadiens et aux fournisseurs d'un partenaire commercial applicable. Pour de plus amples renseignements, consultez le ",
@@ -413,6 +447,34 @@
    "contact": "Ratte, Julien (SPAC/PSPC) · julien.ratte@tpsgc-pwgsc.gc.ca",
    "description": "Travaux publics et Services gouvernementaux Canada (TPSGC), au nom de Pêches et Océans Canada publie cette demande de proposition (DDP) pour la construction d'une nouvelle salle TI à la base de Québec. Tous les détails relatifs au besoin se trouvent dans l’invitation à soumissionner.",
    "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032309?anId=ANONYMOUS"
+  },
+  {
+   "id": "ac-WS5676774866-Doc5676802430",
+   "source": "Achats Canada",
+   "numero": "WS5676774866",
+   "titre": "Remplacement de la toiture du terminal A",
+   "organisme": "Ministère des Travaux publics et des Services gouvernementaux (SPAC)",
+   "regions": [
+    "Outaouais"
+   ],
+   "typeAvis": "Demande de propositions",
+   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
+   "modification": "000",
+   "cautionSoumission": "Voir les documents",
+   "estimation": null,
+   "fermeture": "2027-01-07T14:00",
+   "publie": "2026-12-09",
+   "debutPrevu": "2027-01-21",
+   "categorie": "Fédéral – construction",
+   "unspsc": [
+    "Services de construction de bâtiments agricoles"
+   ],
+   "livraison": [
+    "Région de la capitale nationale (RCN)"
+   ],
+   "contact": "Vani-Machado, Alba (SPAC/PSPC) (elle-la / she-her) · alba.vani-machado@tpsgc-pwgsc.gc.ca",
+   "description": "MODIFICATION DE L'HEURE DE CLÔTURE: Veuillez ignorer l'heure de clôture de la date limite de réponse de la publication Ariba Discovery et l'heure de clôture de la publication AchatsCanada. Toutes les pièces justificatives requises et la soumission doivent être soumises le 07 janvier 2027 avant 14h00 HNE. Toutes les soumissions soumises après 14h00 HNE seront déclaré non conforme. Description of Procurement French",
+   "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110033567?anId=ANONYMOUS"
   },
   {
    "id": "ac-cb-750-47438441",
@@ -518,7 +580,7 @@
    ],
    "typeAvis": "Demande de propositions",
    "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "001",
+   "modification": "002",
    "cautionSoumission": "Voir les documents",
    "estimation": null,
    "fermeture": "2027-01-21T14:00",
@@ -594,8 +656,8 @@
     "Services de location et de crédit-bail de machinerie et de matériel de construction"
    ],
    "livraison": [
-    "Québec (sauf RCN)",
-    "Canada"
+    "Canada",
+    "Québec (sauf RCN)"
    ],
    "contact": "Marc-Antoine Cuerrier · marc-antoine.cuerrier@bgis.com · (343) 571-8867",
    "description": "Avis#1\r\nLes documents suivants sont publiés à titre d'information générale: \r\n\r\nPresentation: Optional Information Session \r\nNom du document: \r\nRFP BCH2026-250-01 Optional Information Session EN BCH 2026-12-07.PDF \r\n\r\nPrésentation: Session d’information facultative \r\nNom du document: \r\nDDP BCH2026-250-01 Session d’Information facultative FR MC 2026-12-07.PDF",
