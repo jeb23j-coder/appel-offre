@@ -30457,7 +30457,20 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne le réaménagement de l'aile ouest du 4e bloc 9 de la Clinique Mère-Enfant du CHU Sainte-Justine. Le projet est estimé à 4 255 000 $ et la durée prévue est de 12 mois.",
+"pointsAttention": [
+"Visite des lieux fortement suggérée (14 janvier 2027).",
+"Port de bottes de sécurité et casque de construction obligatoire pour la visite."
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un réaménagement de bâtiment où la maçonnerie et la charpenterie/menuiserie sont probablement impliquées, mais le titre ne spécifie pas clairement que ces métiers sont le cœur du contrat.",
+"version": 3
+}
 },
 {
 "id": "53f460dd-fcf3-4b6d-bb6f-45dddf96f0e3",
@@ -30519,7 +30532,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement, l'installation et l'entretien de 1 900 compteurs d'eau et d'antennes de télérelève pour la Ville de Hampstead sur une période de trois ans.",
+"pointsAttention": [
+"délai long (3 ans)"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet n'a aucun lien avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "7f13099e-6278-4d9c-a91a-7992f8c967df",
@@ -30600,7 +30625,20 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement de la fenestration de l'école primaire Ludger-Duvernay. Les travaux sont prévus sur une durée de 20 mois avec un montant estimé à 1 000 000 $.",
+"pointsAttention": [
+"Visite obligatoire offerte, mais non obligatoire.",
+"Délai de soumission : 20 mois."
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le contrat concerne l'installation de portes et fenêtres, ce qui est dans le domaine de la menuiserie, mais il ne s'agit pas d'un projet de construction majeur où la maçonnerie ou la charpenterie est le cœur du contrat.",
+"version": 3
+}
 },
 {
 "id": "9fb65522-7f2d-45c5-a74e-c685e9beccc1",
@@ -30682,7 +30720,20 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne la construction d'une nouvelle guérite, impliquant la démolition de l'ancienne structure et la construction d'une nouvelle avec ou sans toit vert. Les travaux doivent être terminés au plus tard le 3 septembre 2027 sur une durée maximale de 4 mois.",
+"pointsAttention": [
+"Délai court (max. 4 mois)",
+"Échéancier strict (fin au 3 septembre 2027)"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est une construction de bâtiment où les métiers de la maçonnerie et de la charpenterie sont probablement impliqués, mais le titre ne spécifie pas clairement que ces métiers sont le cœur du contrat.",
+"version": 3
+}
 },
 {
 "id": "4b0e4565-17e2-44b8-8c1f-a06116467696",
@@ -30775,7 +30826,19 @@
 "garage"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne la construction d'une nouvelle caserne de pompiers incluant quatre baies de garages et des travaux architecturaux et structuraux. Le projet inclut des travaux civils, architecturaux, paysagers, et mécaniques/électriques.",
+"pointsAttention": [
+"Visite des lieux"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un gros projet de construction de bâtiment où la maçonnerie et la charpenterie sont probablement des lots, mais le contrat est général et inclut de nombreux autres corps de métier.",
+"version": 3
+}
 },
 {
 "id": "da7532b1-7a64-4c03-b95b-b5f9b42ec827",
@@ -30839,7 +30902,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Le contrat concerne la fourniture de services de réparation et de remplacement des systèmes et équipements de plomberie pour divers immeubles de la SHDM. Les travaux incluent des interventions urgentes 24/7 et le remplacement des chauffe-eaux.",
+"pointsAttention": [
+"Contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres concerne exclusivement la plomberie et n'a aucun lien avec les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "5a83345b-ee78-4a25-8d8f-9f379571bf71",
@@ -30913,7 +30988,19 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux de réparation des bris d'aqueducs et d'égouts sur les terrains du Centre de services scolaire des Affluents. Le montant estimé est de 178 660 $ et la durée prévue est de 24 mois.",
+"pointsAttention": [
+"Contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Ce contrat n'a aucun lien avec les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "ab3ae8e8-1b98-4451-9034-afd265c3f8b0",
@@ -30998,7 +31085,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la réfection de la toiture, des finis intérieurs et des systèmes CVAC d'une école secondaire. Les travaux incluent le remplacement de bassins de toiture et la réfection des plafonds suspendus.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat ne concerne pas les métiers principaux ciblés (maçonnerie/charpenterie/menuiserie) et se concentre sur la toiture et les finis intérieurs.",
+"version": 3
+}
 },
 {
 "id": "299335fb-eb24-4f68-8a32-ee0ee027659d",
@@ -31085,7 +31184,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement des systèmes de ventilation à une école. Les mots-clés trouvés sont bâtiment, enveloppe et école.",
+"pointsAttention": [
+"Visite non obligatoire prévue le 16 décembre 2026 à 9h00 au lieu du projet."
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne le remplacement de systèmes de ventilation et n'a aucun lien direct avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
