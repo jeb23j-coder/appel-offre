@@ -56668,7 +56668,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-11"
+"fermeLe": "2026-12-11",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-11T11:16",
+"soumissions": [
+{
+"nom": "Réfrigération Yvan Allison/9076-6759-QUEBEC INC",
+"montant": 1292878.0
+},
+{
+"nom": "GROUPE M.E.A.S. INC.",
+"montant": 1450047.0
+},
+{
+"nom": "LES CONSTRUCTIONS B. MARTEL INC.",
+"montant": 1540628.0
+},
+{
+"nom": "LE GROUPE CENTCO INC.",
+"montant": 1697400.0
+},
+{
+"nom": "Ventilation MFC",
+"montant": 1844415.0
+}
+]
+}
 },
 {
 "id": "2f8c3415-6c30-4403-845e-67599c4296fa",
