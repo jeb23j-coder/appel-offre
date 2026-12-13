@@ -41201,7 +41201,21 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-02"
+"fermeLe": "2026-12-02",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-01T13:52",
+"soumissions": [
+{
+"nom": "Construction Richelieu",
+"montant": 10469000.0
+},
+{
+"nom": "R.C.M. MODULAIRE INC.",
+"montant": 13986000.0
+}
+]
+}
 },
 {
 "id": "f5b3ec3e-d0b7-46ee-8524-3347b8a45a98",
