@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-12T05:01",
+"date": "2026-12-12T21:36",
 "seaoLus": 347,
 "retenus": 349,
 "nouveaux": 0,
@@ -88148,7 +88148,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-11"
+"fermeLe": "2026-12-11",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-11T11:02",
+"soumissions": [
+{
+"nom": "LES CONSTRUCTIONS B. MARTEL INC.",
+"montant": 1314158.0
+},
+{
+"nom": "LES CONSTRUCTIONS GMP INC.",
+"montant": 1420147.59
+},
+{
+"nom": "LE GROUPE CENTCO INC.",
+"montant": 1497700.0
+},
+{
+"nom": "MÉCANICACTION INC.",
+"montant": 1592809.0
+},
+{
+"nom": "Seguin Morris Inc.",
+"montant": 1813890.28
+}
+]
+}
 },
 {
 "id": "8c6a21fd-89b2-4e8b-9417-0e71653dbc15",
