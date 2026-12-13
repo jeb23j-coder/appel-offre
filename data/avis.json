@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-13T00:51",
+"date": "2026-12-13T02:53",
 "seaoLus": 347,
 "retenus": 349,
 "nouveaux": 0,
@@ -75347,7 +75347,41 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-03"
+"fermeLe": "2026-12-03",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-04T11:37",
+"soumissions": [
+{
+"nom": "Construction MLSR inc.",
+"montant": 1247000.0
+},
+{
+"nom": "Construction Magenta inc.",
+"montant": 1268801.0
+},
+{
+"nom": "9496-1687 Québec inc.",
+"montant": 1288210.0
+},
+{
+"nom": "Construction Bralteck (2025) Inc.",
+"montant": 1320298.0
+},
+{
+"nom": "Anjalec Construction Inc.",
+"montant": 1334708.0
+},
+{
+"nom": "Humaco Construction inc.",
+"montant": 1426465.0
+},
+{
+"nom": "CONSTRUCTION L. MORIN INC.",
+"montant": 1473956.0
+}
+]
+}
 },
 {
 "id": "e772ca07-d4fe-46b3-9cc9-e97c212d460a",
