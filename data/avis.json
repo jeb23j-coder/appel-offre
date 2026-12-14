@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-13T02:53",
+"date": "2026-12-13T21:23",
 "seaoLus": 347,
 "retenus": 349,
 "nouveaux": 0,
@@ -38180,62 +38180,6 @@
 ]
 },
 "estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "c24491bf-88e4-47eb-b227-f327f72b357b",
-"source": "SEAO",
-"numero": "202605-084",
-"titre": "Travaux de réfection des perrons à la Maison des gouverneurs, située au 90, chemin des Patriotes",
-"organisme": "Ville de Sorel-Tracy (approvisionnement)",
-"regions": [
-"Montérégie"
-],
-"fermeture": "2026-09-14T14:00",
-"publie": "2026-07-20T09:48",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=c24491bf-88e4-47eb-b227-f327f72b357b",
-"fermeArchive": true,
-"fermeLe": "2026-09-14",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-14T14:19",
-"soumissions": [
-{
-"nom": "Construction Sorel Ltée.",
-"montant": 1278265.6
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "e02e6110-3b6b-4c5f-82da-cf2660f9352a",
-"source": "SEAO",
-"numero": "AOC-000079",
-"titre": "Fourniture et installation de cloisons amovibles - PSL de New-Richmond",
-"organisme": "Santé Québec Gaspésie",
-"regions": [
-"Gaspésie–Îles-de-la-Madeleine"
-],
-"fermeture": "2026-09-14T10:00",
-"publie": "2026-08-31T13:23",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=e02e6110-3b6b-4c5f-82da-cf2660f9352a",
-"fermeArchive": true,
-"fermeLe": "2026-09-14",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-18T07:18",
-"soumissions": [
-{
-"nom": "db Murs Architecturaux Inc.",
-"montant": 117215.0
-}
-]
-},
-"estimation": 105000,
 "fourchette": null,
 "estimationVerifiee": true
 },
@@ -85839,7 +85783,25 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-10"
+"fermeLe": "2026-12-10",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-10T11:58",
+"soumissions": [
+{
+"nom": "MAÇONNERIE RAINVILLE & FRÈRES INC.",
+"montant": 782413.27
+},
+{
+"nom": "ASBEX LTD",
+"montant": 877416.61
+},
+{
+"nom": "GROUPE ERM INC.",
+"montant": 944521.92
+}
+]
+}
 },
 {
 "id": "57bc48b0-c1c4-4dca-8d7e-ac85a95e9cf7",
