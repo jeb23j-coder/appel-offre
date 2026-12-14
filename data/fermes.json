@@ -51618,7 +51618,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-09"
+"fermeLe": "2026-12-09",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-09T18:42",
+"soumissions": [
+{
+"nom": "Toitures Couture & Associés inc",
+"montant": 268400.0
+},
+{
+"nom": "TOITURE ALPHA",
+"montant": 274700.0
+},
+{
+"nom": "TOITURES LEON INC.",
+"montant": 355950.0
+},
+{
+"nom": "TOITURES DURATEK INC.",
+"montant": 398000.0
+},
+{
+"nom": "TOITURES QUATRE-SAISONS INC.",
+"montant": 412800.0
+}
+]
+}
 },
 {
 "id": "df4bad61-68f2-4d34-adbe-8097a4290056",
