@@ -39941,7 +39941,45 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-30"
+"fermeLe": "2026-11-30",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-01T09:55",
+"soumissions": [
+{
+"nom": "Construction TransParent",
+"montant": 51973510.0
+},
+{
+"nom": "TISSEUR INC.",
+"montant": 52353434.3
+},
+{
+"nom": "CONSTRUCTION CITADELLE INC.",
+"montant": 52645560.0
+},
+{
+"nom": "LE GROUPE DECAREL INC.",
+"montant": 52884470.0
+},
+{
+"nom": "GROUPE GEYSER INC.",
+"montant": 53502355.0
+},
+{
+"nom": "L'INTENDANT INC.",
+"montant": 53754950.0
+},
+{
+"nom": "LES CONSTRUCTIONS BELAND & LAPOINTE INC.",
+"montant": 54028570.0
+},
+{
+"nom": "GAROY CONSTRUCTION INC.",
+"montant": 55328100.0
+}
+]
+}
 },
 {
 "id": "571e19c3-d9ff-4b4a-99ff-65f1044f4336",
