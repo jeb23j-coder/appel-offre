@@ -29432,7 +29432,19 @@
 "réhabilitation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 70,
+"type": "Maçonnerie",
+"resume": "Le projet concerne la réhabilitation de la superstructure et le remplacement des fenêtres et de l'enveloppe de la centrale électrique. Cela inclut les façades, les portes, les passerelles et les garde-corps.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le projet inclut clairement des travaux sur l'enveloppe du bâtiment (façades, fenêtres) qui correspondent aux intérêts de la maçonnerie et de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "fe63bf8f-8a23-49e3-8e82-6858a7733ea1",
@@ -29513,7 +29525,19 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "Le projet concerne la transformation fonctionnelle d'un complexe de santé, incluant l'ajout d'espaces, l'agrandissement de la pharmacie et la construction d'un nouveau débarcadère pour ambulances. Bien que l'agrandissement du bâtiment soit mentionné, les travaux principaux se concentrent sur le réaménagement intérieur et la construction d'une structure spécifique.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un gros projet de bâtiment où les métiers de la maçonnerie et de la charpenterie pourraient être sollicités pour la construction du débarcadère ou des aménagements structurels, mais le cœur du projet est le réaménagement intérieur.",
+"version": 3
+}
 },
 {
 "id": "7e48b8a1-f4b1-4f27-94bc-6edbb9f9cc27",
@@ -29599,7 +29623,21 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la conception et la réalisation d'un nouveau bâtiment de cinq étages pour le Collège Montmorency, avec un montant estimé de 55 millions de dollars. Le mandat inclut la conception, les études, la coordination multidisciplinaire et les travaux de construction.",
+"pointsAttention": [
+"délai long (34 mois)",
+"montant élevé (55 M$)",
+"contrat sur demande : non"
+],
+"recommandation": "No-go",
+"mode": "Sous-traitance",
+"raison": "Le projet est trop vaste et se concentre sur la conception et la construction globale, ce qui n'est pas le cœur de métier de l'entreprise (maçonnerie/charpenterie) pour un appel d'offres de cette envergure.",
+"version": 3
+}
 },
 {
 "id": "4f16b710-d0ba-44bf-acf8-d6e49303019b",
@@ -29685,7 +29723,19 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 30,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la réfection des planchers d'un immeuble situé à Saint-Hyacinthe. Le montant estimé est de 200 000 $ et la durée prévue est d'un mois.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne la réfection de planchers et n'a pas de lien direct avec les métiers de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "97c57ec5-90d9-48ea-b4cf-8276c6613c06",
@@ -29745,7 +29795,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux d'aménagement de neuf haltes avec une station de réparation de vélo dans le cadre du Budget participatif 2025.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet n'a aucun lien avec les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "8b88fe3f-3d08-4ba7-a7a2-0180efd05781",
@@ -29821,7 +29883,19 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la fourniture et l'installation de modules de jeux pour le Parc Dakin à Mont-Royal. Le contrat est lié à la construction de terrains de jeux et à l'installation de matériel.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat n'a aucun lien avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "98f1e29a-70f6-4821-8458-ce0417806bd7",
@@ -29883,7 +29957,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux d'aménagement de planchodromes et de pistes à rouleaux aux parcs Saint-Claude, Laval-Ouest et Lausanne. La durée prévue des travaux est de 4 mois.",
+"pointsAttention": [
+"Visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Ce contrat n'a aucun lien avec les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
