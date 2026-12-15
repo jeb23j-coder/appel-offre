@@ -2,14 +2,14 @@
  "source": "Source : Système électronique d'appel d'offres (SEAO), Secrétariat du Conseil du trésor du Québec, via Données Québec, licence CC-BY 4.0 (https://www.donneesquebec.ca/licence/#cc-by). Données traitées par Radar Chantier.",
  "licence": "CC-BY 4.0",
  "categorie": "C01 - Bâtiments",
- "miseAJour": "2026-12-14T01:28:04+00:00",
+ "miseAJour": "2026-12-15T07:11:28+00:00",
  "note": "Les données ouvertes de SEAO sont publiées chaque semaine (avec quelques jours de décalage). Pour les tout nouveaux avis, Radar Chantier utilise aussi son balayage quotidien.",
  "compteurs": {
-  "avisOuverts": 242,
-  "contrats": 8288,
-  "entreprises": 4587,
-  "organismes": 735,
-  "fichesTotal": 8887
+  "avisOuverts": 301,
+  "contrats": 8578,
+  "entreprises": 4670,
+  "organismes": 742,
+  "fichesTotal": 9144
  },
  "pointsAcces": {
   "avis-ouverts": "api/v1/avis-ouverts.json",
