@@ -52720,7 +52720,37 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-09"
+"fermeLe": "2026-12-09",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-15T08:28",
+"soumissions": [
+{
+"nom": "9242-8945 QUÉBEC INC.",
+"montant": 70903.03
+},
+{
+"nom": "C.M. ACCOUSTIQUE INC.",
+"montant": 75423.6
+},
+{
+"nom": "Gestion Symbiox Inc.",
+"montant": 105320.19
+},
+{
+"nom": "LES CONSTRUCTIONS TRAIT-CARRÉ INC.",
+"montant": 108599.92
+},
+{
+"nom": "Constructions Rivard Inc.",
+"montant": 109387.59
+},
+{
+"nom": "LES INDUSTRIES BLAIS INC.",
+"montant": 140478.9
+}
+]
+}
 },
 {
 "id": "36129f89-6f8a-4697-811b-6b9834dd7680",

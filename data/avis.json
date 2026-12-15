@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-15T06:52",
-"seaoLus": 333,
-"retenus": 335,
-"nouveaux": 0,
+"date": "2026-12-15T09:34",
+"seaoLus": 335,
+"retenus": 337,
+"nouveaux": 2,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -29970,6 +29970,189 @@
 "raison": "Ce contrat n'a aucun lien avec les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
 "version": 3
 }
+},
+{
+"id": "28b69a7d-9dd4-4bc5-b409-bd1306095590",
+"numero": "26-104 - 005206639",
+"titre": "Rénovation des blocs sanitaires et autres appareils de plomberie, remplacement des finitions intérieures et éclairage – École Bois-Franc-Aquarelle, éd. Bois-Franc ",
+"organisme": "Centre de services scolaire Marguerite-Bourgeoys",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Traite bancaire, Lettre de garantie irrévocable, 10%.",
+"estimation": 1770173.88,
+"dureeMois": "16",
+"surDemande": false,
+"fermeture": "2027-02-17T11:00",
+"publie": "2026-12-15T09:19",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
+"72101500 - Services de maintenance et de réparation des bâtiments"
+],
+"description": "AVIS D’APPEL\nD’OFFRES\nRénovation des\nblocs sanitaires et autres appareils de plomberie, remplacement des finitions\nintérieures et éclairage – École Bois-Franc-Aquarelle, éd. Bois-Franc \n005-206639\n ADRESSE :\n 2085, rue de Londres\n Saint-Laurent (Québec) H4L 3A5\n DESCRIPTION\n DU PROJET :\n Rénovation de la salle de toilette (local 040,\n sous-sol), salle de toilette (local 298, 2e étage) et des blocs sanitaires\n des locaux 114;145 et 155 (rez-de-chaussée), travaux de mise aux normes de\n l’escalier menant au sous-sol, Réparation de certaines\n fissures au niveau des planchers de\n Corridor et au niveau de la salle mécanique, travaux\n dans les issues et conciergerie existante, travaux de peinture dans le\n local du service de garde.\n VISITE\n DES LIEUX (SUR PLACE) :\n Une visite\n des lieux* sera effectuée le 11\n janvier 2027 à 10h00, rendez-vous devant l’entrée principale de l’école. La visite des lieux est fortement\n recommandée pour les soumissionnaires.\n Équipement de\n protection individuelle (EPI) : Non requis pour la visite. \n * Aucune autre visite ne sera effectuée et les\n soumissionnaires ne pourront, en aucun cas, se présenter sur les lieux à un\n autre moment qu’à la date et l’heure fixées pour la visite des lieux. Les soumissionnaires ont la\n responsabilité de se renseigner et d’évaluer adéquatement la nature et la\n portée des travaux ainsi que de prendre connaissance des lieux et des\n conditions affectant l’exécution des travaux. Tous les soumissionnaires\n seront réputés avoir visité les lieux et aucune réclamation pour manque de\n connaissance des lieux ne pourra être soumise ni acceptée.\n OBTENTION\n DES DOCUMENTS :\n Le soumissionnaire doit obtenir les documents\n d’appel d’offres par l’intermédiaire du système d’affichage d’appel d’offres\n « SÉAO ».\n PROPRIÉTAIRE :\n Centre de\n services scolaire Marguerite-Bourgeoys\n 1100, Boul. de la Côte-Vertu\n Saint-Laurent (Québec) H4L 4V1\n BSDQ :\n Les entrepreneurs spécialisés, dont les travaux\n sont assujettis aux règles du code de soumission du BSDQ, sont requis de\n joindre une copie de leur soumission à l’ORGANISME PUBLIC au moment du dépôt\n de cette dernière dans le système de transmission électronique des\n soumissions du BSDQ (TES).\n Le\n propriétaire ne s’engage à accepter aucune des soumissions reçues.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=28b69a7d-9dd4-4bc5-b409-bd1306095590",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-02-17 Au plus tard 11:00 Heure légale du Québec",
+"adresseDepot": "1100, bd de la Côte-Vertu Montréal QC CAN H4L4V1",
+"ouverture": null,
+"adresseOuverture": "1100, bd de la Côte-Vertu Montréal QC CAN H4L4V1"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-12-15T09:32",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"fissure"
+],
+"motsOk": false,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"fissure",
+"bois",
+"rénovation",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"fissure",
+"bois",
+"rénovation",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bois",
+"fissure",
+"rénovation",
+"école"
+],
+"motsOk": true,
+"nouveau": true
+},
+{
+"id": "13ed9c22-855c-40b5-a863-f64a6ab01d54",
+"numero": "24-100-25-101-2e AO",
+"titre": "24-100 (Lot 1) Remise à niveau des CVCA et 25-101 (Lot 2) Réfection partielle de la toiture et de la maçonnerie à l'école aux Quatre-Vents 2",
+"organisme": "Centre de services scolaire des Premières Seigneuries",
+"regions": [
+"Capitale-Nationale"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, 10% du prix total de sa soumission (Le total du lot 1 et du lot 2 des annexes 2.00B Bordereau de prix ventilé est le prix de la soumission)",
+"estimation": 3840000,
+"dureeMois": "12",
+"surDemande": false,
+"fermeture": "2027-01-26T14:00",
+"publie": "2026-12-15T08:19",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles"
+],
+"description": "Le Centre de services scolaire des Premières-Seigneuries désire retenir les services d'un seul entrepreneur général pour agir comme maître d'oeuvre dans la réalisation du projet 24-100-25-101 2e AO - 24-100 (Lot 1) Remise à niveau des CVCA et 25-101 (Lot 2) Réfection partielle de la toiture et de la maçonnerie à l'école aux Quatre-Vents 2, située au 105, rue Savio, Québec (Québec) G1E 1G5.\nSe référer aux documents d'appel d'offres pour les détails de la visite des lieux non obligatoire.\nLe projet est à considérer comme 2 contrats distincts. Chaque projet est régi pas son propre chargé de projet du CSSPS ainsi que par ses propres professionnels (architectes, ingénieur ou autres consultants). Chacun possède ses propres plans et devis de même que sa propre administration contractuelle. Les soumissionnaires doivent considérer ce projet comme deux projets distincts et indépendants.\nL'entrepreneur général retenu devra donc coordonner ses travaux séparément avec les professionnels attitrés à chaque projet et de conformer aux exigences particulières qui s'y appliquent.\nCESSION DE CONTRAT\nProjet 24-100 (Lot 1) remise à niveau des CVCA: Avis de cession de contrat pour le grand ménage de l'école pour la rentrée scolaire. L'ORGANISME PUBLIC cède tous ces droits à ENTREPRENEUR GÉNÉRAL adjudicataire du présent contrat et le fournisseur deviendra automatiquement un de ses sous-contractants.\nPrincipaux travaux:\nProjet 24-100 (Lot 1)\nCes travaux sont principalement de type électromécanique.\nVoir les documents d'appel d'offres pour les détails des travaux à effectuer.\nProjet 25-101 (Lot 2)\n• Réfection partielle de la toiture en bardeaux afin de la convertir en toiture à membranes ;\n• Réfection complète des toitures à bassins ;\n• Ajout d'une trappe d'accès au toit et son échelle ;\n• Modification du vestibule 2-2 ;\n•Réfection de deux murs en maçonnerie (sud et est).",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=13ed9c22-855c-40b5-a863-f64a6ab01d54",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-01-26 Au plus tard 14:00 Heure légale du Québec",
+"adresseDepot": "645A, avenue du Cénacle, porte 21 Québec QC CAN G1E1B3",
+"ouverture": null,
+"adresseOuverture": "645A, avenue du Cénacle, porte 21 Québec QC CAN G1E1B3"
+},
+"conditions": [
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales.",
+"Sommaire des critères de sélection"
+],
+"vuLe": "2026-12-15T09:32",
+"source": "SEAO",
+"visiteObligatoire": true,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"maçonnerie",
+"maconnerie",
+"réfection"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"maçonnerie",
+"maconnerie",
+"réfection",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"maçonnerie",
+"maconnerie",
+"réfection",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"maconnerie",
+"maçonnerie",
+"réfection",
+"école"
+],
+"motsOk": true,
+"nouveau": true
 },
 {
 "id": "merx-3495149355",
@@ -82863,7 +83046,37 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-09"
+"fermeLe": "2026-12-09",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-15T08:28",
+"soumissions": [
+{
+"nom": "9242-8945 QUÉBEC INC.",
+"montant": 70903.03
+},
+{
+"nom": "C.M. ACCOUSTIQUE INC.",
+"montant": 75423.6
+},
+{
+"nom": "Gestion Symbiox Inc.",
+"montant": 105320.19
+},
+{
+"nom": "LES CONSTRUCTIONS TRAIT-CARRÉ INC.",
+"montant": 108599.92
+},
+{
+"nom": "Constructions Rivard Inc.",
+"montant": 109387.59
+},
+{
+"nom": "LES INDUSTRIES BLAIS INC.",
+"montant": 140478.9
+}
+]
+}
 },
 {
 "id": "36129f89-6f8a-4697-811b-6b9834dd7680",
