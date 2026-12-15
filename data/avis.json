@@ -30060,7 +30060,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la rénovation des blocs sanitaires, le remplacement des finitions intérieures et l'éclairage d'une école. Il inclut également la mise aux normes de l'escalier et la réparation de fissures dans les planchers.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat ne concerne pas directement les métiers de la maçonnerie ou de la charpenterie/menuiserie comme cœur du projet.",
+"version": 3
+}
 },
 {
 "id": "13ed9c22-855c-40b5-a863-f64a6ab01d54",
@@ -30152,7 +30164,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 80,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne la remise à niveau des CVCA et la réfection partielle de la toiture et de la maçonnerie de l'école aux Quatre-Vents 2. Les travaux incluent la réfection de deux murs en maçonnerie (sud et est) ainsi que des travaux sur la toiture.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le contrat inclut explicitement des travaux de réfection de maçonnerie, ce qui correspond directement à l'intérêt principal de l'entreprise.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
