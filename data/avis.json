@@ -27876,7 +27876,23 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement d'un refroidisseur géothermique et inclut des travaux connexes d'architecture, de structure, de mécanique, d'électricité, etc., pour un agrandissement de la salle mécanique d'une école.",
+"pointsAttention": [
+"visite obligatoire",
+"délai court",
+"cote de sécurité",
+"milieu occupé",
+"contrat sur demande : non"
+],
+"recommandation": "No-go",
+"mode": "Sous-traitance",
+"raison": "Le cœur du projet semble être la mécanique et l'architecture, et non la maçonnerie ou la charpenterie, bien qu'un agrandissement soit mentionné.",
+"version": 3
+}
 },
 {
 "id": "24bbd9ce-0cce-46d4-9fc2-baf408f617cd",
@@ -27949,7 +27965,20 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la mise aux normes de deux tours d'eau à l'aile A de l'Hôpital Saint-François d’Assise de Santé Québec. Les travaux sont prévus entre le 15 février 2027 et le 16 avril 2027 pour un montant estimé de 195 000 $.",
+"pointsAttention": [
+"Délai de réalisation des travaux : Du 15 février 2027 au 16 avril 2027",
+"Montant estimé : 195 000 $"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le contrat concerne des travaux de mise aux normes de bâtiments, ce qui peut inclure des aspects de maçonnerie ou de charpenterie, mais le titre n'indique pas clairement que ces métiers sont le cœur du contrat.",
+"version": 3
+}
 },
 {
 "id": "27756827-0ac3-42fb-9e24-a7895d692a1a",
@@ -28026,7 +28055,19 @@
 "remise en état"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le resurfaçage des bassins de toiture et le remplacement des vis sur les sections de toitures métalliques ondulées du Terminus Longueuil. Les travaux incluent des aspects de plomberie et d'électricité.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne principalement la toiture et les travaux associés (plomberie, électricité), ce qui n'est pas le cœur de métier de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "8c0a8fd1-979c-4324-9937-b0817083858a",
@@ -28099,7 +28140,19 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "Le contrat concerne la démolition complète de bâtiments, incluant les fondations et les équipements connexes, ainsi que la décontamination du site. Les travaux visent une zone spécifique au 1858 - 1874, avenue D’Estimauville.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne la démolition et la décontamination, et non les métiers de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "5e28990c-9206-40e3-b288-f29ce151aa33",
@@ -28192,7 +28245,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 75,
+"type": "Maçonnerie",
+"resume": "Le projet consiste à réaliser la réfection de l'enveloppe extérieure du pavillon K1 de l'École de gestion, incluant le remplacement de panneaux métalliques et des travaux ponctuels de réparation de la maçonnerie, de la toiture et des marquises.",
+"pointsAttention": [
+"Visite des lieux non obligatoire"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le contrat inclut des travaux de réfection de l'enveloppe extérieure et des réparations de maçonnerie, ce qui correspond directement aux intérêts de l'entreprise.",
+"version": 3
+}
 },
 {
 "id": "1f20ddf7-1f58-4093-8e2b-2966561c904c",
@@ -28270,7 +28335,19 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la conception, la construction et la mise en service d'un complexe sportif comprenant un aréna et un gymnase double. Le contrat inclut des systèmes mécaniques, électriques, de réfrigération, ventilation et sécurité.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Sous-traitance",
+"raison": "Le projet est un gros projet de bâtiment, mais le cœur des métiers recherchés (maçonnerie/charpenterie) n'est pas explicitement le travail principal mentionné, et le contrat inclut de nombreux autres corps de métier (mécanique, électricité, etc.).",
+"version": 3
+}
 },
 {
 "id": "cfce936a-7161-4f1a-995f-536d2c64711b",
@@ -28367,7 +28444,23 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 30,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le réaménagement des aires de jeux et l'aménagement d'un jeu d'eau dans un parc, incluant la démolition, l'excavation, le terrassement, le bétonnage et l'installation de mobilier urbain.",
+"pointsAttention": [
+"visite obligatoire",
+"délai court",
+"cote de sécurité",
+"milieu occupé",
+"contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Sous-traitance",
+"raison": "Le contrat est axé sur les travaux de génie civil et d'aménagement paysager, sans que la maçonnerie ou la charpenterie ne soient le cœur du projet.",
+"version": 3
+}
 },
 {
 "id": "7de72775-053f-43b1-8cf4-a12cc9bda5f7",
@@ -28446,7 +28539,19 @@
 "poutre"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 70,
+"type": "Maçonnerie",
+"resume": "Le projet concerne la fermeture des cages d'escaliers, la construction de cloisons et le déplacement d'équipement. Il inclut également le renfort des poutrelles du plafond du gymnase.",
+"pointsAttention": [
+"Délai de 3 mois"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le projet inclut des travaux de maçonnerie (cloisons) et de charpenterie/structure (renfort des poutrelles).",
+"version": 3
+}
 },
 {
 "id": "b49aa889-f0bd-47e5-95eb-bf3f62a09fb2",
@@ -28534,7 +28639,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 60,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne les travaux de construction reliés à la rénovation des aires communes de l'École Buckingham à Gatineau. Le montant estimé est de 690 000 $ et la durée prévue est de 6 mois.",
+"pointsAttention": [
+"Visite des lieux prévue le 6 janvier 2027 à 10h00."
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un gros projet de rénovation de bâtiment où la maçonnerie et la charpenterie/menuiserie sont probablement des lots importants, mais le titre général est 'rénovations des aires communes'.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
