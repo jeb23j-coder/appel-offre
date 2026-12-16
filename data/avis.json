@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-16T03:54",
-"seaoLus": 316,
-"retenus": 318,
-"nouveaux": 0,
+"date": "2026-12-16T15:12",
+"seaoLus": 307,
+"retenus": 309,
+"nouveaux": 9,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -610,79 +610,6 @@
 }
 },
 {
-"id": "7d23c941-9756-4ad6-9036-f51825339a4c",
-"numero": "C0005039",
-"titre": "19-008 – HRV – Projet du Nouveau VIC de l’Université McGill Lot 0920 :  Systèmes intérieurs des pavillons A, E, L et N",
-"organisme": "Université McGill",
-"regions": [
-"Montréal"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Cautionnement, ANNEXE IS-7 : CAUTIONNEMENT DE SOUMISSION\nLe soumissionnaire doit fournir avec sa soumission une garantie correspondant à dix pour cent (10%) de la valeur de la soumission, incluant les taxes applicables, et doit identifier à titre de bénéficiaire le nom du Propriétaire. Cette garantie est donnée par une institution financière.",
-"estimation": 18470000.0,
-"dureeMois": "32",
-"surDemande": false,
-"fermeture": "2026-11-17T15:00",
-"publie": "2026-09-11T15:04",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72000000 - Construction et maintenance de bâtiments ou d’installations"
-],
-"description": "Le projet de L’Institution royale pour l’avancement des sciences / Université McGill (l’« Université ») vise la requalification des pavillons A, E et L du site original de l’hôpital Royal-Victoria et la construction de nouveaux pavillons pour y abriter des laboratoires de recherche et d’enseignement, des salles de formation ainsi que des espaces de bureaux.\nFourniture et installation pour les travaux de systèmes intérieurs du Pavillon N. Ceci inclus les murs intérieurs & extérieurs, les parapets, les boites au toit, les plafonds et tous les autres travaux connexes.\nVISITE DES LIEUX\nLa visite principale\nest prévue le lundi 21\nseptembre 2026 à 13H30.\nAdresse des lieux : 3848 rue University, Montréal, Québec H3A 2B4",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=7d23c941-9756-4ad6-9036-f51825339a4c",
-"vuLe": "2026-10-24T21:08",
-"motsTrouves": [
-"abri",
-"construction d"
-],
-"motsOk": true,
-"visiteObligatoire": false,
-"nouveau": false,
-"analyse": {
-"pertinence": 50,
-"type": "Hors sujet",
-"resume": "Le projet concerne la requalification de pavillons et la construction de nouveaux pavillons pour l'Université McGill, incluant les systèmes intérieurs, les murs intérieurs et extérieurs, les parapets, les boîtes au toit, les plafonds et travaux connexes.",
-"pointsAttention": [
-"visite obligatoire"
-],
-"recommandation": "À vérifier",
-"mode": "Sous-traitance",
-"raison": "Le projet est un gros projet de construction/rénovation où les métiers de la maçonnerie et de la charpenterie pourraient être impliqués dans les murs et structures, mais l'avis se concentre sur les systèmes intérieurs.",
-"version": 3
-},
-"source": "SEAO",
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": true
-},
-"patrick": {
-"motsTrouves": [
-"abri",
-"construction d"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": true
-},
-"traian": {
-"motsTrouves": [
-"abri",
-"construction d"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": true
-}
-}
-},
-{
 "id": "d7c8a3ff-373c-4a7a-9477-6c4dce45f13c",
 "numero": "AO-2026-0750",
 "titre": "Services professionnels et construction pour la réalisation de travaux en lien avec un projet d’économie d’énergie garantie",
@@ -840,78 +767,6 @@
 "recommandation": "À vérifier",
 "mode": "Sous-traitance",
 "raison": "Le projet est de construction de bâtiments qui nécessitera probablement des lots de maçonnerie et/ou charpenterie/menuiserie, mais le titre général est la construction de bâtiments, ce qui rend la pertinence moyenne.",
-"version": 3
-}
-},
-{
-"id": "6d34f8a4-5036-4614-aca6-1cd14219ff35",
-"numero": "AM011834",
-"titre": "Gaspésie–Îles-de-la-Madeleine / Centrale thermique Cap-aux-Meules - Peinture des réservoirs",
-"organisme": "Hydro-Québec.",
-"regions": [
-"Gaspésie–Îles-de-la-Madeleine"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Cautionnement, 10% du montant total de la soumission.",
-"estimation": null,
-"dureeMois": "5",
-"surDemande": false,
-"fermeture": "2026-11-20T14:00",
-"publie": "2026-10-27T13:11",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72100000 - Services de construction, de réparation et d’entretien d’immeubles"
-],
-"description": "Objet\n : Gaspésie–Îles-de-la-Madeleine / Centrale thermique Cap-aux-Meules -\n Peinture des réservoirs\n À titre indicatif et sans engagement d'Hydro-Québec, l'ordre de grandeur\n incluant les options est : entre 5 000 000 $ et 10 000 000 $\n Date limite de réception des plaintes : 09/11/2026\n Communication des plaintes :\n https://www.hydroquebec.com/sefco2016/fournisseurs/fourn-plainte.html\n Demande d'information : Doit être adressée au responsable au minimum trois\n jours ouvrables avant la date et l'heure limites fixées pour la réception des\n soumissions\n Description de l'objet : Les travaux faisant l'objet du présent contrat\n comprennent principalement au nettoyage, préparation des surfaces et peinture\n des réservoirs du parc à carburant de la centrale Cap-aux-Meules, et ce, en\n employant du personnel qualifié et en conformité avec les exigences des\n documents du contrat. \n Rondeau, Alain\n RONDEAU.ALAIN4@HYDROQUEBEC.COM\n Téléphone : 5148403000\n Poste : 5160\n Vous pouvez consulter les documents liés à cet avis et soumissionner à\n partir du lien suivant :\n https://fournisseurs.hydroquebec.com/page.aspx/fr/bpm/process_manage_extranet/27742\n Hydro-Québec ne s'engage à accepter aucune des propositions reçues.",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=6d34f8a4-5036-4614-aca6-1cd14219ff35",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Voir les documents d'appel d'offres",
-"lienAutreSysteme": null,
-"limite": "2026-11-20 Au plus tard 14:00 Heure légale du Québec",
-"adresseDepot": "Espace approvisionnement d'Hydro-Québec Montréal QC CAN H2L4L8",
-"ouverture": null,
-"adresseOuverture": "Espace approvisionnement d'Hydro-Québec Montréal QC CAN H2L4L8"
-},
-"conditions": [],
-"vuLe": "2026-10-27T15:50",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-}
-},
-"motsTrouves": [],
-"motsOk": false,
-"nouveau": false,
-"analyse": {
-"pertinence": 0,
-"type": "Hors sujet",
-"resume": "L'appel d'offres concerne principalement la peinture des réservoirs d'une centrale thermique. Les travaux comprennent le nettoyage, la préparation des surfaces et la peinture des réservoirs.",
-"pointsAttention": [
-"non publié"
-],
-"recommandation": "No-go",
-"mode": "Aucun",
-"raison": "L'appel d'offres ne concerne pas les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
 "version": 3
 }
 },
@@ -1865,80 +1720,6 @@
 }
 },
 {
-"id": "0aff9537-c076-4d63-a214-1ba2eaf21413",
-"numero": "2026CNT051",
-"titre": "Travaux de réaménagement de l'Unité de courte durée gériatrique de l'Hôtel-Dieu de Lévis.",
-"organisme": "Santé Québec Chaudière-Appalaches",
-"regions": [
-"Chaudière-Appalaches"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, Le SOUMISSIONNAIRE doit accompagner sa Soumission d’une garantie de soumission \néquivalant à DIX POUR CENT (10%) du prix proposé dans sa Soumission.",
-"estimation": 2425000,
-"dureeMois": "18",
-"surDemande": false,
-"fermeture": "2026-12-03T14:30",
-"publie": "2026-11-05T14:31",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72000000 - Construction et maintenance de bâtiments ou d’installations"
-],
-"description": "AVIS –\nAPPEL D’OFFRES – 2026CNT051\nOBJET\nSANTÉ QUÉBEC Chaudière-Appalaches désire conclure un contrat pour les Travaux\nde réaménagement de l'Unité de courte durée gériatrique de l'Hôtel-Dieu de\nLévis.\nOPTION\nCet avis ne comporte aucune option de renouvellement ou de prolongation.\nCALENDRIER DE RÉALISATION DES\nTRAVAUX\nL’adjudicataire devra effectuer\nà partir du 1e février jusqu’à l’été 2028.\nADRESSE DES TRAVAUX\nLes travaux seront réalisés à\nl’Hôtel-Dieu de Lévis\n143, rue Wolfe, Lévis (Québec) \nG6V 3Z1\nENDROIT OÙ SE PROCURER LES\nDOCUMENTS\nLes\ndocuments d’appel d’offres seront obtenus via le SEAO.\nCLÔTURE DES OFFRES ET DÉPÔT\nDES SOUMISSIONS\nLes soumissions seront reçues jusqu’à\nla date et heure inscrits sur l’avis ou tout addenda subséquent. Les\nsoumissions peuvent être transmises par voie électronique via le SEAO uniquement.\nLes soumissions qui ne sont pas\ntransmises par voie électronique doivent être envoyées à l’adresse suivante:\nSANTÉ QUÉBEC Chaudière-Appalaches \nService de l’approvisionnement\n253, route\n108 \nBeauceville, QC (Québec) \nG5X 2Z3\nLe nom et l’adresse du soumissionnaire\nainsi que le numéro de l’appel d’offres doivent être inscrits à l’extérieur de\nl’enveloppe.\nOUVERTURE DES SOUMISSIONS\nL’ouverture des soumissions sera effectuée par les personnes désignées de SANTÉ\nQUÉBEC Chaudière-Appalaches, immédiatement après la clôture au lieu, date et\nheure indiqués au document d’appel d’offres. L’ouverture des soumissions est\npublique.\nACCEPTATION DES SOUMISSIONS\nSANTÉ QUÉBEC Chaudière-Appalaches ne s’engage à accepter ni la plus basse ni\naucune des soumissions.\nCONFORMITÉ\nLes biens proposés dans la soumission doivent être conformes à la description\nou aux exigences techniques au devis. Si le soumissionnaire n’est pas en mesure\nde se conformer à l’une ou l’autre des exigences techniques, il serait de\nrigueur que le soumissionnaire contacte le gestionnaire du dossier afin de\nvérifier si une alternative est possible par l'émission d'un addenda.\nCOMMUNICATION\nPour toute demande d’information supplémentaire, vous pouvez communiquer avec :\nLisa-Marie Poulin\nTéléphone : 418-380-8996 Poste 30122\nCourriel : lisa-marie.poulin.cisssca@ssss.gouv.qc.ca",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=0aff9537-c076-4d63-a214-1ba2eaf21413",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-12-03 Au plus tard 14:30 Heure légale du Québec",
-"adresseDepot": "253, route 108 Beauceville QC CAN G5X2Z3",
-"ouverture": "2026-12-03 14:30 Heure légale du Québec",
-"adresseOuverture": "253, route 108 Beauceville QC CAN G5X2Z3"
-},
-"conditions": [
-"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables."
-],
-"vuLe": "2026-11-05T16:20",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-}
-},
-"motsTrouves": [],
-"motsOk": false,
-"nouveau": false,
-"analyse": {
-"pertinence": 50,
-"type": "Bâtiment (nos métiers en partie)",
-"resume": "L'appel d'offres concerne le réaménagement de l'Unité de courte durée gériatrique de l'Hôtel-Dieu de Lévis. Les travaux sont prévus de février jusqu'à l'été 2028, avec un montant estimé de 2 425 000 $.",
-"pointsAttention": [
-"Délai de réalisation long (jusqu'à l'été 2028)"
-],
-"recommandation": "À vérifier",
-"mode": "Sous-traitance",
-"raison": "Le projet est un réaménagement de bâtiment où les métiers de la maçonnerie et de la charpenterie/menuiserie sont probablement impliqués, mais le descriptif ne précise pas clairement la nature principale des travaux.",
-"version": 3
-}
-},
-{
 "id": "49cb54f5-e8d1-49ee-8990-f3ce1939801a",
 "numero": "96566",
 "titre": "Déconstruction du Colisée de Québec",
@@ -2014,105 +1795,6 @@
 "recommandation": "No-go",
 "mode": "Aucun",
 "raison": "Le contrat concerne la déconstruction et non les métiers de la maçonnerie ou de la charpenterie/menuiserie.",
-"version": 3
-}
-},
-{
-"id": "897d1099-ab37-431b-8883-6ee70330d5a1",
-"numero": "26-27-15",
-"titre": "Remplacement des systèmes de ventilation au Centre de formation professionnel des moulins",
-"organisme": "Centre de services scolaire des Affluents",
-"regions": [
-"Lanaudière"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, 10%",
-"estimation": 4988788.0,
-"dureeMois": "34",
-"surDemande": false,
-"fermeture": "2026-11-23T10:00",
-"publie": "2026-11-05T13:44",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72100000 - Services de construction, de réparation et d’entretien d’immeubles"
-],
-"description": "AVIS D’APPEL D’OFFRES PUBLIC No 26-27-15\nRemplacement des systèmes de ventilation au Centre de formation professionnel des moulins\nPROPRIÉTAIRE\nCENTRE DE SERVICES SCOLAIRE DES AFFLUENTS\nService des ressources matérielles\n81, rue de Normandie, Repentigny (Québec) J6A 7B3\nLe Centre de services scolaire des Affluents, propriétaire, demande des soumissions pour :\nLe projet vise le remplacement de plusieurs unités de ventilation au toit. Ces travaux entraîneront des modifications structurales et des interventions sur l'enveloppe de la toiture afin de permettre l'installation des nouvelles unités et d'assurer l'intégrité du bâtiment.\nRESPONSABLE DE L’APPEL D’OFFRES\nÉquipe de gestion contractuelle : gestion.contractuelle@cssda.gouv.qc.ca\nOBTENTION DES DOCUMENTS\nLes documents d’appel d’offres pourront être obtenus exclusivement par l’intermédiaire du système électronique d’appel d’offres SÉAO. Les frais pour l’obtention des documents sont non remboursables et seront facturés par le SÉAO.\nRENCONTRE D’INFORMATION ET VISITE DES LIEUX\nÉcole \nDate : 12 novembre 2026\nHeure : 10 h 00\nLieu : Centre de formation professionnel des Moulins\nAdresse : 2525, boulevard des Entreprises, Terrebonne (Québec) J6X 4J9\nRendez-vous à l’entrée principale de l’établissement. Tous les soumissionnaires, entrepreneurs et sous-traitants seront considérés comme ayant visité les lieux et aucune réclamation pour manque d’information ou de connaissance des lieux ne pourra être soumise ni acceptée.\nDÉLAI D’EXÉCUTION DES TRAVAUX\nLes travaux doivent être effectués pendant la période du 6 janvier 2027 au 1 octobre 2028.\nRÉCEPTION ET OUVERTURE \nLes soumissions dans des enveloppes cachetées et portant l’identification fournie dans les documents d’appel d’offres seront reçues au Service des ressources matérielles du Centre de services scolaire des Affluents au 81, rue de Normandie, Repentigny, jusqu’à 10 heures, heure en vigueur localement, le 23 novembre 2026, pour être ouvertes publiquement au même endroit le même jour et à la même heure. Toute soumission reçue postérieurement sera automatiquement rejetée et retournée au soumissionnaire sans être ouverte.\nLes soumissions transmises par voie électronique sont permises dans le cadre du présent appel d’offres. Les soumissions transmises par voie électronique doivent être reçues par l’intermédiaire du SEAO à l’adresse suivante : seao.gouv.qc.ca, au plus tard à la date et à l’heure limites indiquées aux documents d’appel d’offres.\nGARANTIE DE SOUMISSION\nToute soumission devra être accompagnée d’une garantie de soumission équivalant à 10% du montant total de la soumission excluant toutes les taxes applicables, sous forme de chèque certifié, de traite bancaire, de lettre de garantie irrévocable, de mandat-poste ou de cautionnement de soumission valide pour une période de quarante-cinq (45) jours de la date d’ouverture des soumissions et émis par une institution financière qui est un assureur détenant un permis émis conformément à la Loi sur les as",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=897d1099-ab37-431b-8883-6ee70330d5a1",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-11-23 Au plus tard 10:00 Heure légale du Québec",
-"adresseDepot": "81, rue de Normandie Porte 1 (Dépôt de soumission) Repentigny QC CAN J6A7B3",
-"ouverture": null,
-"adresseOuverture": "81, rue de Normandie Porte 1 (Dépôt de soumission) Repentigny QC CAN J6A7B3"
-},
-"conditions": [
-"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
-"L’offre doit être présentée par un fournisseur ayant un établissement au Québec.",
-"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
-],
-"vuLe": "2026-11-05T16:21",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [
-"enveloppe"
-],
-"motsOk": false,
-"familles": [
-"Maçonnerie"
-],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"enveloppe",
-"bâtiment",
-"école"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie",
-"Charpenterie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"enveloppe",
-"bâtiment",
-"école"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie",
-"Charpenterie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"bâtiment",
-"enveloppe",
-"école"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 50,
-"type": "Hors sujet",
-"resume": "L'appel d'offres concerne le remplacement des systèmes de ventilation au toit d'un centre de formation professionnel, impliquant des modifications structurelles et des interventions sur l'enveloppe de la toiture. Les travaux sont prévus entre janvier 2027 et octobre 2028.",
-"pointsAttention": [
-"Visite obligatoire",
-"Délai d'exécution de 2 ans (janvier 2027 au 1er octobre 2028)"
-],
-"recommandation": "No-go",
-"mode": "Aucun",
-"raison": "Le projet est centré sur la ventilation et les modifications de toiture, et n'inclut pas de travaux majeurs en maçonnerie ou charpenterie/menuiserie comme cœur du contrat.",
 "version": 3
 }
 },
@@ -2597,95 +2279,6 @@
 }
 },
 {
-"id": "8523f562-8998-456b-b501-fe278335e061",
-"numero": "25-3276P",
-"titre": "Remplacement de la distribution électrique et travaux connexes",
-"organisme": "Centre de services scolaire de Montréal / BDA",
-"regions": [
-"Montréal"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Cautionnement, Lettre de garantie irrévocable, 10%",
-"estimation": 1416188.0,
-"dureeMois": "15",
-"surDemande": false,
-"fermeture": "2026-11-30T14:00",
-"publie": "2026-11-06T08:30",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72000000 - Construction et maintenance de bâtiments ou d’installations",
-"72100000 - Services de construction, de réparation et d’entretien d’immeubles"
-],
-"description": "Les\nsoumissions transmises par voie électronique sont permises dans le cadre du\nprésent appel d’offres.\nAvis d’appel d’offres public – appel d’offres fondé\nuniquement sur un prix\nPar\nle présent avis, le Centre de services scolaire de Montréal (CSSDM) sollicite\ndes soumissions pour l'appel d'offres suivant :\nProjet \nTitre : Remplacement de la\ndistribution électrique et travaux connexes\nNuméro de l’appel\nd’offres : 25-3276P\nDescriptif des travaux : Remplacement\nde la distribution électrique et des plafonds en tuiles acoustiques dans le\nsecteur de l’administration et du corridor au rez-de-chaussée en phase 1\nremplacement de la distribution électrique et des plafonds en tuiles\nacoustiques dans le corridor de l’étage en phase 2.\nSuperficie des travaux : 1 200\nm2\nBâtiment : École primaire Simonne-Monet, situe au 3850, avenue Dupuis,\nà Montréal.\nVisite des lieux : 18\nnovembre 2026, à 14h\nPériode / Délai de réalisation : \n- 59 semaines, à partir du 29 juin 2027 – phases 1 et 2;\n- Rendre sécuritaire et fonctionnelle l’école pour la rentrée scolaire le\n18 août 2027;\n- Rendre sécuritaire et fonctionnelle l’école pour la rentrée scolaire\nvers le 18 août 2028;\n- Réception des travaux avec réserve – phases 1 et 2 : 18 août 2028;\n- Réception des travaux sans réserve – phases 1 et 2 : 18 février\n2029.\nAucune option de renouvellement. \nPour des précisions concernant la\npériode de réalisation, vous pouvez contacter le représentant du CSSDM.\nAucune précision\nsur la valeur estimée du contrat total ou partiel ne sera fournie. \nCautionnement de\nsoumission : \nToute soumission\ndoit être accompagnée d’une garantie de soumission représentant 10 % du coût\ntotal de la soumission, incluant les taxes applicables en faveur du Centre de\nservices scolaire. Cette garantie de soumission doit être présentée sous l’une\nou l’autre des formes suivantes : \n·Une lettre de garantie irrévocable émise par une institution\nfinancière valide pour une période de 45 jours suivants la date d’ouverture des\nsoumissions. \n·Un cautionnement de soumission\némis par une institution financière qui est un assureur détenant un permis émis conformément à la Loi sur les assurances.\nÀ\ntitre de garantie de soumission, seul le cautionnement et la lettre de garantie\nirrévocable sont acceptés lors de la transmission d’une soumission par voie\nélectronique. Aucune autre forme de garantie n’est acceptée avec ce mode de\ntransmission. Si les documents d’appels d’offres prévoient une autre forme de\ngarantie de soumission et que le prestataire de services souhaite s’en\nprévaloir, la soumission devra être transmise exclusivement sur support papier.\nPropriétaire \nCentre de services scolaire de Montréal\nService des ressources financières\nBureau des approvisionnements\n5100, rue Sherbrooke Est, 1er étage\nMontréal (Québec) H1V 3R9\nTéléphone : 514 596-6418 poste 6662\nLes soumissionnaires\nsouhaitant déposer une soumission en format papier sont priés de se présenter\nau centre administratif du CSSDM la journée même de l’ouvertur",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=8523f562-8998-456b-b501-fe278335e061",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-11-30 Avant 14:00 Heure légale du Québec",
-"adresseDepot": "5100, rue Sherbrooke Est, local 180 Montréal QC CAN H1V3R9",
-"ouverture": "2026-11-30 14:00 Heure légale du Québec",
-"adresseOuverture": "5100, rue Sherbrooke Est, local 180 Montréal QC CAN H1V3R9"
-},
-"conditions": [
-"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
-"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
-],
-"vuLe": "2026-11-06T12:49",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"bâtiment",
-"école"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"bâtiment",
-"école"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"bâtiment",
-"école"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 0,
-"type": "Hors sujet",
-"resume": "L'appel d'offres concerne le remplacement de la distribution électrique et l'installation de plafonds en tuiles acoustiques dans une école primaire à Montréal. Les travaux couvrent deux phases et sont prévus sur une durée de 59 semaines.",
-"pointsAttention": [
-"Visite obligatoire (18 novembre 2026)"
-],
-"recommandation": "No-go",
-"mode": "Aucun",
-"raison": "Le contrat concerne exclusivement des travaux électriques et de plafonds, ce qui n'est pas dans le domaine principal de la maçonnerie, du briquetage ou de la charpenterie/menuiserie.",
-"version": 3
-}
-},
-{
 "id": "15cdcdfd-3e91-436b-aae0-292030461bd4",
 "numero": "AE-AO-20261103",
 "titre": "Raccordement réseau d'urgence du Bloc G",
@@ -2865,85 +2458,6 @@
 "recommandation": "Go",
 "mode": "Sous-traitance",
 "raison": "Le contrat est centré sur la réfection des façades et le remplacement de portes et fenêtres, ce qui correspond directement aux compétences en maçonnerie et menuiserie de l'entreprise.",
-"version": 3
-}
-},
-{
-"id": "da8ebabf-8651-46a8-a795-59af684f9a2d",
-"numero": "SA-26-IN-0177",
-"titre": "Travaux d'installation d'un système chimique de traitement d'odeurs à la station d'épuration",
-"organisme": "Ville de Saint-Jean-sur-Richelieu.",
-"regions": [
-"Montérégie"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Non précisé sur l'avis",
-"estimation": null,
-"dureeMois": "18",
-"surDemande": false,
-"fermeture": "2026-11-30T14:00",
-"publie": "2026-11-09T10:46",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72000000 - Construction et maintenance de bâtiments ou d’installations",
-"72121500 - Construction d’installations industrielles"
-],
-"description": "La Ville de Saint-Jean-sur-Richelieu demande des\nsoumissions via le site du Système Électronique d’Appel d’Offres au https://seao.gouv.qc.ca,\nqui doivent être déposées physiquement au bureau du\nService des approvisionnements de la Ville, situé au 105, rue Laurier, Saint-Jean-sur-Richelieu,\nQuébec, J3B 6K2 ou électroniquement, via le site du SEAO.\navant 14 h, le 30\nnovembre 2026 pour : \n· \nSA-26-IN-0177 – Travaux\nd'installation d'un système chimique de traitement d'odeurs à la station\nd'épuration\n Durée\n prévue du contrat sans les options (en mois)\n 18\n Renouvellement\n Non\n Options\n envisagées\n Non\n Procédure\n d'attribution\n Plus bas\n soumissionnaire conforme\n Les documents pour la procédure d’appel d’offres\n ouverte, incluant les critères, les règles en cas d’égalité et toutes les\n conditions, sont disponibles selon les modalités prévues.\n La Ville de Saint-Jean-sur-Richelieu ne s’engage à accepter aucune des\n soumissions reçues.\n La présente procédure\n ouverte est assujetti aux accords intergouvernementaux applicables, le cas\n échéant : \n ACCQO\nService des\napprovisionnements",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=da8ebabf-8651-46a8-a795-59af684f9a2d",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-11-30 Avant 14:00 Heure légale du Québec",
-"adresseDepot": "105, rue Laurier Saint-Jean-sur-Richelieu QC CAN J3B6K2",
-"ouverture": "2026-11-30 14:15 Heure légale du Québec",
-"adresseOuverture": "105, rue Laurier Saint-Jean-sur-Richelieu QC CAN J3B6K2"
-},
-"conditions": [
-"Conditions de conformité et autres conditions"
-],
-"vuLe": "2026-11-09T16:18",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-}
-},
-"motsTrouves": [],
-"motsOk": false,
-"nouveau": false,
-"analyse": {
-"pertinence": 0,
-"type": "Hors sujet",
-"resume": "L'appel d'offres concerne l'installation d'un système chimique de traitement d'odeurs à une station d'épuration. La durée prévue du contrat est de 18 mois.",
-"pointsAttention": [
-"visite obligatoire",
-"délai court",
-"cote de sécurité",
-"milieu occupé",
-"contrat sur demande"
-],
-"recommandation": "No-go",
-"mode": "Aucun",
-"raison": "Le projet n'a aucun lien avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
 "version": 3
 }
 },
@@ -3967,101 +3481,6 @@
 }
 },
 {
-"id": "14110d7d-8962-4c96-a0d2-2454b71a2042",
-"numero": "2030711",
-"titre": "AGRANDISSEMENT ET MISE AU NORME DU GARAGE MUNICIPAL ET DE LA CASERNE DE POMPIERS",
-"organisme": "Municipalité de Baie-des-Sables",
-"regions": [
-"Bas-Saint-Laurent"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Non précisé sur l'avis",
-"estimation": null,
-"dureeMois": "8",
-"surDemande": false,
-"fermeture": "2026-12-09T14:00",
-"publie": "2026-11-12T08:16",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72000000 - Construction et maintenance de bâtiments ou d’installations",
-"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
-"95122702 - Caserne",
-"95141604 - Garage"
-],
-"description": "La Municipalité de Baie-des-Sables désire obtenir des soumissions pour retenir les services d'un entrepreneur général en construction en vue de réaliser les travaux pour le projet : Agrandissement du garage municipal et de la caserne des pompiers situé au 113, route 132 à Baie-des-Sables.\nLes soumissions pourront être transmises, avant 14 h 00, heure en vigueur localement, le jour du 9 décembre 2026, via le portail SÉAO selon les modalités décrites sur le site :\n https://seao.ca/SoumissionElectronique/soumissionFo.aspx?hist=true\nElles seront ouvertes publiquement sur plateforme ZOOM, le même jour et à la même heure. Les soumissionnaires qui désirent assister à l’ouverture doivent obligatoirement communiquer par écrit avec Mme Marie-Hélène Nollet par courriel à architecte@mhnollet.com, 24 heures avant l’ouverture des soumissions, en prenant soin de mentionner le nom de l’entreprise et l’adresse courriel pour recevoir l’invitation.\nToute soumission reçue postérieurement sera automatiquement rejetée.\nGARANTIES \nToute soumission devra être accompagnée d'une garantie de soumission représentant 10 % du montant total de la soumission excluant toutes les taxes applicables, sous forme de chèque visé à l’ordre du maître de l’ouvrage, de lettre de garantie irrévocable ou de cautionnement de soumission émis par une institution financière qui est un assureur détenant un permis émis conformément à la Loi sur les assurances (L.R.Q., c. A-32) l’autorisant à pratiquer l'assurance cautionnement, une société de fiducie titulaire d’un permis délivré en vertu de la Loi sur les sociétés de fiducie et les sociétés d’épargne (L.R.Q., c. S-29.01), une coopérative de services financiers visée par la Loi sur les coopératives de services financiers (L.R.Q., c. C-67.3) ou une banque au sens de la Loi sur les banques (L.C., 1991, c. 46), valide pour une période de quatre-vingt-dix (90 jours) à partir de la date d’ouverture des soumissions, sans quoi la soumission sera automatiquement rejetée. Cette garantie de soumission devra être échangée à la signature du contrat pour une garantie d’exécution et une garantie des obligations pour gages, matériaux et services. Lorsque ces garanties sont sous forme de cautionnement, le montant de chacune d’elles correspond à 50 % du prix du contrat.\nAUTRES\nSeules seront considérées aux fins d'octroi du contrat, les soumissions des entrepreneurs ayant un établissement au Québec, et détenant, le cas échéant, la licence requise en vertu de la Loi sur le bâtiment (L.R.Q., cB.-1.1).\nLes entrepreneurs soumissionnaires sont responsables du choix des sous-traitants, tant pour leur solvabilité que pour le contenu de leurs soumissions.\nATTESTATION DE REVENU QUÉBEC\nPour tout contrat de 25 000$ et plus (avant taxes), le soumissionnaire ayant un établissement au Québec a l’obligation de transmettre avec sa soumission, l’Attestation de Revenu Québec (ARQ) obtenue via l’adresse électronique www.revenu.gouv.qc.ca/fr/entreprise/ . L’attestation ne doit pas av",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=14110d7d-8962-4c96-a0d2-2454b71a2042",
-"fourchette": null,
-"cautionExecution": "Oui (taux aux documents)",
-"cautionGages": null,
-"depot": {
-"mode": "Voir les documents d'appel d'offres",
-"lienAutreSysteme": null,
-"limite": "2026-12-09 Avant 14:00 Heure légale du Québec",
-"adresseDepot": "20 rue du Couvent Baie-des-Sables QC CAN G0J1C0",
-"ouverture": "2026-12-09 14:00 Heure légale du Québec",
-"adresseOuverture": "20 rue du Couvent Baie-des-Sables QC CAN G0J1C0"
-},
-"conditions": [],
-"vuLe": "2026-11-12T13:42",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"agrandissement",
-"bâtiment",
-"garage",
-"caserne"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"agrandissement",
-"bâtiment",
-"garage",
-"caserne"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"agrandissement",
-"bâtiment",
-"caserne",
-"garage"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 60,
-"type": "Bâtiment (nos métiers en partie)",
-"resume": "L'appel d'offres concerne l'agrandissement du garage municipal et de la caserne des pompiers. Le projet est prévu pour durer environ 8 mois.",
-"pointsAttention": [
-"visite obligatoire",
-"délai court"
-],
-"recommandation": "À vérifier",
-"mode": "Sous-traitance",
-"raison": "Le projet est un agrandissement de bâtiment qui implique des travaux de construction, où la maçonnerie et la charpenterie sont probablement des lots importants.",
-"version": 3
-}
-},
-{
 "id": "500e69e0-de70-40c4-827d-0940073dbe28",
 "numero": "7000018909",
 "titre": "Fabrication et installation d’une marquise à l’Amphithéâtre Cogeco",
@@ -4132,137 +3551,6 @@
 "recommandation": "No-go",
 "mode": "Aucun",
 "raison": "Le projet ne concerne ni la maçonnerie/briquetage ni la charpenterie/menuiserie.",
-"version": 3
-}
-},
-{
-"id": "3d7c2ac1-19b7-4f3c-a491-ca123ce8c17d",
-"numero": "RM-2027-003_AOP",
-"titre": "Réfection d'enveloppe et équipements électromécaniques",
-"organisme": "Centre de services scolaire de Kamouraska - Rivière-du-Loup",
-"regions": [
-"Bas-Saint-Laurent"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, Le soumissionnaire doit accompagner sa soumission d'une garantie de soumission équivalent à DIX POUR CENT (10%) du prix total proposé dans sa soumission.",
-"estimation": 680000,
-"dureeMois": "4",
-"surDemande": false,
-"fermeture": "2026-12-10T13:30",
-"publie": "2026-11-13T11:31",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72101500 - Services de maintenance et de réparation des bâtiments"
-],
-"description": "L'organisme public désire lancer un appel d'offre se rapportant aux travaux suivants: Réfection de la toiture en bardeaux d’asphalte, remplacement de sections de murs de briques, rejointoiement des joints de maçonnerie, peinture du parement extérieur en bois, remplacement des gouttières, remplacement de l’éclairage extérieur, remplacement de la chaudière électrique, ajout de valves motorisées au réseau de chauffage, ventilation du vide sanitaire, réfection de la structure d’acier des marquises, réfection des escaliers et des trottoirs de béton, pour l'école l'Orée-des-Bois.",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=3d7c2ac1-19b7-4f3c-a491-ca123ce8c17d",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-12-10 Au plus tard 13:30 Heure légale du Québec",
-"adresseDepot": "464, rue Lafontaine, C.P. 910 Rivière-du-Loup QC CAN G5R3Z5",
-"ouverture": "2026-12-10 13:30 Heure légale du Québec",
-"adresseOuverture": "464, rue Lafontaine, C.P. 910 Rivière-du-Loup QC CAN G5R3Z5"
-},
-"conditions": [
-"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
-"L’offre doit être présentée par un fournisseur ayant un établissement au Québec.",
-"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
-],
-"vuLe": "2026-11-13T13:24",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [
-"maçonnerie",
-"brique",
-"rejointoiement",
-"parement",
-"maconnerie",
-"enveloppe",
-"béton",
-"réfection"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie"
-],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"maçonnerie",
-"brique",
-"rejointoiement",
-"parement",
-"maconnerie",
-"enveloppe",
-"béton",
-"réfection",
-"escalier",
-"bois",
-"école"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie",
-"Charpenterie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"maçonnerie",
-"brique",
-"rejointoiement",
-"parement",
-"maconnerie",
-"enveloppe",
-"béton",
-"réfection",
-"escalier",
-"bois",
-"école"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie",
-"Charpenterie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"bois",
-"brique",
-"béton",
-"enveloppe",
-"escalier",
-"maconnerie",
-"maçonnerie",
-"parement",
-"rejointoiement",
-"réfection",
-"école"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 90,
-"type": "Maçonnerie",
-"resume": "L'appel d'offres concerne la réfection de la toiture, le remplacement de sections de murs de briques, le rejointoiement des joints de maçonnerie, la peinture du parement extérieur en bois, et la réfection des escaliers et des trottoirs de béton.",
-"pointsAttention": [
-"Délai de 4 mois",
-"Cautionnement requis (10% du prix)",
-"Contrat sur demande : non"
-],
-"recommandation": "Go",
-"mode": "Sous-traitance",
-"raison": "Le contrat inclut des travaux majeurs de maçonnerie (brique, rejointoiement) et de menuiserie/charpenterie (parement en bois, escaliers), ce qui correspond directement aux compétences de l'entreprise.",
 "version": 3
 }
 },
@@ -4834,95 +4122,6 @@
 "recommandation": "À vérifier",
 "mode": "Soumission directe",
 "raison": "Bien que le cœur du lot soit la menuiserie (portes, cadres), l'agrandissement et le réaménagement d'un bâtiment impliquent souvent des travaux de maçonnerie ou de charpenterie dans le cadre de la construction/réaménagement.",
-"version": 3
-}
-},
-{
-"id": "c03c09f6-b68a-44c7-8f75-aff4d8f9ba98",
-"numero": "TP-2026-11",
-"titre": "Construction d'un nouveau garage municipal",
-"organisme": "Municipalité de Déléage",
-"regions": [
-"Montréal",
-"Outaouais",
-"Laurentides"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Non précisé sur l'avis",
-"estimation": null,
-"dureeMois": "3",
-"surDemande": false,
-"fermeture": "2026-12-03T14:00",
-"publie": "2026-11-13T14:08",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72000000 - Construction et maintenance de bâtiments ou d’installations"
-],
-"description": "Construction d'un nouveau garage",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=c03c09f6-b68a-44c7-8f75-aff4d8f9ba98",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Voir les documents d'appel d'offres",
-"lienAutreSysteme": null,
-"limite": "2026-12-03 Avant 14:00 Heure légale du Québec",
-"adresseDepot": "175, route 107 Déléage QC CAN J9E3A8",
-"ouverture": "2026-12-03 14:00 Heure légale du Québec",
-"adresseOuverture": "175, route 107 Déléage QC CAN J9E3A8"
-},
-"conditions": [
-"Conditions de conformité et autres conditions"
-],
-"vuLe": "2026-11-13T16:11",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"construction d",
-"garage"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"construction d",
-"garage"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"construction d",
-"garage"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 50,
-"type": "Bâtiment (nos métiers en partie)",
-"resume": "L'appel d'offres concerne la construction d'un nouveau garage municipal. La durée prévue est de 3 mois.",
-"pointsAttention": [
-"Montant estimé non publié"
-],
-"recommandation": "À vérifier",
-"mode": "Sous-traitance",
-"raison": "Le projet est un bâtiment où la maçonnerie ou la charpenterie pourrait être un lot, mais le titre ne spécifie pas clairement le cœur du contrat.",
 "version": 3
 }
 },
@@ -7898,96 +7097,6 @@
 }
 },
 {
-"id": "b6503574-6c59-48d8-8fdf-9836685aa159",
-"numero": "AOP2627020",
-"titre": "Agrandissement vestiaire Condors",
-"organisme": "Cégep Beauce-Appalaches.",
-"regions": [
-"Chaudière-Appalaches"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Cautionnement, 10%",
-"estimation": 140000,
-"dureeMois": "4",
-"surDemande": false,
-"fermeture": "2026-12-16T11:00",
-"publie": "2026-11-18T15:20",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
-"72120000 - Construction de bâtiments non résidentiels"
-],
-"description": "Le Cégep Beauce-Appalaches lance un appel d'offres dans le but d'octroyer un contrat de travaux de construction pour l'agrandissement du vestiaire des Condors football.\nLes travaux auront lieu au campus de Saint-Georges situé au 1055, 116e rue, Saint-Georges, G5Y 3G1. \nLes travaux comprennent:\n- Des travaux de démolition ;\n- Des travaux de structure ;\n- Des travaux de plomberie ;\n- Des travaux d'électricité ;\n- Des travaux de mécanique du bâtiment ; \n- Des travaux de finition.\nUne visite de chantier non obligatoire aura lieu le 26 novembre 2026 à 10 h 00. Veuillez consulter la Régie pour plus d'informations.\nSymboles: 540\nMots: 104\nCalendrier de livraison",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=b6503574-6c59-48d8-8fdf-9836685aa159",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-12-16 Avant 11:00 Heure légale du Québec",
-"adresseDepot": "1055, 116e Rue Saint-Georges QC CAN G5Y3G1",
-"ouverture": "2026-12-16 11:00 Heure légale du Québec",
-"adresseOuverture": "1055, 116e Rue Saint-Georges QC CAN G5Y3G1"
-},
-"conditions": [
-"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
-"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
-"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
-],
-"vuLe": "2026-11-18T17:28",
-"source": "SEAO",
-"visiteObligatoire": true,
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"agrandissement",
-"bâtiment"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"agrandissement",
-"bâtiment"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"agrandissement",
-"bâtiment"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 50,
-"type": "Bâtiment (nos métiers en partie)",
-"resume": "L'appel d'offres concerne l'agrandissement du vestiaire des Condors football au Cégep Beauce-Appalaches. Les travaux comprennent la démolition, la structure, la plomberie, l'électricité, la mécanique du bâtiment et les finitions.",
-"pointsAttention": [
-"visite de chantier non obligatoire"
-],
-"recommandation": "À vérifier",
-"mode": "Sous-traitance",
-"raison": "Le projet est un agrandissement de bâtiment où les métiers de la maçonnerie et de la charpenterie sont probablement impliqués dans la structure et les finitions, mais le contrat est global.",
-"version": 3
-}
-},
-{
 "id": "1a7c6f11-b63b-4509-9f32-41b5d38001a5",
 "numero": "AM011922",
 "titre": "Mauricie / Poste La Trenche - Réfection du poste de départ de la centrale et remplacement des transformateurs T5 et T6",
@@ -8497,92 +7606,6 @@
 }
 },
 {
-"id": "f8a4e7a3-2e7f-44aa-a312-1e387a7cf06d",
-"numero": "071/092M27-0_ENT",
-"titre": "Remplacement de l’entrée électrique - Édifice Saint-Louis (092)",
-"organisme": "Centre de services scolaire du Chemin-du-Roy",
-"regions": [
-"Mauricie"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Cautionnement, Lettre de garantie irrévocable, Toute soumission doit être accompagnée d'une garantie de soumission représentant 10 % du coût total de la soumission, excluant les taxes applicables, en faveur du Centre de services scolaire du Chemin-du-Roy.\nLa garantie de soumission est un document requis lors de l’ouverture des soumissions dont l’absence entraîne le rejet automatique de la soumission.",
-"estimation": 350183.63,
-"dureeMois": "18",
-"surDemande": false,
-"fermeture": "2026-12-16T10:00",
-"publie": "2026-11-18T14:20",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72000000 - Construction et maintenance de bâtiments ou d’installations"
-],
-"description": "Dans l'optique de pouvoir alimenter les nouvelles machines qui seront installées sur la toiture du SDG, il fallait changer la capacité d'alimentation de l'école pour du triphasé 600V.",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=f8a4e7a3-2e7f-44aa-a312-1e387a7cf06d",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-12-16 Au plus tard 10:00 Heure légale du Québec",
-"adresseDepot": "1515, rue Sainte-Marguerite Trois-Rivières QC CAN G8Z1W2",
-"ouverture": "2026-12-16 10:00 Heure légale du Québec",
-"adresseOuverture": "1515, rue Sainte-Marguerite Trois-Rivières QC CAN G8Z1W2"
-},
-"conditions": [
-"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
-"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
-"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
-],
-"vuLe": "2026-11-18T17:28",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"école"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"école"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"école"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 0,
-"type": "Hors sujet",
-"resume": "L'appel d'offres concerne le remplacement de l'entrée électrique d'un édifice scolaire afin d'alimenter de nouvelles machines sur la toiture.",
-"pointsAttention": [
-"délai de 18 mois"
-],
-"recommandation": "No-go",
-"mode": "Aucun",
-"raison": "Le contrat concerne l'électricité et non les métiers de la maçonnerie ou de la charpenterie/menuiserie.",
-"version": 3
-}
-},
-{
 "id": "559d05e4-7115-41a5-9bb1-c5acb8b787b0",
 "numero": "62-142",
 "titre": "MRB - PSO - Remplacement de poignées et de serrures",
@@ -8770,90 +7793,6 @@
 }
 },
 {
-"id": "94144ea0-caf9-4604-8dcc-2e0059b75a1a",
-"numero": "2026CNT063",
-"titre": "Travaux de remplacement de fenêtres phase 2 au CHSLD de St-Fabien-de-Panet.",
-"organisme": "Santé Québec Chaudière-Appalaches",
-"regions": [
-"Chaudière-Appalaches"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, Le SOUMISSIONNAIRE doit accompagner sa Soumission d’une garantie de soumission \néquivalant à DIX POUR CENT (10%) du prix proposé dans sa Soumission.",
-"estimation": 140000,
-"dureeMois": "12",
-"surDemande": false,
-"fermeture": "2026-12-09T14:30",
-"publie": "2026-11-19T12:00",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72000000 - Construction et maintenance de bâtiments ou d’installations"
-],
-"description": "AVIS – APPEL D’OFFRES – 2026CNT063\nOBJET\nSANTÉ QUÉBEC Chaudière-Appalaches désire conclure un contrat pour les Travaux\nde remplacement de fenêtres phase 2 au CHSLD de St-Fabien-de-Panet.\nOPTION\nCet avis ne comporte aucune option de renouvellement ou de prolongation.\nCALENDRIER\nDE RÉALISATION DES TRAVAUX\nL’adjudicataire\ndevra effectuer les travaux entre le 25 mai 2027 et le 18 juin 2027\nADRESSE DES\nTRAVAUX\nLes\ntravaux seront réalisés au CHSLD de Saint-Fabien-de-Panet\n19, rue Principale Est \nSaint-Fabien-de-Panet, (Québec) \nG0R 2J0 \nENDROIT OÙ SE\nPROCURER LES DOCUMENTS\nLes documents d’appel\nd’offres seront obtenus via le SEAO.\nCLÔTURE DES\nOFFRES ET DÉPÔT DES SOUMISSIONS\nLes soumissions\nseront reçues jusqu’à la date et heure inscrits sur l’avis ou tout addenda\nsubséquent. Les soumissions peuvent être transmises par voie électronique via\nle SEAO uniquement.\nLes soumissions\nqui ne sont pas transmises par voie électronique doivent être envoyées à\nl’adresse suivante:\nSANTÉ QUÉBEC Chaudière-Appalaches \nService de l’approvisionnement\n253, route 108 \nBeauceville, QC (Québec) \nG5X 2Z3\nLe nom et\nl’adresse du soumissionnaire ainsi que le numéro de l’appel d’offres doivent\nêtre inscrits à l’extérieur de l’enveloppe.\nOUVERTURE DES\nSOUMISSIONS\nL’ouverture des soumissions sera effectuée par les personnes désignées de SANTÉ\nQUÉBEC Chaudière-Appalaches, immédiatement après la clôture au lieu, date et\nheure indiqués au document d’appel d’offres. L’ouverture des soumissions est\npublique.\nACCEPTATION DES\nSOUMISSIONS\nSANTÉ QUÉBEC Chaudière-Appalaches ne s’engage à accepter ni la plus basse ni\naucune des soumissions.\nCONFORMITÉ\nLes biens proposés dans la soumission doivent être conformes à la description\nou aux exigences techniques au devis. Si le soumissionnaire n’est pas en mesure\nde se conformer à l’une ou l’autre des exigences techniques, il serait de\nrigueur que le soumissionnaire contacte le gestionnaire du dossier afin de\nvérifier si une alternative est possible par l'émission d'un addenda.\nCOMMUNICATION\nPour toute demande d’information supplémentaire, vous pouvez communiquer avec :\nLisa-Marie Poulin\nTéléphone : 418-380-8996 Poste 30122\nCourriel : lisa-marie.poulin.cisssca@ssss.gouv.qc.ca",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=94144ea0-caf9-4604-8dcc-2e0059b75a1a",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-12-09 Au plus tard 14:30 Heure légale du Québec",
-"adresseDepot": "253, route 108 Beauceville QC CAN G5X2Z3",
-"ouverture": "2026-12-09 14:30 Heure légale du Québec",
-"adresseOuverture": "253, route 108 Beauceville QC CAN G5X2Z3"
-},
-"conditions": [
-"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables."
-],
-"vuLe": "2026-11-19T14:22",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"fenêtre"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"fenêtre"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"fenêtre"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 10,
-"type": "Hors sujet",
-"resume": "L'appel d'offres concerne le remplacement de fenêtres au CHSLD de St-Fabien-de-Panet. Les travaux sont prévus entre le 25 mai 2027 et le 18 juin 2027 pour un montant estimé de 140 000 $.",
-"pointsAttention": [
-"délai court"
-],
-"recommandation": "No-go",
-"mode": "Aucun",
-"raison": "Le contrat concerne uniquement le remplacement de fenêtres et n'inclut ni maçonnerie ni charpenterie/menuiserie comme travail principal.",
-"version": 3
-}
-},
-{
 "id": "c02b070f-eb4f-4037-ad15-f61399cc64f5",
 "numero": "APP2027-006",
 "titre": "Réfection du bois extérieur du bâtiment de la Capitainerie (2e appel d'offres)",
@@ -8955,108 +7894,6 @@
 "recommandation": "Go",
 "mode": "Soumission directe",
 "raison": "Le projet est centré sur la réfection de l'enveloppe du bâtiment, ce qui touche à la maçonnerie ou à la charpenterie/menuiserie selon la nature exacte du bois extérieur.",
-"version": 3
-}
-},
-{
-"id": "dff26784-64f4-4558-8413-cf704ed8e261",
-"numero": "26-27-17",
-"titre": "Agrandissement du stationnement à l'école Paul-Arseneau",
-"organisme": "Centre de services scolaire des Affluents",
-"regions": [
-"Lanaudière"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, 10%",
-"estimation": 779773,
-"dureeMois": "20",
-"surDemande": false,
-"fermeture": "2026-12-07T10:00",
-"publie": "2026-11-19T11:31",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72100000 - Services de construction, de réparation et d’entretien d’immeubles"
-],
-"description": "AVIS D’APPEL D’OFFRES PUBLIC No 26-27-17\nAgrandissement du stationnement à l’école Paul-Arseneau\nPROPRIÉTAIRE\nCENTRE DE SERVICES SCOLAIRE DES AFFLUENTS\nService des ressources matérielles\n81, rue de Normandie, Repentigny (Québec) J6A 7B3\nLe Centre de services scolaire des Affluents, propriétaire, demande des soumissions pour des travaux se définissant de la façon suivante : \n«Un projet d’agrandissement du stationnement, de réfection des marquages et des lampadaires du stationnement existant et de l’installation de deux bornes de recharge.»\nRESPONSABLE DE L’APPEL D’OFFRES\nÉquipe de gestion contractuelle : gestion.contractuelle@cssda.gouv.qc.ca\nOBTENTION DES DOCUMENTS\nLes documents d’appel d’offres pourront être obtenus exclusivement par l’intermédiaire du système électronique d’appel d’offres SÉAO. Les frais pour l’obtention des documents sont non remboursables et seront facturés par le SÉAO.\nRENCONTRE D’INFORMATION ET VISITE DES LIEUX\nDate : 30 novembre 2026\nHeure : 10h00\nLieu : Paul-Arseneau\nAdresse : 170, boulevard Hector-Papin, L’Assomption (Québec) J5W 3L1\nRendez-vous à la porte principale de l’établissement. Tous les soumissionnaires, entrepreneurs et sous-traitants seront considérés comme ayant visité les lieux et aucune réclamation pour manque d’information ou de connaissance des lieux ne pourra être soumise ni acceptée.\nDÉLAI D’EXÉCUTION DES TRAVAUX\nLes travaux doivent être effectués pendant la période du 23 juin 2027 au 20 août 2027.\nUne pénalité de 1000$/jours calendrier est applicable à partir de la date prévue de la réception avec réserve soit le 21 août 2026.\nRÉCEPTION ET OUVERTURE \nLes soumissions dans des enveloppes cachetées et portant l’identification fournie dans les documents d’appel d’offres seront reçues au Service des ressources matérielles du Centre de services scolaire des Affluents au 81, rue de Normandie, Repentigny, jusqu’à 10 heures, heure en vigueur localement, le 7 décembre 2026, pour être ouvertes publiquement au même endroit le même jour et à la même heure. Toute soumission reçue postérieurement sera automatiquement rejetée et retournée au soumissionnaire sans être ouverte.\nLes soumissions transmises par voie électronique sont permises dans le cadre du présent appel d’offres. Les soumissions transmises par voie électronique doivent être reçues par l’intermédiaire du SEAO à l’adresse suivante : seao.gouv.qc.ca, au plus tard à la date et à l’heure limites indiquées aux documents d’appel d’offres.\nGARANTIE DE SOUMISSION\nToute soumission devra être accompagnée d’une garantie de soumission équivalant à 10% du montant total de la soumission excluant toutes les taxes applicables, sous forme de chèque certifié, de traite bancaire, de lettre de garantie irrévocable, de mandat-poste ou de cautionnement de soumission valide pour une période de quarante-cinq (45) jours de la date d’ouverture des soumissions et émis par une institution financière qui est un assureur détenant un permis émis conformément à la Loi sur les assurance",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=dff26784-64f4-4558-8413-cf704ed8e261",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-12-07 Au plus tard 10:00 Heure légale du Québec",
-"adresseDepot": "81, rue de Normandie Porte 1 (Dépôt de soumission) Repentigny QC CAN J6A7B3",
-"ouverture": null,
-"adresseOuverture": "81, rue de Normandie Porte 1 (Dépôt de soumission) Repentigny QC CAN J6A7B3"
-},
-"conditions": [
-"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
-"L’offre doit être présentée par un fournisseur ayant un établissement au Québec.",
-"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
-],
-"vuLe": "2026-11-19T14:22",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [
-"enveloppe",
-"réfection"
-],
-"motsOk": false,
-"familles": [
-"Maçonnerie"
-],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"enveloppe",
-"réfection",
-"agrandissement",
-"école"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie",
-"Charpenterie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"enveloppe",
-"réfection",
-"agrandissement",
-"école"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie",
-"Charpenterie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"agrandissement",
-"enveloppe",
-"réfection",
-"école"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 30,
-"type": "Hors sujet",
-"resume": "L'appel d'offres concerne l'agrandissement d'un stationnement à l'école Paul-Arseneau, incluant la réfection des marquages et l'installation de bornes de recharge.",
-"pointsAttention": [
-"visite obligatoire"
-],
-"recommandation": "No-go",
-"mode": "Aucun",
-"raison": "Le projet ne concerne pas directement les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
 "version": 3
 }
 },
@@ -10389,92 +9226,6 @@
 }
 },
 {
-"id": "12a6a967-4e8d-46f9-9427-0cd8ab768bac",
-"numero": "2026-16",
-"titre": "Réfection de toitures aux résidences étudiantes de l'UQAT",
-"organisme": "Université du Québec (Siège social)",
-"regions": [
-"Abitibi-Témiscamingue"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, Le SOUMISSIONNAIRE doit accompagner sa Soumission d’une garantie\nde soumission, d’un montant forfaitaire de VINGT MILLE DOLLARS (20 000,00$).\nSi la Soumission est transmise par voie électronique, la\ngarantie de soumission doit être produite sous l'une ou l'autre des\nformes suivantes :\na) \nun cautionnement émis en faveur de l’ORGANISME\nPUBLIC par une Institution Financière telle que définie à la clause 0.01.13 des présentes, qui doit être conforme aux dispositions du modèle de\ncautionnement de soumission reproduit à l’annexe 4.01A du Formulaire de\nSoumission;\nb) \nune lettre de garantie irrévocable émise en faveur\nde l’ORGANISME PUBLIC par une Institution Financière telle que définie à la\nclause 0.01.13 des présentes, qui doit être conforme aux exigences du modèle de\n«Lettre de garantie irrévocable» reproduit à l’annexe 4.01B du Formulaire de\nSoumission.\nSi la Soumission est transmise sur support papier, la\ngarantie de soumission doit être produite sous l'une ou l'autre des formes\nsuivantes :\na) \nun cautionnement émis en faveur de l’ORGANISME\nPUBLIC par une Institution Financière telle que définie à la clause 0.01.13 des présentes, qui doit être conforme aux dispositions du modèle\nde cautionnement de soumission reproduit à l’annexe 4.01A du Formulaire de\nSoumission;\nb) \nun chèque certifié, un mandat-poste ou une traite\nbancaire, fait à l’ordre de l’ORGANISME PUBLIC;\nc) \nune lettre de garantie irrévocable émise en faveur\nde l’ORGANISME PUBLIC par une Institution Financière telle que définie à la\nclause 0.01.13 des présentes, qui doit être conforme aux exigences du modèle de\n«Lettre de garantie irrévocable» reproduit à l’annexe 4.01B du Formulaire de\nSoumission.",
-"estimation": 150000,
-"dureeMois": "3",
-"surDemande": false,
-"fermeture": "2026-12-16T14:00",
-"publie": "2026-11-20T15:21",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72152601 - Toiture"
-],
-"description": "L’ORGANISME PUBLIC lance cet appel d’offres se rapportant à l'exécution de travaux visant la réfection des toitures des résidences étudiantes situées sur le campus de l'Université du Québec en Abitibi-Témiscamingue (’UQAT) situées à Rouyn-Noranda;",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=12a6a967-4e8d-46f9-9427-0cd8ab768bac",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-12-16 Au plus tard 14:00 Heure légale du Québec",
-"adresseDepot": "475, rue du Parvis Poste de sécurité (Hall d'entrée) Québec QC CAN G1K9H7",
-"ouverture": "2026-12-16 14:15 Heure légale du Québec",
-"adresseOuverture": "475 rue du Parvis Québec QC CAN G1K9H7"
-},
-"conditions": [],
-"vuLe": "2026-11-20T17:07",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [
-"réfection"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie"
-],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"réfection"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"réfection"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"réfection"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 0,
-"type": "Hors sujet",
-"resume": "L'appel d'offres concerne la réfection des toitures des résidences étudiantes de l'UQAT situées à Rouyn-Noranda. La durée prévue est de 3 mois pour un montant estimé de 150 000 $.",
-"pointsAttention": [
-"délai court"
-],
-"recommandation": "No-go",
-"mode": "Aucun",
-"raison": "Le contrat concerne la toiture et n'inclut aucun des métiers ciblés par l'entreprise (maçonnerie, charpenterie, menuiserie).",
-"version": 3
-}
-},
-{
 "id": "d34fc0ae-950d-4367-9238-87e904a41659",
 "numero": "C0005120",
 "titre": "Services intégrés de gestion, d'exploitation et d'entretien d'immeuble – Centre des collections de l’Université McGill",
@@ -11115,95 +9866,6 @@
 "recommandation": "À vérifier",
 "mode": "Sous-traitance",
 "raison": "Le contrat concerne la réfection d'entrées, ce qui peut impliquer des travaux de maçonnerie ou de menuiserie, mais la description sommaire n'est pas suffisamment détaillée pour confirmer que ces métiers sont le cœur du contrat.",
-"version": 3
-}
-},
-{
-"id": "55e24bad-fcc2-4282-9d41-55831232b046",
-"numero": "STAA-2026-11-01",
-"titre": "Agrandissement du garage municipal",
-"organisme": "Municipalité de Saint-André-Avellin.",
-"regions": [
-"Outaouais"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Non précisé sur l'avis",
-"estimation": null,
-"dureeMois": "9",
-"surDemande": false,
-"fermeture": "2026-12-10T14:00",
-"publie": "2026-11-23T18:35",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"95141604 - Garage"
-],
-"description": "Agrandissement du garage municipal\nAVIS PUBLIC est, par les présentes, donné que des offres cachetées, scellées et adressées, à : \nMme. Nathalie Piret\nMunicipalité de Saint-André-Avellin\n530, rue Charles-Auguste-Montreuil, bureau 100, Saint-André-Avellin, Qc,\nJ0V 1W0\nseront reçues jusqu’à 14h00, heure locale en vigueur, le 10 décembre 2026, pour être ouvertes publiquement au même endroit, le même jour et à la même heure. Aucune analyse de conformité des soumissions ne sera faite publiquement.\nLes intéressés pourront obtenir les documents de soumission au Service électronique d’appels d’offres (SEAO) en communiquant avec l’un des représentants par téléphone au numéro 1-866-669-7326 ou en consultant le site Web à l’adresse (http://www.seao.ca/). Les documents peuvent être obtenus au coût établi par SEAO. Pour être valide, chaque soumission devra être accompagnée de tous les documents et informations requis par les documents d’appel d’offres.\nPour obtenir des renseignements pendant l’appel d’offres, le soumissionnaire doit s’adresser uniquement au Maître de l’ouvrage, et ce, jusqu’à la date et l’heure de l’ouverture officielle des soumissions. Veuillez nous faire parvenir vos demandes écrites par courriel, à l’adresse suivante : dg@st-andre-avellin.com\nSont autorisées à présenter des offres, les entreprises ayant leur siège social au Québec ainsi que toute autre entreprise qui respecte les accords de libération des marchés publics établis par le gouvernement du Québec. Les entreprises québécoises devront posséder une licence émise par la Régie du bâtiment du Québec, selon la Loi sur le bâtiment (RLRQ, chapitre.B-1.1), couvrant les travaux requis. Cette licence devra être valide au moment du dépôt de la soumission. \nLes instructions aux soumissionnaires et ses annexes, le CCDC 2CcQ – 2024 font partie intégrante de tous les documents d’appel d’offres auxquels les soumissionnaires doivent obligatoirement s’y conformer. Ces documents sont disponibles en annexe. De plus, les résultats de cet appel d’offres seront disponibles, le jour même lors de l’ouverture publique de la soumission.\nLes soumissions devront être accompagnées d’une garantie de soumission, sous la forme d’un cautionnement de soumission d’un montant égal à dix pour cent (10%) du montant de la soumission présentée, valide pour une période de cent vingt (120) jours et libellée à l’ordre ou en faveur de la Municipalité de Saint-André-Avellin.\nLes soumissionnaires seront responsables du choix des Sous-traitants tant pour leur solvabilité que pour le contenu de leur soumission et devront s’assurer qu’ils détiennent les licences et permis requis.\nLe présent appel d’offres ne constitue pas une offre de contracter avec aucun des soumissionnaires et la municipalité de Saint-André-Avellin n’ayant aucune obligation envers les soumissionnaires, s’engage à n’accepter ni la plus basse des soumissions, ni aucune des soumissions reçues, ni à encourir aucune obligation, ni aucun frais d’aucune sorte envers",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=55e24bad-fcc2-4282-9d41-55831232b046",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Voir les documents d'appel d'offres",
-"lienAutreSysteme": null,
-"limite": "2026-12-10 Au plus tard 14:00 Heure légale du Québec",
-"adresseDepot": "100-530 rue Charles-Auguste-Montreuil Saint-André-Avellin QC CAN J0V1W0",
-"ouverture": "2026-12-10 14:00 Heure légale du Québec",
-"adresseOuverture": "100-530 rue Charles-Auguste-Montreuil Saint-André-Avellin QC CAN J0V1W0"
-},
-"conditions": [],
-"vuLe": "2026-11-23T20:59",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"agrandissement",
-"bâtiment",
-"garage"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"agrandissement",
-"bâtiment",
-"garage"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"agrandissement",
-"bâtiment",
-"garage"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 70,
-"type": "Bâtiment (nos métiers en partie)",
-"resume": "L'appel d'offres concerne l'agrandissement d'un garage municipal. La durée prévue des travaux est estimée à 9 mois.",
-"pointsAttention": [
-"Visite obligatoire",
-"Délai de soumission fixé au 10 décembre 2026"
-],
-"recommandation": "Go",
-"mode": "Sous-traitance",
-"raison": "Le projet est un agrandissement de bâtiment où les métiers de la maçonnerie et de la charpenterie/menuiserie sont très probables, ce qui correspond à l'intérêt de l'entreprise.",
 "version": 3
 }
 },
@@ -12387,97 +11049,6 @@
 "recommandation": "No-go",
 "mode": "Aucun",
 "raison": "Le projet est axé sur l'efficacité énergétique et n'inclut pas de travaux majeurs de maçonnerie ou de charpenterie comme cœur du contrat.",
-"version": 3
-}
-},
-{
-"id": "fec67cea-b9aa-4f09-ab72-ceed987a6758",
-"numero": "AO261016-30",
-"titre": "La Source_ Aménagement de classes EHDAA - Phase 2",
-"organisme": "Centre de services scolaire des Navigateurs",
-"regions": [
-"Chaudière-Appalaches"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, 10%",
-"estimation": 417966,
-"dureeMois": "3",
-"surDemande": false,
-"fermeture": "2026-12-10T14:30",
-"publie": "2026-11-24T17:23",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72000000 - Construction et maintenance de bâtiments ou d’installations"
-],
-"description": "Le C.S.S. des Navigateurs demande des soumissions pour le\nréaménagement de locaux de classes et l'intégration de nouveaux locaux connexes\ndans une école existante. Les travaux incluent:\n· \nDémolition\net construction de portes-cadres-quincaillerie, cloisons, finis de plancher,\nplafonds.\n· \nDémolition\net ajout de finis muraux\n· \nReconfiguration\ndu système d'alimentation et de retour en fonction des nouveaux aménagements\n· \nNouveaux\nappareils d'éclairage et alimentation et nouvelles prises électriques et reseau\n· \nRaccord\nau panneau électrique principal\n· \nAjout\n/ reprogrammation en régulation\n· \nInterventions\nen protection incendie",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=fec67cea-b9aa-4f09-ab72-ceed987a6758",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-12-10 Au plus tard 14:30 Heure légale du Québec",
-"adresseDepot": "1860, 1re Rue Lévis QC CAN G6W5M6",
-"ouverture": "2026-12-10 14:45 Heure légale du Québec",
-"adresseOuverture": "1860, 1re Rue Lévis QC CAN G6W5M6"
-},
-"conditions": [
-"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
-"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
-],
-"vuLe": "2026-11-24T18:45",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"cloison",
-"construction d",
-"école"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"cloison",
-"construction d",
-"école"
-],
-"motsOk": true,
-"familles": [
-"Charpenterie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"cloison",
-"construction d",
-"école"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 50,
-"type": "Bâtiment (nos métiers en partie)",
-"resume": "L'appel d'offres concerne le réaménagement de locaux de classes et l'intégration de nouveaux locaux connexes dans une école existante. Les travaux incluent la démolition et construction de portes-cadres, cloisons, finis de plancher et plafonds.",
-"pointsAttention": [
-"délai court (3 mois)"
-],
-"recommandation": "À vérifier",
-"mode": "Sous-traitance",
-"raison": "Le projet concerne la construction de cloisons et finis intérieurs, ce qui touche à la menuiserie/finition intérieure, mais le cœur du contrat n'est pas la maçonnerie ou la charpenterie principale.",
 "version": 3
 }
 },
@@ -15053,101 +13624,6 @@
 "recommandation": "No-go",
 "mode": "Aucun",
 "raison": "Le projet est centré sur l'aménagement et le remplacement d'équipements médicaux, et ne correspond pas aux métiers de la maçonnerie, du briquetage ou de la charpenterie/menuiserie.",
-"version": 3
-}
-},
-{
-"id": "8c83d84b-651c-4b12-acdc-f7ef573e84dd",
-"numero": "1004491",
-"titre": "REMPLACEMENT DES LAMPADAIRES AUX GARES BAIE D’URFÉ ET POINTE-CLAIRE",
-"organisme": "Réseau de Transport Métropolitain (EXO)",
-"regions": [
-"Montréal"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Non précisé sur l'avis",
-"estimation": null,
-"dureeMois": "12",
-"surDemande": false,
-"fermeture": "2026-12-16T11:00",
-"publie": "2026-11-27T12:49",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72151500 - Installations électriques",
-"72151515 - Inspection d’installations électriques"
-],
-"description": "APPEL D’OFFRES NO 1004491\nREMPLACEMENT DES LAMPADAIRES AUX GARES BAIE D’URFÉ ET POINTE-CLAIRE \nRemplacement des\nlampadaires aux gares Baie d'Urfé et Pointe-Claire, situées sur la ligne de train 11\nVaudreuil/Hudson.\nPlus précisément, mais sans s'y limiter: \n-\nL'enlèvement et l'entreposage de la signalétique et des équipements fixés aux\nfûts des lampadaires existants; \n-Le débranchement des conducteurs d'alimentation électrique et des câbles de\ntélécommunication;\n- L'enlèvement et la disposition des lampadaires existants;\n- Le remplacement de tiges d'ancrage des fûts aux bases en béton existantes à\nconserver;\n- La fourniture et l'installation des nouveaux lampadaires, incluant les\nraccordements électriques;\n- La réinstallation de la signalétique et des équipements fixés au fût des\nlampadaires existants, incluant le remplacement de la quincaillerie et des\nmatériaux non récupérables; \n- Les essais électrotechniques avant et après les travaux;\n- Le nettoyage et la remise en état du site",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=8c83d84b-651c-4b12-acdc-f7ef573e84dd",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-12-16 Au plus tard 11:00 Heure légale du Québec",
-"adresseDepot": "1001 boulevard Robert Bourassa, 26e étage Montréal QC CAN H3B4L4",
-"ouverture": null,
-"adresseOuverture": "1001 boulevard Robert Bourassa, 26e étage Montréal QC CAN H3B4L4"
-},
-"conditions": [],
-"vuLe": "2026-11-27T14:48",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [
-"béton",
-"remise en état"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie"
-],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"béton",
-"remise en état"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"béton",
-"remise en état"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"béton",
-"remise en état"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 0,
-"type": "Hors sujet",
-"resume": "L'appel d'offres concerne le remplacement des lampadaires aux gares Baie d'Urfé et Pointe-Claire, impliquant des travaux électriques et des modifications sur des bases en béton existantes.",
-"pointsAttention": [
-"visite obligatoire",
-"délai court",
-"cote de sécurité",
-"milieu occupé",
-"contrat sur demande"
-],
-"recommandation": "No-go",
-"mode": "Aucun",
-"raison": "Le contrat concerne principalement des travaux électriques et des modifications sur des bases en béton, ce qui n'est pas dans le cœur de métier de la maçonnerie/briqueterie ou de la charpenterie/menuiserie.",
 "version": 3
 }
 },
@@ -17988,85 +16464,6 @@
 "recommandation": "No-go",
 "mode": "Aucun",
 "raison": "Le projet est centré sur l'ameublement et les finis intérieurs, et n'inclut aucun des corps de métier ciblés (maçonnerie ou charpenterie/menuiserie).",
-"version": 3
-}
-},
-{
-"id": "353ccd7f-3591-4701-bab2-1d60fed6bab2",
-"numero": "26-036",
-"titre": "Banque d’entrepreneurs spécialisés à taux horaire – Électriciens",
-"organisme": "Centre de services scolaire Marguerite-Bourgeoys",
-"regions": [
-"Montréal"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Non précisé sur l'avis",
-"estimation": 1465100,
-"dureeMois": "12",
-"surDemande": true,
-"fermeture": "2026-12-16T10:00",
-"publie": "2026-12-01T15:09",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72000000 - Construction et maintenance de bâtiments ou d’installations",
-"72151500 - Installations électriques"
-],
-"description": "Le CSSMB souhaite retenir les services de plusieurs entrepreneurs et entrepreneurs spécialisés à taux horaire pour des travaux courants de construction.\nLes travaux concernés par ce contrat sont des travaux de régie interne et/ ou des travaux en situation d’urgence, dont les mandats, sont inférieurs à 25 000,00 $. \nCe mandat inclut donc des travaux d’urgence (24/7). \nPour les appels d’urgence, l’entrepreneur doit être en mesure de répondre en tout temps (24/7) et d’intervenir en 3 heures, suite à la réception de l’appel. \nLe CSSMB désire recevoir des offres de services pour établir des contrats à taux horaires dans le corps de métier suivant : Électricité;\nL’appel d’offres est un appel d’offres à exécution sur demande et trois (3) entreprises seront sélectionnées par corps de métier pour combler les besoins du CSSMB. \nL’entrepreneur doit être en mesure de réaliser tous les travaux requis dans la ou les disciplines pour lesquelles ils déposent une soumission. \nType d’appel d’offres\n Il s’agit d’un contrat à exécution sur demande.\nLe contrat est d’une durée initiale de 12 mois soit, du 15 janvier 2027 au 14 janvier 2028, avec une possibilité de 2 options de reconduction d'une année chacune.\n• Option #1 : 15 janvier 2028 au 14 janvier 2029;\n• Option #2 : 15 janvier 2029 au 14 janvier 2030;",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=353ccd7f-3591-4701-bab2-1d60fed6bab2",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-12-16 Au plus tard 10:00 Heure légale du Québec",
-"adresseDepot": "1100 bd Côte-Vertu Montréal QC CAN H4L4V1",
-"ouverture": "2026-12-16 10:00 Heure légale du Québec",
-"adresseOuverture": "1100 bd Côte-Vertu Montréal QC CAN H4L4V1"
-},
-"conditions": [
-"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
-"L’offre doit être présentée par un fournisseur ayant un établissement au Québec.",
-"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
-],
-"vuLe": "2026-12-02T03:30",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-}
-},
-"motsTrouves": [],
-"motsOk": false,
-"nouveau": false,
-"analyse": {
-"pertinence": 0,
-"type": "Hors sujet",
-"resume": "L'appel d'offres concerne la sélection d'entrepreneurs spécialisés en électricité pour des travaux courants de construction et d'urgence. Les mandats sont inférieurs à 25 000,00 $ et exigent une disponibilité 24/7.",
-"pointsAttention": [
-"Contrat sur demande",
-"Travaux d'urgence (24/7)",
-"Mandats inférieurs à 25 000,00 $"
-],
-"recommandation": "No-go",
-"mode": "Aucun",
-"raison": "L'appel d'offres concerne exclusivement l'électricité et n'a aucun lien avec les métiers de la maçonnerie/briquetage ou de la charpenterie/menuiserie.",
 "version": 3
 }
 },
@@ -28652,6 +27049,729 @@
 "raison": "Le projet est un gros projet de rénovation de bâtiment où la maçonnerie et la charpenterie/menuiserie sont probablement des lots importants, mais le titre général est 'rénovations des aires communes'.",
 "version": 3
 }
+},
+{
+"id": "0cf22311-c73e-47b5-a8a4-269cf269c930",
+"numero": "CSSVT2627-230210032-004",
+"titre": "Rempl. fenêtres, rev. et étanc. fondation (St-J-Artisan)",
+"organisme": "Centre de services scolaire de la Vallée-des-Tisserands",
+"regions": [
+"Montérégie"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Lettre de garantie irrévocable, 10 % du montant total de la soumission\n(toutes taxes incluses) – par un cautionnement ou lettre de garantie\nirrévocable valide pour 45 jours, à l’ordre de l’ORGANISME PUBLIC.",
+"estimation": 740000,
+"dureeMois": "2",
+"surDemande": false,
+"fermeture": "2027-01-20T10:15",
+"publie": "2026-12-16T14:46",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72152400 - Installation de portes et de fenêtres"
+],
+"description": "CSSVT2627-230210032-004\nRempl. fenêtres, rev. et étanc. fondation (St-J-Artisan)\nÉcole St-Joseph-Artisan\n65, rue Meloche\nSalaberry-de-Valleyfield\nQC J6S 1H7\nCe projet consiste, sans s'y\nlimiter, au remplacement des fenêtres, du revêtement métallique et l’étanchéité\ndes fondations.\nVISITE DES LIEUX : Une\nvisite facultative est prévue, veuillez vous référer à la\nsection 1.02.01 du document de Régie.\nOUVERTURE DES SOUMISSIONS\n: Immédiatement après l'heure limite de réception des Soumissions.\nPrendre note de la fermeture de nos établissements du 21\ndécembre 2026 au 3 janvier 2027. Aucune question ne sera répondue durant cette\npériode.\nLes soumissionnaires ont la\nresponsabilité de se renseigner et d'évaluer adéquatement la nature et la\nportée des travaux ainsi que de prendre connaissance des lieux et des\nconditions affectant l'exécution des travaux. Tous les soumissionnaires seront\nréputés avoir visité les lieux et aucune réclamation pour manque de\nconnaissance des lieux ne pourra être soumise.\n*\nToutes les pages du formulaire de soumission, incluant les pages non utilisées,\ndoivent être remises.\n** Aucune\nsoumission électronique n'est acceptée dans le cadre de cet appel\nd'offres. **",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=0cf22311-c73e-47b5-a8a4-269cf269c930",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2027-01-20 Au plus tard 10:15 Heure légale du Québec",
+"adresseDepot": "630, rue Ellice Beauharnois QC CAN J6N3S1",
+"ouverture": null,
+"adresseOuverture": "630, rue Ellice Beauharnois QC CAN J6N3S1"
+},
+"conditions": [
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-12-16T15:09",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"fenêtre",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"fenêtre",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"fenêtre",
+"école"
+],
+"motsOk": true,
+"nouveau": true
+},
+{
+"id": "a12c55b7-ed60-4376-87f1-bd151e8fd15b",
+"numero": "DEEU-SP2642-207124-C",
+"titre": "Travaux de réhabilitation complète de deux convoyeurs à boues",
+"organisme": "Ville de Montréal - Service de l'Eau",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "13",
+"surDemande": false,
+"fermeture": "2027-01-28T13:30",
+"publie": "2026-12-16T13:02",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72151303 - Peinture de bâtiments industriels"
+],
+"description": "Appel d’offres \nVILLE DE MONTRÉAL \nSERVICE DE L’EAU\nDes soumissions sont demandées et devront être reçues, avant 13 h 30 à la date ci-dessous, dans les locaux du Service du greffe situés dans l’édifice de l’hôtel de ville au, 275, rue Notre-Dame Est, rez-de-chaussée, Montréal (Québec) H2Y 1C6 pour :\nCatégorie :Travaux de construction\nAppel d’offres :DEEU-SP2642-207124-C\nDescriptif :Travaux de réhabilitation complète de deux convoyeurs à boues.\nDate d’ouverture :Jeudi 28 janvier 2027.\nDépôt de garantie :10 % de la valeur de la soumission\nRenseignements :Pour toute question s’adresser à : deeu-question-ao@montreal.ca\nDocuments :Les documents relatifs à cet appel d’offres seront disponibles à compter du\nMercredi 16 décembre 2026.\nVisite obligatoire :Une visite supervisée des lieux est obligatoire, entre le 11 et le 20 janvier\n2027. La date limite pour prendre rendez-vous est le 8 janvier 2027 à 13 h 30, à l’adresse courriel suivante : deeu-visite-ao@montreal.ca\nLes personnes et les entreprises intéressées par cet appel d’offres, peuvent se procurer les documents de soumission en s’adressant au Service électronique d’appels d’offres (SÉAO) en communiquant avec un des représentants par téléphone au 418 646-0177 pour les résidents de la région du Québec ou, au 1-877-336-7326 pour tous les appels ailleurs au Québec, ou en consultant le site gouvernemental seao.gouv.qc.ca. Les documents peuvent être obtenus au coût établi par le SÉAO.\nChaque soumission doit être placée dans une enveloppe cachetée et portant l’identification fournie en annexe du document d’appel d’offres.\nLes soumissions reçues seront ouvertes publiquement dans les locaux du Service du greffe, immédiatement après l'expiration du délai fixé pour leur réception.\nLa Ville de Montréal ne s'engage à accepter ni la plus basse ni aucune des soumissions reçues et n'assume aucune obligation de quelque nature que ce soit envers le ou les soumissionnaires.\nFait à Montréal, le 16 décembre 2026. Le greffier de la Ville,\nEmmanuel Tani-Moore, avocat",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=a12c55b7-ed60-4376-87f1-bd151e8fd15b",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2027-01-28 Au plus tard 13:30 Heure légale du Québec",
+"adresseDepot": "275, rue Notre-Dame Est, rez-de-chaussée, Édifice de l’Hôtel de Ville, Montréal QC CAN J3Z0C2",
+"ouverture": null,
+"adresseOuverture": "275, rue Notre-Dame Est, rez-de-chaussée, Édifice de l’Hôtel de Ville, Montréal QC CAN J3Z0C2"
+},
+"conditions": [],
+"vuLe": "2026-12-16T15:09",
+"source": "SEAO",
+"visiteObligatoire": true,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"enveloppe",
+"réhabilitation"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"enveloppe",
+"réhabilitation"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"enveloppe",
+"réhabilitation"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"enveloppe",
+"réhabilitation"
+],
+"motsOk": true,
+"nouveau": true
+},
+{
+"id": "4e1641f3-d7e3-4d20-bf07-97c0216c6a86",
+"numero": "23-142",
+"titre": "Réhabilitation des infrastructures de Pointe-à-la-Renommée à l’Anse-à-Valleau – 2e affichage",
+"organisme": "Ville de Gaspé",
+"regions": [
+"Gaspésie–Îles-de-la-Madeleine"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "12",
+"surDemande": false,
+"fermeture": "2027-02-02T14:00",
+"publie": "2026-12-16T11:59",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
+"72101500 - Services de maintenance et de réparation des bâtiments",
+"72120000 - Construction de bâtiments non résidentiels",
+"95120000 - Structures et bâtiments permanents",
+"95121700 - Structures et bâtiments publics"
+],
+"description": "La Ville de Gaspé demande des soumissions pour la\nréhabilitation des infrastructures au site de Pointe-à-la-Renommée situé à\nl’Anse-à-Valleau. Le mandat est d’une durée approximative de 12 mois.\nLes documents nécessaires et autres renseignements\npeuvent uniquement être obtenus sur le service SEAO, qui est un système\nélectronique d’appel d’offres mis en place par le gouvernement du Québec. Les\nabonnés à ce service peuvent se procurer les documents relatifs au présent\nappel d’offres en s’adressant à SEAO et en lui payant les frais exigés. Toute\npersonne intéressée peut contacter le service SEAO au numéro de téléphone 1-877-336-7326.\nLes soumissions doivent\nêtre accompagnées d'un chèque visé, à l'ordre de la Ville de Gaspé, dont le\nmontant est égal ou supérieur à 10 % du montant total de la soumission\nincluant toutes taxes applicables. À défaut d’un chèque visé, les soumissions peuvent\nêtre accompagnées par un cautionnement de soumission émis par une banque ou\ncompagnie d'assurances, détenant un permis d’assureur au Canada ou au Québec,\npour le même montant et valide pour une période de 60 jours suivant la date\nd’ouverture des soumissions. Toute soumission déposée par voie électronique\ndevra obligatoirement être accompagnée d’une garantie de soumission sous forme\nde cautionnement.\nQuel\nque soit le mode d’expédition que le soumissionnaire choisit d’adopter, toute soumission doit,\npour être validement reçue, se trouver entre les mains de la greffière de la\nVille de Gaspé ou son mandaté officiel au\nplus tard le 2 février 2027 à 14 h. Toute soumission reçue après ce délai sera\nretournée à l’expéditeur sans être ouverte.\nLes soumissions doivent être envoyées, sous pli cachetées, avec l'inscription sur l'enveloppe « Soumission – Réhabilitation des infrastructures\nde Pointe-à-la-Renommée à l’Anse-à-Valleau – 2e affichage » à l’adresse suivante :\nVille de Gaspé\nServices juridiques et du greffe\n25, rue de l’Hôtel-de-Ville\nGaspé (Québec) G4X 2A5\nou\ndevront avoir été déposées par le biais du dépôt électronique (STVE) sur le\nSEAO (c’est-à-dire chiffrée, transmise, horodatée et sauvegardée sur les\nserveurs du SEAO) au plus tard à 14 h, le 2 février 2027. \nLes\nsoumissions seront ouvertes le même jour à partir de 14 h 01, à l’hôtel de\nville. La présence des soumissionnaires est souhaitable.\nLa Ville de Gaspé ne\ns'engage à n'accepter ni la plus basse, ni aucune des soumissions reçues. La\nprocédure d’attribution du contrat sera suivant la soumission avec le prix\nproposé le plus bas.\nEn cas d’égalité des\nsoumissions, la sélection est effectuée par un tirage au sort entre les\nsoumissionnaires \nex aequo.\nDonné\nà Gaspé, ce 16 décembre 2026.\nIsabelle\nVézina\nDirectrice\ndes Services juridiques et greffière",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=4e1641f3-d7e3-4d20-bf07-97c0216c6a86",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-02-02 Au plus tard 14:00 Heure légale du Québec",
+"adresseDepot": "25 rue de L'Hôtel de Ville Gaspé QC CAN G4X2A5",
+"ouverture": "2027-02-02 14:00 Heure légale du Québec",
+"adresseOuverture": "25 rue de L'Hôtel de Ville Gaspé QC CAN G4X2A5"
+},
+"conditions": [
+"Conditions de conformité et autres conditions"
+],
+"vuLe": "2026-12-16T15:09",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"enveloppe",
+"réhabilitation"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"enveloppe",
+"réhabilitation"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"enveloppe",
+"réhabilitation"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"enveloppe",
+"réhabilitation"
+],
+"motsOk": true,
+"nouveau": true
+},
+{
+"id": "95a21c27-cde0-407a-b2cb-b0ad534c776e",
+"numero": "103-126",
+"titre": "REMPLACEMENT DE LA CHAUDIÈRE ÉLECTRIQUE",
+"organisme": "Centre de services scolaire des Samares.",
+"regions": [
+"Lanaudière"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Lettre de garantie irrévocable, DIX POURCENT (10%)",
+"estimation": 300000,
+"dureeMois": "6",
+"surDemande": false,
+"fermeture": "2027-01-29T14:00",
+"publie": "2026-12-16T10:21",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles"
+],
+"description": "AVIS PUBLIC D’APPEL D’OFFRES\n103-126\nREMPLACEMENT DE LA CHAUDIÈRE ÉLECTRIQUE\nÉCOLE SECONDAIRE\nTHÉRÈSE MARTIN\n916. RUE LADOUCEUR,\nJOLIETTE, QC, J6E 3W7\nORGANISME PUBLIC :\nCENTRE\nDE SERVICES SCOLAIRE DES SAMARES Équipe\nde la gestion contractuelle\n4671,\nrue Principale Service\ndes ressources matérielles\nSaint-Félix-de-Valois\n(Québec) J0K 2M0 Téléphone :\n450-758-3605\nrm.gestion.contractuelle@csssamares.gouv.qc.ca\n(Enlever les sections non-applicables)\nAvis public est donné, par les présentes, que\nl’ORGANISME PUBLIC désire lancer un appel d’offres se rapportant à l’exécution\nde REMPLACEMENT DE LA CHAUDIÈRE\nÉLECTRIQUE\n, à l’école secondaire Thérèse Martin, situé au\n916, rue Ladouceur, Joliette, Qc. J6E 3W7\nINFORMATIONS\nÀ compter du 16 décembre 2026, toute personne\nou toute entreprise pourra se procurer les documents d’appel d’offres sur le\nsite web du « Système électronique d’appel d’offres » (SEAO). La liste de\ntarification se trouve sous la rubrique « Service à la clientèle ». Les\ndocuments d’appel d’offres ne peuvent être obtenus que par l’intermédiaire du\nSEAO.\nACCORDS\nINTERGOUVERNEMENTAUX APPLICABLES\nLe présent appel d’offres est soumis aux\naccords intergouvernementaux suivants :\n(Ne conserver que les accords applicables)\n· \nACCORD\nDE COMMERCE ET DE COOPÉRATION ENTRE LE QUÉBEC ET L’ONTARIO; \n· \nACCORD\nDE LIBRE-ÉCHANGE CANADIEN; \nDESCRIPTION SOMMAIRE\nDES TRAVAUX\nLes travaux faisant l’objet des présentes comprennent\nnotamment mais sans limitation :\n· \nRemplacement\nde la chaudière électrique d’une puissance de 515 kW ainsi que de sa pompe de\ncirculation.\n· \nAjout\nde volets coupe-feu.\nLes dessins d’atelier de la chaudière\nélectrique et de sa pompe devront être soumis pour approbation dans un délai\nmaximal de 10 jours ouvrables suivant l’adjudication du contrat.\nDate\nde début des travaux : 1er mars 2027\nDate\nde Réception Avec Réserve des travaux : 11 juin 2027\nCLÔTURE, RÉCEPTION ET\nOUVERTURE DES SOUMISSIONS\nPour être valides et considérées, les\nsoumissions (un (1) original sans aucune copie) doivent être placées dans une\nenveloppe scellée portant la mention « Soumission pour le Remplacement de la chaudière électrique » et doivent être reçues au 8,\nrue Monseigneur Lafortune, Saint-Paul à 14h(Québec) J6E 6G7 (Atelier SRM), , au plus tard le 29 janvier à 14h, heure en vigueur localement, pour être\nouvertes publiquement au même endroit, le même jour, à la même heure. Toute\nsoumission reçue postérieurement sera automatiquement rejetée.\nL’ORGANISME\nPUBLIC ne s’engage pas à accepter l’une ou l’autre des soumissions reçues dans\nle cadre du présent appel d’offres.\nLes\nsoumissions peuvent aussi être transmises par voie électronique. Le cas\néchéant, cette transmission ne peut être effectuée que par l’intermédiaire du\nsystème électronique d’appel d’offres\n(SEAO),\nà l’adresse suivante : https://www.seao.ca/ \nRÉUNION D’INFORMATION ET VISITE DES LIEUX \nUne réunion d’information, incluant une visite\ndes lieux, est prévue le 14 janvier à 15h30.\nCette réunion est non obl",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=95a21c27-cde0-407a-b2cb-b0ad534c776e",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-01-29 Au plus tard 14:00 Heure légale du Québec",
+"adresseDepot": "8, rue Monseigneur Lafortune Saint-Paul QC CAN J6E6G7",
+"ouverture": null,
+"adresseOuverture": "8, rue Monseigneur Lafortune Saint-Paul QC CAN J6E6G7"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-12-16T15:09",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"enveloppe"
+],
+"motsOk": false,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"enveloppe",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"enveloppe",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"enveloppe",
+"école"
+],
+"motsOk": true,
+"nouveau": true
+},
+{
+"id": "fd1f0529-375a-456e-9159-080bf4d30029",
+"numero": "IMM-140127-FC",
+"titre": "Installation d'éclairage public de rues",
+"organisme": "Ville de Rouyn-Noranda / Service des acquisitions",
+"regions": [
+"Abitibi-Témiscamingue"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "4",
+"surDemande": false,
+"fermeture": "2027-01-14T11:00",
+"publie": "2026-12-16T10:11",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72151500 - Installations électriques",
+"72151501 - Installation d’éclairage",
+"72151511 - Maintenance ou réparation de systèmes d’éclairage"
+],
+"description": "AVIS D’APPEL D’OFFRES PUBLIC \nN° IMM-140127-FC\nINSTALLATION D’ÉCLAIRAGE PUBLIC DE RUES\nLa\nVille de Rouyn-Noranda demande des soumissions pour l’octroi d’un contrat\nvisant l’installation de luminaires au DEL pour l’éclairage public des rues\nAngers, Monseigneur-Rhéaume Est, Taschereau Ouest et Pinder Est. Les services\nattendus ainsi que les différentes modalités administratives mises en place\npour l’obtention du contrat sont plus amplement décrits dans les documents\nd’appel d’offres.\nLes\nsoumissionnaires intéressés pourront obtenir les documents d’appel d’offres à\ncompter du 17 décembre 2026 en s’adressant au Service électronique\nd’appels d’offres (SEAO) en communiquant avec un de ses représentants par\ntéléphone au 866 669-7326 ou au 514 856-6600, ou en consultant le site\nInternet www.seao.gouv.qc.ca en\nstipulant le numéro de l’avis IMM-140127-FC. Les documents peuvent être\nobtenus moyennant un coût déterminé par le SEAO.\nLes\nsoumissions doivent être transmises par voie électronique ou insérées dans des\nenveloppes scellées pour l’envoi postal et dûment identifiées par le numéro et\nle titre de l’appel d’offres. Notez qu’une seule soumission par un même\nsoumissionnaire est acceptée et que toute soumission transmise par voie\nélectronique qui est inintelligible, infectée ou illisible sera jugée non\nconforme et automatiquement rejetée.\nQuel que soit le mode de\ntransmission utilisé, les soumissions seront reçues jusqu’au 14 janvier 2027,\nau plus tard à 11 h. Les soumissions transmises par voie électronique ne\npeuvent l’être que par l’intermédiaire du SEAO. Les soumissions transmises par\nla poste doivent être acheminées à l’adresse suivante :\nVILLE\nDE ROUYN-NORANDA\nService\ndes acquisitions\n725,\navenue Lord\nRouyn-Noranda\n(Québec) J9X 7A6\nÀ\nl’attention de France Champagne\nLes soumissions reçues dans les normes\nseront ouvertes publiquement par la personne autorisée à cette fin, en\ncompagnie de deux témoins, au bureau du Service des acquisitions de la Ville de\nRouyn-Noranda, le 14 janvier 2027 à 11 h 15. \nToute\nsoumission doit obligatoirement être accompagnée d’une garantie de soumission\nconforme aux exigences de l’appel d’offres et représentant 10 % du coût\ntotal de la soumission, taxes en sus.\nLes\nsoumissionnaires désirant obtenir de l’information additionnelle relativement à\ncet appel d’offres doivent s’adresser à Mme Virginie Cloutier, Chargée de\nprojets. Vous pouvez la joindre par courriel à l’adresse suivante : virginie.cloutier@rouyn-noranda.ca.\nLa\nVille de Rouyn-Noranda ne s’engage à retenir ni la plus basse ni aucune des\nsoumissions déposées et se réserve le droit d’annuler l’appel d’offres. Les\nsoumissionnaires n’ont droit à aucun dédommagement relativement aux frais\nencourus pour l’obtention des documents d’appel d’offres de même que pour la\npréparation et le dépôt de leur soumission. \nFrance\nChampagne\nConseillère\nen acquisition",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=fd1f0529-375a-456e-9159-080bf4d30029",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-01-14 Au plus tard 11:00 Heure légale du Québec",
+"adresseDepot": "725, Avenue Lord Rouyn-Noranda QC CAN J9X7A6",
+"ouverture": "2027-01-14 11:15 Heure légale du Québec",
+"adresseOuverture": "725, Avenue Lord Rouyn-Noranda QC CAN J9X7A6"
+},
+"conditions": [
+"Conditions de conformité et autres conditions"
+],
+"vuLe": "2026-12-16T15:09",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"enveloppe"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"enveloppe"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"enveloppe"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"enveloppe"
+],
+"motsOk": true,
+"nouveau": true
+},
+{
+"id": "2ab0d24a-be60-4b5c-9b61-b4060623e847",
+"numero": "LAC-PUB-2610",
+"titre": "Travaux de maintien d'actifs à la Maison du Brasseur et de L'Entrepôt - maison de la culture de Lachine",
+"organisme": "Ville de Montréal - Arrondissement de Lachine",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "9",
+"surDemande": false,
+"fermeture": "2027-01-29T10:30",
+"publie": "2026-12-16T09:38",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "Direction des\nTravaux publics\nDes soumissions sont demandées et\ndevront être reçues avant 10 h 30,\nà la date ci-dessous mentionnée, à la mairie d’arrondissement de Lachine, à\nl’attention de M. Fredy Alzate, secrétaire d’arrondissement, au 1800, boulevard\nSaint-Joseph, Lachine (Québec) H8S 2N4 pour :\n Catégorie :\n Travaux de construction\n Appel d’offres :\n LAC-PUB-2610\n Descriptif :\n Travaux\n de maintien d'actifs à la Maison du Brasseur et de L'Entrepôt - maison de la culture\n de Lachine \n Date d’ouverture :\n 29 janvier 2027\n Dépôt de garantie :\n 10 % de la valeur de la soumission\n Visite supervisée des lieux :\n Oui, obligatoire \n Les visites auront lieu\n les 7, 8, 11, 12, 13, 14, 15, 18 et 19 janvier 2027 de 9 h à 16 h. Pour\n prendre un rendez-vous, veuillez écrire à l’adresse suivante : lachinegreffe@montreal.ca \n Documents :\n Les documents relatifs à cet appel d’offres seront\n disponibles à compter du 16 décembre 2026\n Renseignements :\n Pour toute question\n s’adresser à Fredy Alzate, secrétaire d’arrondissement (lachinegreffe@montreal.ca) \nLes\npersonnes et les entreprises intéressées par ce contrat peuvent se procurer les\ndocuments de soumissions en s’adressant au Service électronique d’appels\nd’offres (SÉAO) en communiquant avec un des représentants par téléphone au 1 866 669-7326 ou au 514 856-6600, ou en consultant le site\nWeb www.seao.ca. Les documents peuvent être\nobtenus au coût établi par le SÉAO. Chaque soumission doit être placée dans une\nenveloppe cachetée et portant l’identification fournie en annexe du cahier des\ncharges.\nLes\nsoumissions reçues seront ouvertes publiquement dans la salle du conseil de la\nmairie d’arrondissement, immédiatement après l'expiration du délai fixé pour\nleur réception.\nL’arrondissement\nde Lachine ne s'engage à accepter ni la plus basse ni aucune des soumissions\nreçues et n'assume aucune obligation de quelque nature que ce soit envers le ou\nles soumissionnaires.\nFait à\nMontréal, arrondissement de Lachine, ce 16 décembre 2026.\nFredy\nAlzate \nSecrétaire\nd’arrondissement\nArrondissement\nde Lachine\nVille\nde Montréal",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=2ab0d24a-be60-4b5c-9b61-b4060623e847",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2027-01-29 Avant 10:30 Heure légale du Québec",
+"adresseDepot": "1800 boulevard Saint-Joseph Lachine Montréal QC CAN H8S2N4",
+"ouverture": "2027-01-29 10:30 Heure légale du Québec",
+"adresseOuverture": "1800 boulevard Saint-Joseph Lachine Montréal QC CAN H8S2N4"
+},
+"conditions": [
+"Conditions de conformité et autres conditions"
+],
+"vuLe": "2026-12-16T15:10",
+"source": "SEAO",
+"visiteObligatoire": true,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"enveloppe"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"enveloppe"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"enveloppe"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"enveloppe"
+],
+"motsOk": true,
+"nouveau": true
+},
+{
+"id": "55fa3bb5-9e9f-4f34-879d-309eb4023e78",
+"numero": "GEN-0653-999",
+"titre": "Ajout de chaudières hors pointe ",
+"organisme": "Université Bishop's.",
+"regions": [
+"Estrie"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Lettre de garantie irrévocable, 10%",
+"estimation": 260000,
+"dureeMois": "4",
+"surDemande": false,
+"fermeture": "2027-01-20T13:00",
+"publie": "2026-12-16T09:18",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72151002 - Installation et réglage de chaudières"
+],
+"description": "L'Université\nBishop's est à la recherche d'un entrepreneur en construction afin d'effectuer l'ajout de chaudières hors pointe. Avant le dépôt\nde sa Soumission, le soumissionnaire doit obligatoirement visiter les lieux\nd’exécution du contrat. Seuls les soumissionnaires qui ont effectué cette\nvisite sont admissibles à déposer une soumission. Les visites ont lieu entre le 13 janvier et\nle 15 janvier 2027. À cet effet, le SOUMISSIONNAIRE doit prendre rendez-vous au\nplus tard le 12 janvier 2027 avec la Gestionnaire du dossier. Après ce\ndélai, il est à la discrétion de l’ORGANISME PUBLIC d’accepter ou non une\ndemande de visite.\nLes\nsoumissions doivent être accompagnées d’un cautionnement de soumission\ncorrespondant à dix pour cent (10%) du montant de la soumission et d’une lettre\nd’intention de fournir un cautionnement d’exécution et un cautionnement pour\ngages, matériaux et services correspondant chacun à cinquante pour cent (50%)\nde la valeur du contrat.\nSeuls sont\nadmis à soumissionner les entrepreneurs ayant au Québec ou dans un territoire\nvisé par un accord intergouvernemental applicable, un établissement ou ils\nexercent leurs activités de façon permanente, clairement identifié à leur nom\net accessible durant les heures normales de bureau.\nSeules les\nsoumissions qui proviendront d’entrepreneurs détenant la licence requise en\nvertu de la Loi sur le bâtiment (L.R.Q.c. B-1.1) seront considérées.\nToute\nsoumission ne satisfaisant pas à l’une ou l’autre des Conditions\nd’admissibilité requises ou des Conditions de conformité des Soumissions,\ndécrites dans les Documents d’Appel d’Offres, est rejetée.\nIl est\nfortement suggéré au Prestataire de services de faire sa demande d’attestation\nde Revenu Québec le plus rapidement possible afin de pouvoir résoudre tout\nproblème éventuel relatif à son obtention avant la date et l’heure limites\nfixées pour la réception des Soumissions. De plus, l’attestation du\nSoumissionnaire ne doit pas avoir été délivrée après la date et l’heure limites\nfixées pour la réception des Soumissions.\nLes\nentrepreneurs soumissionnaires sont responsables du choix des sous-traitants\ntant pour leur solvabilité que pour le contenu de leurs soumissions.\nL'Université\nne s’engage à accepter ni la plus basse ni aucune des soumissions reçues.\nEn déposant\nsa soumission, le Soumissionnaire accepte l’ensemble des termes, conditions et\nspécifications prévus aux Documents d’Appel d’Offres. \nVeuillez\nconsulter les Documents d'Appel d'offres pour obtenir l'échéancier des travaux\nainsi que les spécifications techniques. \nToute\nquestion relative au présent Appel d’offres, incluant les questions techniques,\ndoit être transmise par écrit, par courriel, au responsable du dossier à\nl’adresse suivante : josee.cloutier@ubishops.ca.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=55fa3bb5-9e9f-4f34-879d-309eb4023e78",
+"fourchette": null,
+"cautionExecution": "Oui (taux aux documents)",
+"cautionGages": "Oui, 50 %",
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-01-20 Au plus tard 13:00 Heure légale du Québec",
+"adresseDepot": "2600 rue College Mail & Print Services Sherbrooke QC CAN J1M1Z7",
+"ouverture": "2027-01-20 13:30 Heure légale du Québec",
+"adresseOuverture": "2600 rue College Bâtiment McGreer - Réception Sherbrooke QC CAN J1M1Z7"
+},
+"conditions": [
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-12-16T15:10",
+"source": "SEAO",
+"visiteObligatoire": true,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"nouveau": true
+},
+{
+"id": "29817fbc-13fd-48c1-94a6-dd2f80f53d2a",
+"numero": "KRG 20 (4095)",
+"titre": "Conception et réalisation de la caserne de pompiers de Kuujjuaq",
+"organisme": "Administration régionale Kativik .",
+"regions": [
+"Nord-du-Québec"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": null,
+"surDemande": false,
+"fermeture": "2027-01-18T16:00",
+"publie": "2026-12-16T09:13",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72101521 - Conception de charpente de bâtiments",
+"72121402 - Construction de casernes de pompiers",
+"95121705 - Caserne de pompiers",
+"95140000 - Bâtiments et constructions préfabriqués",
+"95141800 - Structures et bâtiments préfabriqués pour les secours d’urgence"
+],
+"description": "Le projet consiste en la fourniture des services de conception et de l’exécution de l’ouvrage pour\nla construction d’une caserne de pompier temporaire à Kuujjuaq.\nLa caserne temporaire devra permettre d'abriter les camions de pompiers en attendant la\nconstruction de la nouvelle installation permanente.\nIl comprend, sans s’y limiter, la conception et la construction du bâtiment préfabriqué, la\npréparation du site pour recevoir le bâtiment, les équipements mécaniques requis tel que décrit\ndans les plans et devis joints à l’appel d’offre.\nLes travaux devront s’étalonner entre la signature du contrat et le 15 novembre 2027, dans le\nvillage nordique de Kuujjuaq au Nunavik.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=29817fbc-13fd-48c1-94a6-dd2f80f53d2a",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2027-01-18 Avant 16:00 Heure légale du Québec",
+"adresseDepot": null,
+"ouverture": null,
+"adresseOuverture": null
+},
+"conditions": [],
+"vuLe": "2026-12-16T15:10",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"abri",
+"construction d",
+"bâtiment",
+"caserne"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"abri",
+"construction d",
+"bâtiment",
+"caserne"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"abri",
+"bâtiment",
+"caserne",
+"construction d"
+],
+"motsOk": true,
+"nouveau": true
+},
+{
+"id": "33506892-e76a-49aa-9a6a-e2cf5c10dedd",
+"numero": "26-068 - 126-191547",
+"titre": "Remplacement de fenêtres et d’une unité de ventilation - CFP Lachine, édifice de la Rive ",
+"organisme": "Centre de services scolaire Marguerite-Bourgeoys",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Traite bancaire, Lettre de garantie irrévocable, 10%.",
+"estimation": 1348812,
+"dureeMois": "4",
+"surDemande": false,
+"fermeture": "2027-02-04T11:30",
+"publie": "2026-12-16T09:10",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
+"72101500 - Services de maintenance et de réparation des bâtiments"
+],
+"description": "AVIS D’APPEL\nD’OFFRE\nRemplacement de\nfenêtres et d’une unité de ventilation - CFP Lachine, édifice de la Rive \n126-191547\n ADRESSE :\n 46, 16e Avenue\n Lachine (Québec) H8S 3M4\n DESCRIPTION\n DU PROJET :\n 1. \n Remplacement des fenêtres de la\n façade arrière et gauche.\n 2. \n Restauration de la\n corniche en façade principale.\n 3. \n Remplacement de l’unité de\n ventilation du local de massothérapie.\n VISITE\n DES LIEUX (SUR PLACE) :\n Une visite\n des lieux* sera effectuée le 12 janvier\n 2027 à 11h00, rendez-vous devant l’entrée principale de l’école. La visite des lieux est fortement\n recommandée pour les soumissionnaires.\n Équipement de\n protection individuelle (EPI) : Non requis\n * Aucune autre visite ne sera effectuée et les\n soumissionnaires ne pourront, en aucun cas, se présenter sur les lieux à un\n autre moment qu’à la date et l’heure fixées pour la visite des lieux. Les soumissionnaires ont la\n responsabilité de se renseigner et d’évaluer adéquatement la nature et la\n portée des travaux ainsi que de prendre connaissance des lieux et des\n conditions affectant l’exécution des travaux. Tous les soumissionnaires\n seront réputés avoir visité les lieux et aucune réclamation pour manque de\n connaissance des lieux ne pourra être soumise ni acceptée.\n OBTENTION\n DES DOCUMENTS :\n Le soumissionnaire doit obtenir les documents\n d’appel d’offres par l’intermédiaire du système d’affichage d’appel d’offres\n « SÉAO ».\n PROPRIÉTAIRE :\n Centre de\n services scolaire Marguerite-Bourgeoys\n 1100, Boul. de la Côte-Vertu\n Saint-Laurent (Québec) H4L 4V1\n BSDQ :\n Les entrepreneurs spécialisés, dont les travaux\n sont assujettis aux règles du code de soumission du BSDQ, sont requis de\n joindre une copie de leur soumission à l’ORGANISME PUBLIC au moment du dépôt\n de cette dernière dans le système de transmission électronique des\n soumissions du BSDQ (TES) \n Le\n propriétaire ne s’engage à accepter aucune des soumissions reçues.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=33506892-e76a-49aa-9a6a-e2cf5c10dedd",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-02-04 Au plus tard 11:30 Heure légale du Québec",
+"adresseDepot": "1100, bd de la Côte-Vertu Montréal QC CAN H4L4V1",
+"ouverture": "2027-02-04 11:30 Heure légale du Québec",
+"adresseOuverture": "1100, bd de la Côte-Vertu Montréal QC CAN H4L4V1"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-12-16T15:10",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"façade",
+"restauration"
+],
+"motsOk": false,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"façade",
+"restauration",
+"fenêtre"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"façade",
+"restauration",
+"fenêtre"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"façade",
+"fenêtre",
+"restauration"
+],
+"motsOk": true,
+"nouveau": true
 },
 {
 "id": "merx-3495149355",
@@ -82385,7 +81505,25 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-10"
+"fermeLe": "2026-12-10",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-16T11:31",
+"soumissions": [
+{
+"nom": "Construction Bralteck (2025) Inc.",
+"montant": 393058.0
+},
+{
+"nom": "SCV ENERCOR INC.",
+"montant": 472595.11
+},
+{
+"nom": "Les Constructions Serbec Inc.",
+"montant": 553415.28
+}
+]
+}
 },
 {
 "id": "33508c8c-127c-4502-b6cf-4e82e93e5176",
@@ -90418,6 +89556,1667 @@
 },
 "fermeArchive": true,
 "fermeLe": "2026-12-15"
+},
+{
+"id": "7d23c941-9756-4ad6-9036-f51825339a4c",
+"numero": "C0005039",
+"titre": "19-008 – HRV – Projet du Nouveau VIC de l’Université McGill Lot 0920 :  Systèmes intérieurs des pavillons A, E, L et N",
+"organisme": "Université McGill",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, ANNEXE IS-7 : CAUTIONNEMENT DE SOUMISSION\nLe soumissionnaire doit fournir avec sa soumission une garantie correspondant à dix pour cent (10%) de la valeur de la soumission, incluant les taxes applicables, et doit identifier à titre de bénéficiaire le nom du Propriétaire. Cette garantie est donnée par une institution financière.",
+"estimation": 18470000.0,
+"dureeMois": "32",
+"surDemande": false,
+"fermeture": "2026-11-17T15:00",
+"publie": "2026-09-11T15:04",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "Le projet de L’Institution royale pour l’avancement des sciences / Université McGill (l’« Université ») vise la requalification des pavillons A, E et L du site original de l’hôpital Royal-Victoria et la construction de nouveaux pavillons pour y abriter des laboratoires de recherche et d’enseignement, des salles de formation ainsi que des espaces de bureaux.\nFourniture et installation pour les travaux de systèmes intérieurs du Pavillon N. Ceci inclus les murs intérieurs & extérieurs, les parapets, les boites au toit, les plafonds et tous les autres travaux connexes.\nVISITE DES LIEUX\nLa visite principale\nest prévue le lundi 21\nseptembre 2026 à 13H30.\nAdresse des lieux : 3848 rue University, Montréal, Québec H3A 2B4",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=7d23c941-9756-4ad6-9036-f51825339a4c",
+"vuLe": "2026-10-24T21:08",
+"motsTrouves": [
+"abri",
+"construction d"
+],
+"motsOk": true,
+"visiteObligatoire": false,
+"nouveau": false,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "Le projet concerne la requalification de pavillons et la construction de nouveaux pavillons pour l'Université McGill, incluant les systèmes intérieurs, les murs intérieurs et extérieurs, les parapets, les boîtes au toit, les plafonds et travaux connexes.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un gros projet de construction/rénovation où les métiers de la maçonnerie et de la charpenterie pourraient être impliqués dans les murs et structures, mais l'avis se concentre sur les systèmes intérieurs.",
+"version": 3
+},
+"source": "SEAO",
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": true
+},
+"patrick": {
+"motsTrouves": [
+"abri",
+"construction d"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": true
+},
+"traian": {
+"motsTrouves": [
+"abri",
+"construction d"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": true
+}
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "6d34f8a4-5036-4614-aca6-1cd14219ff35",
+"numero": "AM011834",
+"titre": "Gaspésie–Îles-de-la-Madeleine / Centrale thermique Cap-aux-Meules - Peinture des réservoirs",
+"organisme": "Hydro-Québec.",
+"regions": [
+"Gaspésie–Îles-de-la-Madeleine"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, 10% du montant total de la soumission.",
+"estimation": null,
+"dureeMois": "5",
+"surDemande": false,
+"fermeture": "2026-11-20T14:00",
+"publie": "2026-10-27T13:11",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles"
+],
+"description": "Objet\n : Gaspésie–Îles-de-la-Madeleine / Centrale thermique Cap-aux-Meules -\n Peinture des réservoirs\n À titre indicatif et sans engagement d'Hydro-Québec, l'ordre de grandeur\n incluant les options est : entre 5 000 000 $ et 10 000 000 $\n Date limite de réception des plaintes : 09/11/2026\n Communication des plaintes :\n https://www.hydroquebec.com/sefco2016/fournisseurs/fourn-plainte.html\n Demande d'information : Doit être adressée au responsable au minimum trois\n jours ouvrables avant la date et l'heure limites fixées pour la réception des\n soumissions\n Description de l'objet : Les travaux faisant l'objet du présent contrat\n comprennent principalement au nettoyage, préparation des surfaces et peinture\n des réservoirs du parc à carburant de la centrale Cap-aux-Meules, et ce, en\n employant du personnel qualifié et en conformité avec les exigences des\n documents du contrat. \n Rondeau, Alain\n RONDEAU.ALAIN4@HYDROQUEBEC.COM\n Téléphone : 5148403000\n Poste : 5160\n Vous pouvez consulter les documents liés à cet avis et soumissionner à\n partir du lien suivant :\n https://fournisseurs.hydroquebec.com/page.aspx/fr/bpm/process_manage_extranet/27742\n Hydro-Québec ne s'engage à accepter aucune des propositions reçues.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=6d34f8a4-5036-4614-aca6-1cd14219ff35",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2026-11-20 Au plus tard 14:00 Heure légale du Québec",
+"adresseDepot": "Espace approvisionnement d'Hydro-Québec Montréal QC CAN H2L4L8",
+"ouverture": null,
+"adresseOuverture": "Espace approvisionnement d'Hydro-Québec Montréal QC CAN H2L4L8"
+},
+"conditions": [],
+"vuLe": "2026-10-27T15:50",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": false,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne principalement la peinture des réservoirs d'une centrale thermique. Les travaux comprennent le nettoyage, la préparation des surfaces et la peinture des réservoirs.",
+"pointsAttention": [
+"non publié"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres ne concerne pas les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "0aff9537-c076-4d63-a214-1ba2eaf21413",
+"numero": "2026CNT051",
+"titre": "Travaux de réaménagement de l'Unité de courte durée gériatrique de l'Hôtel-Dieu de Lévis.",
+"organisme": "Santé Québec Chaudière-Appalaches",
+"regions": [
+"Chaudière-Appalaches"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, Le SOUMISSIONNAIRE doit accompagner sa Soumission d’une garantie de soumission \néquivalant à DIX POUR CENT (10%) du prix proposé dans sa Soumission.",
+"estimation": 2425000,
+"dureeMois": "18",
+"surDemande": false,
+"fermeture": "2026-12-03T14:30",
+"publie": "2026-11-05T14:31",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "AVIS –\nAPPEL D’OFFRES – 2026CNT051\nOBJET\nSANTÉ QUÉBEC Chaudière-Appalaches désire conclure un contrat pour les Travaux\nde réaménagement de l'Unité de courte durée gériatrique de l'Hôtel-Dieu de\nLévis.\nOPTION\nCet avis ne comporte aucune option de renouvellement ou de prolongation.\nCALENDRIER DE RÉALISATION DES\nTRAVAUX\nL’adjudicataire devra effectuer\nà partir du 1e février jusqu’à l’été 2028.\nADRESSE DES TRAVAUX\nLes travaux seront réalisés à\nl’Hôtel-Dieu de Lévis\n143, rue Wolfe, Lévis (Québec) \nG6V 3Z1\nENDROIT OÙ SE PROCURER LES\nDOCUMENTS\nLes\ndocuments d’appel d’offres seront obtenus via le SEAO.\nCLÔTURE DES OFFRES ET DÉPÔT\nDES SOUMISSIONS\nLes soumissions seront reçues jusqu’à\nla date et heure inscrits sur l’avis ou tout addenda subséquent. Les\nsoumissions peuvent être transmises par voie électronique via le SEAO uniquement.\nLes soumissions qui ne sont pas\ntransmises par voie électronique doivent être envoyées à l’adresse suivante:\nSANTÉ QUÉBEC Chaudière-Appalaches \nService de l’approvisionnement\n253, route\n108 \nBeauceville, QC (Québec) \nG5X 2Z3\nLe nom et l’adresse du soumissionnaire\nainsi que le numéro de l’appel d’offres doivent être inscrits à l’extérieur de\nl’enveloppe.\nOUVERTURE DES SOUMISSIONS\nL’ouverture des soumissions sera effectuée par les personnes désignées de SANTÉ\nQUÉBEC Chaudière-Appalaches, immédiatement après la clôture au lieu, date et\nheure indiqués au document d’appel d’offres. L’ouverture des soumissions est\npublique.\nACCEPTATION DES SOUMISSIONS\nSANTÉ QUÉBEC Chaudière-Appalaches ne s’engage à accepter ni la plus basse ni\naucune des soumissions.\nCONFORMITÉ\nLes biens proposés dans la soumission doivent être conformes à la description\nou aux exigences techniques au devis. Si le soumissionnaire n’est pas en mesure\nde se conformer à l’une ou l’autre des exigences techniques, il serait de\nrigueur que le soumissionnaire contacte le gestionnaire du dossier afin de\nvérifier si une alternative est possible par l'émission d'un addenda.\nCOMMUNICATION\nPour toute demande d’information supplémentaire, vous pouvez communiquer avec :\nLisa-Marie Poulin\nTéléphone : 418-380-8996 Poste 30122\nCourriel : lisa-marie.poulin.cisssca@ssss.gouv.qc.ca",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=0aff9537-c076-4d63-a214-1ba2eaf21413",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-03 Au plus tard 14:30 Heure légale du Québec",
+"adresseDepot": "253, route 108 Beauceville QC CAN G5X2Z3",
+"ouverture": "2026-12-03 14:30 Heure légale du Québec",
+"adresseOuverture": "253, route 108 Beauceville QC CAN G5X2Z3"
+},
+"conditions": [
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables."
+],
+"vuLe": "2026-11-05T16:20",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": false,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne le réaménagement de l'Unité de courte durée gériatrique de l'Hôtel-Dieu de Lévis. Les travaux sont prévus de février jusqu'à l'été 2028, avec un montant estimé de 2 425 000 $.",
+"pointsAttention": [
+"Délai de réalisation long (jusqu'à l'été 2028)"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un réaménagement de bâtiment où les métiers de la maçonnerie et de la charpenterie/menuiserie sont probablement impliqués, mais le descriptif ne précise pas clairement la nature principale des travaux.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "897d1099-ab37-431b-8883-6ee70330d5a1",
+"numero": "26-27-15",
+"titre": "Remplacement des systèmes de ventilation au Centre de formation professionnel des moulins",
+"organisme": "Centre de services scolaire des Affluents",
+"regions": [
+"Lanaudière"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, 10%",
+"estimation": 4988788.0,
+"dureeMois": "34",
+"surDemande": false,
+"fermeture": "2026-11-23T10:00",
+"publie": "2026-11-05T13:44",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles"
+],
+"description": "AVIS D’APPEL D’OFFRES PUBLIC No 26-27-15\nRemplacement des systèmes de ventilation au Centre de formation professionnel des moulins\nPROPRIÉTAIRE\nCENTRE DE SERVICES SCOLAIRE DES AFFLUENTS\nService des ressources matérielles\n81, rue de Normandie, Repentigny (Québec) J6A 7B3\nLe Centre de services scolaire des Affluents, propriétaire, demande des soumissions pour :\nLe projet vise le remplacement de plusieurs unités de ventilation au toit. Ces travaux entraîneront des modifications structurales et des interventions sur l'enveloppe de la toiture afin de permettre l'installation des nouvelles unités et d'assurer l'intégrité du bâtiment.\nRESPONSABLE DE L’APPEL D’OFFRES\nÉquipe de gestion contractuelle : gestion.contractuelle@cssda.gouv.qc.ca\nOBTENTION DES DOCUMENTS\nLes documents d’appel d’offres pourront être obtenus exclusivement par l’intermédiaire du système électronique d’appel d’offres SÉAO. Les frais pour l’obtention des documents sont non remboursables et seront facturés par le SÉAO.\nRENCONTRE D’INFORMATION ET VISITE DES LIEUX\nÉcole \nDate : 12 novembre 2026\nHeure : 10 h 00\nLieu : Centre de formation professionnel des Moulins\nAdresse : 2525, boulevard des Entreprises, Terrebonne (Québec) J6X 4J9\nRendez-vous à l’entrée principale de l’établissement. Tous les soumissionnaires, entrepreneurs et sous-traitants seront considérés comme ayant visité les lieux et aucune réclamation pour manque d’information ou de connaissance des lieux ne pourra être soumise ni acceptée.\nDÉLAI D’EXÉCUTION DES TRAVAUX\nLes travaux doivent être effectués pendant la période du 6 janvier 2027 au 1 octobre 2028.\nRÉCEPTION ET OUVERTURE \nLes soumissions dans des enveloppes cachetées et portant l’identification fournie dans les documents d’appel d’offres seront reçues au Service des ressources matérielles du Centre de services scolaire des Affluents au 81, rue de Normandie, Repentigny, jusqu’à 10 heures, heure en vigueur localement, le 23 novembre 2026, pour être ouvertes publiquement au même endroit le même jour et à la même heure. Toute soumission reçue postérieurement sera automatiquement rejetée et retournée au soumissionnaire sans être ouverte.\nLes soumissions transmises par voie électronique sont permises dans le cadre du présent appel d’offres. Les soumissions transmises par voie électronique doivent être reçues par l’intermédiaire du SEAO à l’adresse suivante : seao.gouv.qc.ca, au plus tard à la date et à l’heure limites indiquées aux documents d’appel d’offres.\nGARANTIE DE SOUMISSION\nToute soumission devra être accompagnée d’une garantie de soumission équivalant à 10% du montant total de la soumission excluant toutes les taxes applicables, sous forme de chèque certifié, de traite bancaire, de lettre de garantie irrévocable, de mandat-poste ou de cautionnement de soumission valide pour une période de quarante-cinq (45) jours de la date d’ouverture des soumissions et émis par une institution financière qui est un assureur détenant un permis émis conformément à la Loi sur les as",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=897d1099-ab37-431b-8883-6ee70330d5a1",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-11-23 Au plus tard 10:00 Heure légale du Québec",
+"adresseDepot": "81, rue de Normandie Porte 1 (Dépôt de soumission) Repentigny QC CAN J6A7B3",
+"ouverture": null,
+"adresseOuverture": "81, rue de Normandie Porte 1 (Dépôt de soumission) Repentigny QC CAN J6A7B3"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-11-05T16:21",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"enveloppe"
+],
+"motsOk": false,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"enveloppe",
+"bâtiment",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"enveloppe",
+"bâtiment",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bâtiment",
+"enveloppe",
+"école"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement des systèmes de ventilation au toit d'un centre de formation professionnel, impliquant des modifications structurelles et des interventions sur l'enveloppe de la toiture. Les travaux sont prévus entre janvier 2027 et octobre 2028.",
+"pointsAttention": [
+"Visite obligatoire",
+"Délai d'exécution de 2 ans (janvier 2027 au 1er octobre 2028)"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet est centré sur la ventilation et les modifications de toiture, et n'inclut pas de travaux majeurs en maçonnerie ou charpenterie/menuiserie comme cœur du contrat.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-16T11:12",
+"soumissions": [
+{
+"nom": "GROUPE PLOMBACTION INC.",
+"montant": 7142900.0
+},
+{
+"nom": "PROCOVA INC.",
+"montant": 7357000.0
+},
+{
+"nom": "Entreprises Philippe Denis Inc.",
+"montant": 7425963.63
+},
+{
+"nom": "Anjalec Construction Inc.",
+"montant": 7574486.0
+}
+]
+}
+},
+{
+"id": "8523f562-8998-456b-b501-fe278335e061",
+"numero": "25-3276P",
+"titre": "Remplacement de la distribution électrique et travaux connexes",
+"organisme": "Centre de services scolaire de Montréal / BDA",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Lettre de garantie irrévocable, 10%",
+"estimation": 1416188.0,
+"dureeMois": "15",
+"surDemande": false,
+"fermeture": "2026-11-30T14:00",
+"publie": "2026-11-06T08:30",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles"
+],
+"description": "Les\nsoumissions transmises par voie électronique sont permises dans le cadre du\nprésent appel d’offres.\nAvis d’appel d’offres public – appel d’offres fondé\nuniquement sur un prix\nPar\nle présent avis, le Centre de services scolaire de Montréal (CSSDM) sollicite\ndes soumissions pour l'appel d'offres suivant :\nProjet \nTitre : Remplacement de la\ndistribution électrique et travaux connexes\nNuméro de l’appel\nd’offres : 25-3276P\nDescriptif des travaux : Remplacement\nde la distribution électrique et des plafonds en tuiles acoustiques dans le\nsecteur de l’administration et du corridor au rez-de-chaussée en phase 1\nremplacement de la distribution électrique et des plafonds en tuiles\nacoustiques dans le corridor de l’étage en phase 2.\nSuperficie des travaux : 1 200\nm2\nBâtiment : École primaire Simonne-Monet, situe au 3850, avenue Dupuis,\nà Montréal.\nVisite des lieux : 18\nnovembre 2026, à 14h\nPériode / Délai de réalisation : \n- 59 semaines, à partir du 29 juin 2027 – phases 1 et 2;\n- Rendre sécuritaire et fonctionnelle l’école pour la rentrée scolaire le\n18 août 2027;\n- Rendre sécuritaire et fonctionnelle l’école pour la rentrée scolaire\nvers le 18 août 2028;\n- Réception des travaux avec réserve – phases 1 et 2 : 18 août 2028;\n- Réception des travaux sans réserve – phases 1 et 2 : 18 février\n2029.\nAucune option de renouvellement. \nPour des précisions concernant la\npériode de réalisation, vous pouvez contacter le représentant du CSSDM.\nAucune précision\nsur la valeur estimée du contrat total ou partiel ne sera fournie. \nCautionnement de\nsoumission : \nToute soumission\ndoit être accompagnée d’une garantie de soumission représentant 10 % du coût\ntotal de la soumission, incluant les taxes applicables en faveur du Centre de\nservices scolaire. Cette garantie de soumission doit être présentée sous l’une\nou l’autre des formes suivantes : \n·Une lettre de garantie irrévocable émise par une institution\nfinancière valide pour une période de 45 jours suivants la date d’ouverture des\nsoumissions. \n·Un cautionnement de soumission\némis par une institution financière qui est un assureur détenant un permis émis conformément à la Loi sur les assurances.\nÀ\ntitre de garantie de soumission, seul le cautionnement et la lettre de garantie\nirrévocable sont acceptés lors de la transmission d’une soumission par voie\nélectronique. Aucune autre forme de garantie n’est acceptée avec ce mode de\ntransmission. Si les documents d’appels d’offres prévoient une autre forme de\ngarantie de soumission et que le prestataire de services souhaite s’en\nprévaloir, la soumission devra être transmise exclusivement sur support papier.\nPropriétaire \nCentre de services scolaire de Montréal\nService des ressources financières\nBureau des approvisionnements\n5100, rue Sherbrooke Est, 1er étage\nMontréal (Québec) H1V 3R9\nTéléphone : 514 596-6418 poste 6662\nLes soumissionnaires\nsouhaitant déposer une soumission en format papier sont priés de se présenter\nau centre administratif du CSSDM la journée même de l’ouvertur",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=8523f562-8998-456b-b501-fe278335e061",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-11-30 Avant 14:00 Heure légale du Québec",
+"adresseDepot": "5100, rue Sherbrooke Est, local 180 Montréal QC CAN H1V3R9",
+"ouverture": "2026-11-30 14:00 Heure légale du Québec",
+"adresseOuverture": "5100, rue Sherbrooke Est, local 180 Montréal QC CAN H1V3R9"
+},
+"conditions": [
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-11-06T12:49",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"bâtiment",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"bâtiment",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bâtiment",
+"école"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement de la distribution électrique et l'installation de plafonds en tuiles acoustiques dans une école primaire à Montréal. Les travaux couvrent deux phases et sont prévus sur une durée de 59 semaines.",
+"pointsAttention": [
+"Visite obligatoire (18 novembre 2026)"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne exclusivement des travaux électriques et de plafonds, ce qui n'est pas dans le domaine principal de la maçonnerie, du briquetage ou de la charpenterie/menuiserie.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "da8ebabf-8651-46a8-a795-59af684f9a2d",
+"numero": "SA-26-IN-0177",
+"titre": "Travaux d'installation d'un système chimique de traitement d'odeurs à la station d'épuration",
+"organisme": "Ville de Saint-Jean-sur-Richelieu.",
+"regions": [
+"Montérégie"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "18",
+"surDemande": false,
+"fermeture": "2026-11-30T14:00",
+"publie": "2026-11-09T10:46",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72121500 - Construction d’installations industrielles"
+],
+"description": "La Ville de Saint-Jean-sur-Richelieu demande des\nsoumissions via le site du Système Électronique d’Appel d’Offres au https://seao.gouv.qc.ca,\nqui doivent être déposées physiquement au bureau du\nService des approvisionnements de la Ville, situé au 105, rue Laurier, Saint-Jean-sur-Richelieu,\nQuébec, J3B 6K2 ou électroniquement, via le site du SEAO.\navant 14 h, le 30\nnovembre 2026 pour : \n· \nSA-26-IN-0177 – Travaux\nd'installation d'un système chimique de traitement d'odeurs à la station\nd'épuration\n Durée\n prévue du contrat sans les options (en mois)\n 18\n Renouvellement\n Non\n Options\n envisagées\n Non\n Procédure\n d'attribution\n Plus bas\n soumissionnaire conforme\n Les documents pour la procédure d’appel d’offres\n ouverte, incluant les critères, les règles en cas d’égalité et toutes les\n conditions, sont disponibles selon les modalités prévues.\n La Ville de Saint-Jean-sur-Richelieu ne s’engage à accepter aucune des\n soumissions reçues.\n La présente procédure\n ouverte est assujetti aux accords intergouvernementaux applicables, le cas\n échéant : \n ACCQO\nService des\napprovisionnements",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=da8ebabf-8651-46a8-a795-59af684f9a2d",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-11-30 Avant 14:00 Heure légale du Québec",
+"adresseDepot": "105, rue Laurier Saint-Jean-sur-Richelieu QC CAN J3B6K2",
+"ouverture": "2026-11-30 14:15 Heure légale du Québec",
+"adresseOuverture": "105, rue Laurier Saint-Jean-sur-Richelieu QC CAN J3B6K2"
+},
+"conditions": [
+"Conditions de conformité et autres conditions"
+],
+"vuLe": "2026-11-09T16:18",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": false,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne l'installation d'un système chimique de traitement d'odeurs à une station d'épuration. La durée prévue du contrat est de 18 mois.",
+"pointsAttention": [
+"visite obligatoire",
+"délai court",
+"cote de sécurité",
+"milieu occupé",
+"contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet n'a aucun lien avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "14110d7d-8962-4c96-a0d2-2454b71a2042",
+"numero": "2030711",
+"titre": "AGRANDISSEMENT ET MISE AU NORME DU GARAGE MUNICIPAL ET DE LA CASERNE DE POMPIERS",
+"organisme": "Municipalité de Baie-des-Sables",
+"regions": [
+"Bas-Saint-Laurent"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "8",
+"surDemande": false,
+"fermeture": "2026-12-09T14:00",
+"publie": "2026-11-12T08:16",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
+"95122702 - Caserne",
+"95141604 - Garage"
+],
+"description": "La Municipalité de Baie-des-Sables désire obtenir des soumissions pour retenir les services d'un entrepreneur général en construction en vue de réaliser les travaux pour le projet : Agrandissement du garage municipal et de la caserne des pompiers situé au 113, route 132 à Baie-des-Sables.\nLes soumissions pourront être transmises, avant 14 h 00, heure en vigueur localement, le jour du 9 décembre 2026, via le portail SÉAO selon les modalités décrites sur le site :\n https://seao.ca/SoumissionElectronique/soumissionFo.aspx?hist=true\nElles seront ouvertes publiquement sur plateforme ZOOM, le même jour et à la même heure. Les soumissionnaires qui désirent assister à l’ouverture doivent obligatoirement communiquer par écrit avec Mme Marie-Hélène Nollet par courriel à architecte@mhnollet.com, 24 heures avant l’ouverture des soumissions, en prenant soin de mentionner le nom de l’entreprise et l’adresse courriel pour recevoir l’invitation.\nToute soumission reçue postérieurement sera automatiquement rejetée.\nGARANTIES \nToute soumission devra être accompagnée d'une garantie de soumission représentant 10 % du montant total de la soumission excluant toutes les taxes applicables, sous forme de chèque visé à l’ordre du maître de l’ouvrage, de lettre de garantie irrévocable ou de cautionnement de soumission émis par une institution financière qui est un assureur détenant un permis émis conformément à la Loi sur les assurances (L.R.Q., c. A-32) l’autorisant à pratiquer l'assurance cautionnement, une société de fiducie titulaire d’un permis délivré en vertu de la Loi sur les sociétés de fiducie et les sociétés d’épargne (L.R.Q., c. S-29.01), une coopérative de services financiers visée par la Loi sur les coopératives de services financiers (L.R.Q., c. C-67.3) ou une banque au sens de la Loi sur les banques (L.C., 1991, c. 46), valide pour une période de quatre-vingt-dix (90 jours) à partir de la date d’ouverture des soumissions, sans quoi la soumission sera automatiquement rejetée. Cette garantie de soumission devra être échangée à la signature du contrat pour une garantie d’exécution et une garantie des obligations pour gages, matériaux et services. Lorsque ces garanties sont sous forme de cautionnement, le montant de chacune d’elles correspond à 50 % du prix du contrat.\nAUTRES\nSeules seront considérées aux fins d'octroi du contrat, les soumissions des entrepreneurs ayant un établissement au Québec, et détenant, le cas échéant, la licence requise en vertu de la Loi sur le bâtiment (L.R.Q., cB.-1.1).\nLes entrepreneurs soumissionnaires sont responsables du choix des sous-traitants, tant pour leur solvabilité que pour le contenu de leurs soumissions.\nATTESTATION DE REVENU QUÉBEC\nPour tout contrat de 25 000$ et plus (avant taxes), le soumissionnaire ayant un établissement au Québec a l’obligation de transmettre avec sa soumission, l’Attestation de Revenu Québec (ARQ) obtenue via l’adresse électronique www.revenu.gouv.qc.ca/fr/entreprise/ . L’attestation ne doit pas av",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=14110d7d-8962-4c96-a0d2-2454b71a2042",
+"fourchette": null,
+"cautionExecution": "Oui (taux aux documents)",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2026-12-09 Avant 14:00 Heure légale du Québec",
+"adresseDepot": "20 rue du Couvent Baie-des-Sables QC CAN G0J1C0",
+"ouverture": "2026-12-09 14:00 Heure légale du Québec",
+"adresseOuverture": "20 rue du Couvent Baie-des-Sables QC CAN G0J1C0"
+},
+"conditions": [],
+"vuLe": "2026-11-12T13:42",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"agrandissement",
+"bâtiment",
+"garage",
+"caserne"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"agrandissement",
+"bâtiment",
+"garage",
+"caserne"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"agrandissement",
+"bâtiment",
+"caserne",
+"garage"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 60,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne l'agrandissement du garage municipal et de la caserne des pompiers. Le projet est prévu pour durer environ 8 mois.",
+"pointsAttention": [
+"visite obligatoire",
+"délai court"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un agrandissement de bâtiment qui implique des travaux de construction, où la maçonnerie et la charpenterie sont probablement des lots importants.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "3d7c2ac1-19b7-4f3c-a491-ca123ce8c17d",
+"numero": "RM-2027-003_AOP",
+"titre": "Réfection d'enveloppe et équipements électromécaniques",
+"organisme": "Centre de services scolaire de Kamouraska - Rivière-du-Loup",
+"regions": [
+"Bas-Saint-Laurent"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, Le soumissionnaire doit accompagner sa soumission d'une garantie de soumission équivalent à DIX POUR CENT (10%) du prix total proposé dans sa soumission.",
+"estimation": 680000,
+"dureeMois": "4",
+"surDemande": false,
+"fermeture": "2026-12-10T13:30",
+"publie": "2026-11-13T11:31",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72101500 - Services de maintenance et de réparation des bâtiments"
+],
+"description": "L'organisme public désire lancer un appel d'offre se rapportant aux travaux suivants: Réfection de la toiture en bardeaux d’asphalte, remplacement de sections de murs de briques, rejointoiement des joints de maçonnerie, peinture du parement extérieur en bois, remplacement des gouttières, remplacement de l’éclairage extérieur, remplacement de la chaudière électrique, ajout de valves motorisées au réseau de chauffage, ventilation du vide sanitaire, réfection de la structure d’acier des marquises, réfection des escaliers et des trottoirs de béton, pour l'école l'Orée-des-Bois.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=3d7c2ac1-19b7-4f3c-a491-ca123ce8c17d",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-10 Au plus tard 13:30 Heure légale du Québec",
+"adresseDepot": "464, rue Lafontaine, C.P. 910 Rivière-du-Loup QC CAN G5R3Z5",
+"ouverture": "2026-12-10 13:30 Heure légale du Québec",
+"adresseOuverture": "464, rue Lafontaine, C.P. 910 Rivière-du-Loup QC CAN G5R3Z5"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-11-13T13:24",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"maçonnerie",
+"brique",
+"rejointoiement",
+"parement",
+"maconnerie",
+"enveloppe",
+"béton",
+"réfection"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"maçonnerie",
+"brique",
+"rejointoiement",
+"parement",
+"maconnerie",
+"enveloppe",
+"béton",
+"réfection",
+"escalier",
+"bois",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"maçonnerie",
+"brique",
+"rejointoiement",
+"parement",
+"maconnerie",
+"enveloppe",
+"béton",
+"réfection",
+"escalier",
+"bois",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bois",
+"brique",
+"béton",
+"enveloppe",
+"escalier",
+"maconnerie",
+"maçonnerie",
+"parement",
+"rejointoiement",
+"réfection",
+"école"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 90,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne la réfection de la toiture, le remplacement de sections de murs de briques, le rejointoiement des joints de maçonnerie, la peinture du parement extérieur en bois, et la réfection des escaliers et des trottoirs de béton.",
+"pointsAttention": [
+"Délai de 4 mois",
+"Cautionnement requis (10% du prix)",
+"Contrat sur demande : non"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le contrat inclut des travaux majeurs de maçonnerie (brique, rejointoiement) et de menuiserie/charpenterie (parement en bois, escaliers), ce qui correspond directement aux compétences de l'entreprise.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "c03c09f6-b68a-44c7-8f75-aff4d8f9ba98",
+"numero": "TP-2026-11",
+"titre": "Construction d'un nouveau garage municipal",
+"organisme": "Municipalité de Déléage",
+"regions": [
+"Montréal",
+"Outaouais",
+"Laurentides"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "3",
+"surDemande": false,
+"fermeture": "2026-12-03T14:00",
+"publie": "2026-11-13T14:08",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "Construction d'un nouveau garage",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=c03c09f6-b68a-44c7-8f75-aff4d8f9ba98",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2026-12-03 Avant 14:00 Heure légale du Québec",
+"adresseDepot": "175, route 107 Déléage QC CAN J9E3A8",
+"ouverture": "2026-12-03 14:00 Heure légale du Québec",
+"adresseOuverture": "175, route 107 Déléage QC CAN J9E3A8"
+},
+"conditions": [
+"Conditions de conformité et autres conditions"
+],
+"vuLe": "2026-11-13T16:11",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"construction d",
+"garage"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"construction d",
+"garage"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"construction d",
+"garage"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne la construction d'un nouveau garage municipal. La durée prévue est de 3 mois.",
+"pointsAttention": [
+"Montant estimé non publié"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un bâtiment où la maçonnerie ou la charpenterie pourrait être un lot, mais le titre ne spécifie pas clairement le cœur du contrat.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "b6503574-6c59-48d8-8fdf-9836685aa159",
+"numero": "AOP2627020",
+"titre": "Agrandissement vestiaire Condors",
+"organisme": "Cégep Beauce-Appalaches.",
+"regions": [
+"Chaudière-Appalaches"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, 10%",
+"estimation": 140000,
+"dureeMois": "4",
+"surDemande": false,
+"fermeture": "2026-12-16T11:00",
+"publie": "2026-11-18T15:20",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
+"72120000 - Construction de bâtiments non résidentiels"
+],
+"description": "Le Cégep Beauce-Appalaches lance un appel d'offres dans le but d'octroyer un contrat de travaux de construction pour l'agrandissement du vestiaire des Condors football.\nLes travaux auront lieu au campus de Saint-Georges situé au 1055, 116e rue, Saint-Georges, G5Y 3G1. \nLes travaux comprennent:\n- Des travaux de démolition ;\n- Des travaux de structure ;\n- Des travaux de plomberie ;\n- Des travaux d'électricité ;\n- Des travaux de mécanique du bâtiment ; \n- Des travaux de finition.\nUne visite de chantier non obligatoire aura lieu le 26 novembre 2026 à 10 h 00. Veuillez consulter la Régie pour plus d'informations.\nSymboles: 540\nMots: 104\nCalendrier de livraison",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=b6503574-6c59-48d8-8fdf-9836685aa159",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-16 Avant 11:00 Heure légale du Québec",
+"adresseDepot": "1055, 116e Rue Saint-Georges QC CAN G5Y3G1",
+"ouverture": "2026-12-16 11:00 Heure légale du Québec",
+"adresseOuverture": "1055, 116e Rue Saint-Georges QC CAN G5Y3G1"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-11-18T17:28",
+"source": "SEAO",
+"visiteObligatoire": true,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"agrandissement",
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"agrandissement",
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"agrandissement",
+"bâtiment"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne l'agrandissement du vestiaire des Condors football au Cégep Beauce-Appalaches. Les travaux comprennent la démolition, la structure, la plomberie, l'électricité, la mécanique du bâtiment et les finitions.",
+"pointsAttention": [
+"visite de chantier non obligatoire"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un agrandissement de bâtiment où les métiers de la maçonnerie et de la charpenterie sont probablement impliqués dans la structure et les finitions, mais le contrat est global.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "f8a4e7a3-2e7f-44aa-a312-1e387a7cf06d",
+"numero": "071/092M27-0_ENT",
+"titre": "Remplacement de l’entrée électrique - Édifice Saint-Louis (092)",
+"organisme": "Centre de services scolaire du Chemin-du-Roy",
+"regions": [
+"Mauricie"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Lettre de garantie irrévocable, Toute soumission doit être accompagnée d'une garantie de soumission représentant 10 % du coût total de la soumission, excluant les taxes applicables, en faveur du Centre de services scolaire du Chemin-du-Roy.\nLa garantie de soumission est un document requis lors de l’ouverture des soumissions dont l’absence entraîne le rejet automatique de la soumission.",
+"estimation": 350183.63,
+"dureeMois": "18",
+"surDemande": false,
+"fermeture": "2026-12-16T10:00",
+"publie": "2026-11-18T14:20",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "Dans l'optique de pouvoir alimenter les nouvelles machines qui seront installées sur la toiture du SDG, il fallait changer la capacité d'alimentation de l'école pour du triphasé 600V.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=f8a4e7a3-2e7f-44aa-a312-1e387a7cf06d",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-16 Au plus tard 10:00 Heure légale du Québec",
+"adresseDepot": "1515, rue Sainte-Marguerite Trois-Rivières QC CAN G8Z1W2",
+"ouverture": "2026-12-16 10:00 Heure légale du Québec",
+"adresseOuverture": "1515, rue Sainte-Marguerite Trois-Rivières QC CAN G8Z1W2"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-11-18T17:28",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"école"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"école"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"école"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement de l'entrée électrique d'un édifice scolaire afin d'alimenter de nouvelles machines sur la toiture.",
+"pointsAttention": [
+"délai de 18 mois"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne l'électricité et non les métiers de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "94144ea0-caf9-4604-8dcc-2e0059b75a1a",
+"numero": "2026CNT063",
+"titre": "Travaux de remplacement de fenêtres phase 2 au CHSLD de St-Fabien-de-Panet.",
+"organisme": "Santé Québec Chaudière-Appalaches",
+"regions": [
+"Chaudière-Appalaches"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, Le SOUMISSIONNAIRE doit accompagner sa Soumission d’une garantie de soumission \néquivalant à DIX POUR CENT (10%) du prix proposé dans sa Soumission.",
+"estimation": 140000,
+"dureeMois": "12",
+"surDemande": false,
+"fermeture": "2026-12-09T14:30",
+"publie": "2026-11-19T12:00",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "AVIS – APPEL D’OFFRES – 2026CNT063\nOBJET\nSANTÉ QUÉBEC Chaudière-Appalaches désire conclure un contrat pour les Travaux\nde remplacement de fenêtres phase 2 au CHSLD de St-Fabien-de-Panet.\nOPTION\nCet avis ne comporte aucune option de renouvellement ou de prolongation.\nCALENDRIER\nDE RÉALISATION DES TRAVAUX\nL’adjudicataire\ndevra effectuer les travaux entre le 25 mai 2027 et le 18 juin 2027\nADRESSE DES\nTRAVAUX\nLes\ntravaux seront réalisés au CHSLD de Saint-Fabien-de-Panet\n19, rue Principale Est \nSaint-Fabien-de-Panet, (Québec) \nG0R 2J0 \nENDROIT OÙ SE\nPROCURER LES DOCUMENTS\nLes documents d’appel\nd’offres seront obtenus via le SEAO.\nCLÔTURE DES\nOFFRES ET DÉPÔT DES SOUMISSIONS\nLes soumissions\nseront reçues jusqu’à la date et heure inscrits sur l’avis ou tout addenda\nsubséquent. Les soumissions peuvent être transmises par voie électronique via\nle SEAO uniquement.\nLes soumissions\nqui ne sont pas transmises par voie électronique doivent être envoyées à\nl’adresse suivante:\nSANTÉ QUÉBEC Chaudière-Appalaches \nService de l’approvisionnement\n253, route 108 \nBeauceville, QC (Québec) \nG5X 2Z3\nLe nom et\nl’adresse du soumissionnaire ainsi que le numéro de l’appel d’offres doivent\nêtre inscrits à l’extérieur de l’enveloppe.\nOUVERTURE DES\nSOUMISSIONS\nL’ouverture des soumissions sera effectuée par les personnes désignées de SANTÉ\nQUÉBEC Chaudière-Appalaches, immédiatement après la clôture au lieu, date et\nheure indiqués au document d’appel d’offres. L’ouverture des soumissions est\npublique.\nACCEPTATION DES\nSOUMISSIONS\nSANTÉ QUÉBEC Chaudière-Appalaches ne s’engage à accepter ni la plus basse ni\naucune des soumissions.\nCONFORMITÉ\nLes biens proposés dans la soumission doivent être conformes à la description\nou aux exigences techniques au devis. Si le soumissionnaire n’est pas en mesure\nde se conformer à l’une ou l’autre des exigences techniques, il serait de\nrigueur que le soumissionnaire contacte le gestionnaire du dossier afin de\nvérifier si une alternative est possible par l'émission d'un addenda.\nCOMMUNICATION\nPour toute demande d’information supplémentaire, vous pouvez communiquer avec :\nLisa-Marie Poulin\nTéléphone : 418-380-8996 Poste 30122\nCourriel : lisa-marie.poulin.cisssca@ssss.gouv.qc.ca",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=94144ea0-caf9-4604-8dcc-2e0059b75a1a",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-09 Au plus tard 14:30 Heure légale du Québec",
+"adresseDepot": "253, route 108 Beauceville QC CAN G5X2Z3",
+"ouverture": "2026-12-09 14:30 Heure légale du Québec",
+"adresseOuverture": "253, route 108 Beauceville QC CAN G5X2Z3"
+},
+"conditions": [
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables."
+],
+"vuLe": "2026-11-19T14:22",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"fenêtre"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"fenêtre"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"fenêtre"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement de fenêtres au CHSLD de St-Fabien-de-Panet. Les travaux sont prévus entre le 25 mai 2027 et le 18 juin 2027 pour un montant estimé de 140 000 $.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne uniquement le remplacement de fenêtres et n'inclut ni maçonnerie ni charpenterie/menuiserie comme travail principal.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "dff26784-64f4-4558-8413-cf704ed8e261",
+"numero": "26-27-17",
+"titre": "Agrandissement du stationnement à l'école Paul-Arseneau",
+"organisme": "Centre de services scolaire des Affluents",
+"regions": [
+"Lanaudière"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, 10%",
+"estimation": 779773,
+"dureeMois": "20",
+"surDemande": false,
+"fermeture": "2026-12-07T10:00",
+"publie": "2026-11-19T11:31",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles"
+],
+"description": "AVIS D’APPEL D’OFFRES PUBLIC No 26-27-17\nAgrandissement du stationnement à l’école Paul-Arseneau\nPROPRIÉTAIRE\nCENTRE DE SERVICES SCOLAIRE DES AFFLUENTS\nService des ressources matérielles\n81, rue de Normandie, Repentigny (Québec) J6A 7B3\nLe Centre de services scolaire des Affluents, propriétaire, demande des soumissions pour des travaux se définissant de la façon suivante : \n«Un projet d’agrandissement du stationnement, de réfection des marquages et des lampadaires du stationnement existant et de l’installation de deux bornes de recharge.»\nRESPONSABLE DE L’APPEL D’OFFRES\nÉquipe de gestion contractuelle : gestion.contractuelle@cssda.gouv.qc.ca\nOBTENTION DES DOCUMENTS\nLes documents d’appel d’offres pourront être obtenus exclusivement par l’intermédiaire du système électronique d’appel d’offres SÉAO. Les frais pour l’obtention des documents sont non remboursables et seront facturés par le SÉAO.\nRENCONTRE D’INFORMATION ET VISITE DES LIEUX\nDate : 30 novembre 2026\nHeure : 10h00\nLieu : Paul-Arseneau\nAdresse : 170, boulevard Hector-Papin, L’Assomption (Québec) J5W 3L1\nRendez-vous à la porte principale de l’établissement. Tous les soumissionnaires, entrepreneurs et sous-traitants seront considérés comme ayant visité les lieux et aucune réclamation pour manque d’information ou de connaissance des lieux ne pourra être soumise ni acceptée.\nDÉLAI D’EXÉCUTION DES TRAVAUX\nLes travaux doivent être effectués pendant la période du 23 juin 2027 au 20 août 2027.\nUne pénalité de 1000$/jours calendrier est applicable à partir de la date prévue de la réception avec réserve soit le 21 août 2026.\nRÉCEPTION ET OUVERTURE \nLes soumissions dans des enveloppes cachetées et portant l’identification fournie dans les documents d’appel d’offres seront reçues au Service des ressources matérielles du Centre de services scolaire des Affluents au 81, rue de Normandie, Repentigny, jusqu’à 10 heures, heure en vigueur localement, le 7 décembre 2026, pour être ouvertes publiquement au même endroit le même jour et à la même heure. Toute soumission reçue postérieurement sera automatiquement rejetée et retournée au soumissionnaire sans être ouverte.\nLes soumissions transmises par voie électronique sont permises dans le cadre du présent appel d’offres. Les soumissions transmises par voie électronique doivent être reçues par l’intermédiaire du SEAO à l’adresse suivante : seao.gouv.qc.ca, au plus tard à la date et à l’heure limites indiquées aux documents d’appel d’offres.\nGARANTIE DE SOUMISSION\nToute soumission devra être accompagnée d’une garantie de soumission équivalant à 10% du montant total de la soumission excluant toutes les taxes applicables, sous forme de chèque certifié, de traite bancaire, de lettre de garantie irrévocable, de mandat-poste ou de cautionnement de soumission valide pour une période de quarante-cinq (45) jours de la date d’ouverture des soumissions et émis par une institution financière qui est un assureur détenant un permis émis conformément à la Loi sur les assurance",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=dff26784-64f4-4558-8413-cf704ed8e261",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-07 Au plus tard 10:00 Heure légale du Québec",
+"adresseDepot": "81, rue de Normandie Porte 1 (Dépôt de soumission) Repentigny QC CAN J6A7B3",
+"ouverture": null,
+"adresseOuverture": "81, rue de Normandie Porte 1 (Dépôt de soumission) Repentigny QC CAN J6A7B3"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-11-19T14:22",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"enveloppe",
+"réfection"
+],
+"motsOk": false,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"enveloppe",
+"réfection",
+"agrandissement",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"enveloppe",
+"réfection",
+"agrandissement",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"agrandissement",
+"enveloppe",
+"réfection",
+"école"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 30,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne l'agrandissement d'un stationnement à l'école Paul-Arseneau, incluant la réfection des marquages et l'installation de bornes de recharge.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet ne concerne pas directement les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "12a6a967-4e8d-46f9-9427-0cd8ab768bac",
+"numero": "2026-16",
+"titre": "Réfection de toitures aux résidences étudiantes de l'UQAT",
+"organisme": "Université du Québec (Siège social)",
+"regions": [
+"Abitibi-Témiscamingue"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, Le SOUMISSIONNAIRE doit accompagner sa Soumission d’une garantie\nde soumission, d’un montant forfaitaire de VINGT MILLE DOLLARS (20 000,00$).\nSi la Soumission est transmise par voie électronique, la\ngarantie de soumission doit être produite sous l'une ou l'autre des\nformes suivantes :\na) \nun cautionnement émis en faveur de l’ORGANISME\nPUBLIC par une Institution Financière telle que définie à la clause 0.01.13 des présentes, qui doit être conforme aux dispositions du modèle de\ncautionnement de soumission reproduit à l’annexe 4.01A du Formulaire de\nSoumission;\nb) \nune lettre de garantie irrévocable émise en faveur\nde l’ORGANISME PUBLIC par une Institution Financière telle que définie à la\nclause 0.01.13 des présentes, qui doit être conforme aux exigences du modèle de\n«Lettre de garantie irrévocable» reproduit à l’annexe 4.01B du Formulaire de\nSoumission.\nSi la Soumission est transmise sur support papier, la\ngarantie de soumission doit être produite sous l'une ou l'autre des formes\nsuivantes :\na) \nun cautionnement émis en faveur de l’ORGANISME\nPUBLIC par une Institution Financière telle que définie à la clause 0.01.13 des présentes, qui doit être conforme aux dispositions du modèle\nde cautionnement de soumission reproduit à l’annexe 4.01A du Formulaire de\nSoumission;\nb) \nun chèque certifié, un mandat-poste ou une traite\nbancaire, fait à l’ordre de l’ORGANISME PUBLIC;\nc) \nune lettre de garantie irrévocable émise en faveur\nde l’ORGANISME PUBLIC par une Institution Financière telle que définie à la\nclause 0.01.13 des présentes, qui doit être conforme aux exigences du modèle de\n«Lettre de garantie irrévocable» reproduit à l’annexe 4.01B du Formulaire de\nSoumission.",
+"estimation": 150000,
+"dureeMois": "3",
+"surDemande": false,
+"fermeture": "2026-12-16T14:00",
+"publie": "2026-11-20T15:21",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72152601 - Toiture"
+],
+"description": "L’ORGANISME PUBLIC lance cet appel d’offres se rapportant à l'exécution de travaux visant la réfection des toitures des résidences étudiantes situées sur le campus de l'Université du Québec en Abitibi-Témiscamingue (’UQAT) situées à Rouyn-Noranda;",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=12a6a967-4e8d-46f9-9427-0cd8ab768bac",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-16 Au plus tard 14:00 Heure légale du Québec",
+"adresseDepot": "475, rue du Parvis Poste de sécurité (Hall d'entrée) Québec QC CAN G1K9H7",
+"ouverture": "2026-12-16 14:15 Heure légale du Québec",
+"adresseOuverture": "475 rue du Parvis Québec QC CAN G1K9H7"
+},
+"conditions": [],
+"vuLe": "2026-11-20T17:07",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"réfection"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"réfection"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"réfection"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"réfection"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la réfection des toitures des résidences étudiantes de l'UQAT situées à Rouyn-Noranda. La durée prévue est de 3 mois pour un montant estimé de 150 000 $.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne la toiture et n'inclut aucun des métiers ciblés par l'entreprise (maçonnerie, charpenterie, menuiserie).",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "55e24bad-fcc2-4282-9d41-55831232b046",
+"numero": "STAA-2026-11-01",
+"titre": "Agrandissement du garage municipal",
+"organisme": "Municipalité de Saint-André-Avellin.",
+"regions": [
+"Outaouais"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "9",
+"surDemande": false,
+"fermeture": "2026-12-10T14:00",
+"publie": "2026-11-23T18:35",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"95141604 - Garage"
+],
+"description": "Agrandissement du garage municipal\nAVIS PUBLIC est, par les présentes, donné que des offres cachetées, scellées et adressées, à : \nMme. Nathalie Piret\nMunicipalité de Saint-André-Avellin\n530, rue Charles-Auguste-Montreuil, bureau 100, Saint-André-Avellin, Qc,\nJ0V 1W0\nseront reçues jusqu’à 14h00, heure locale en vigueur, le 10 décembre 2026, pour être ouvertes publiquement au même endroit, le même jour et à la même heure. Aucune analyse de conformité des soumissions ne sera faite publiquement.\nLes intéressés pourront obtenir les documents de soumission au Service électronique d’appels d’offres (SEAO) en communiquant avec l’un des représentants par téléphone au numéro 1-866-669-7326 ou en consultant le site Web à l’adresse (http://www.seao.ca/). Les documents peuvent être obtenus au coût établi par SEAO. Pour être valide, chaque soumission devra être accompagnée de tous les documents et informations requis par les documents d’appel d’offres.\nPour obtenir des renseignements pendant l’appel d’offres, le soumissionnaire doit s’adresser uniquement au Maître de l’ouvrage, et ce, jusqu’à la date et l’heure de l’ouverture officielle des soumissions. Veuillez nous faire parvenir vos demandes écrites par courriel, à l’adresse suivante : dg@st-andre-avellin.com\nSont autorisées à présenter des offres, les entreprises ayant leur siège social au Québec ainsi que toute autre entreprise qui respecte les accords de libération des marchés publics établis par le gouvernement du Québec. Les entreprises québécoises devront posséder une licence émise par la Régie du bâtiment du Québec, selon la Loi sur le bâtiment (RLRQ, chapitre.B-1.1), couvrant les travaux requis. Cette licence devra être valide au moment du dépôt de la soumission. \nLes instructions aux soumissionnaires et ses annexes, le CCDC 2CcQ – 2024 font partie intégrante de tous les documents d’appel d’offres auxquels les soumissionnaires doivent obligatoirement s’y conformer. Ces documents sont disponibles en annexe. De plus, les résultats de cet appel d’offres seront disponibles, le jour même lors de l’ouverture publique de la soumission.\nLes soumissions devront être accompagnées d’une garantie de soumission, sous la forme d’un cautionnement de soumission d’un montant égal à dix pour cent (10%) du montant de la soumission présentée, valide pour une période de cent vingt (120) jours et libellée à l’ordre ou en faveur de la Municipalité de Saint-André-Avellin.\nLes soumissionnaires seront responsables du choix des Sous-traitants tant pour leur solvabilité que pour le contenu de leur soumission et devront s’assurer qu’ils détiennent les licences et permis requis.\nLe présent appel d’offres ne constitue pas une offre de contracter avec aucun des soumissionnaires et la municipalité de Saint-André-Avellin n’ayant aucune obligation envers les soumissionnaires, s’engage à n’accepter ni la plus basse des soumissions, ni aucune des soumissions reçues, ni à encourir aucune obligation, ni aucun frais d’aucune sorte envers",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=55e24bad-fcc2-4282-9d41-55831232b046",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2026-12-10 Au plus tard 14:00 Heure légale du Québec",
+"adresseDepot": "100-530 rue Charles-Auguste-Montreuil Saint-André-Avellin QC CAN J0V1W0",
+"ouverture": "2026-12-10 14:00 Heure légale du Québec",
+"adresseOuverture": "100-530 rue Charles-Auguste-Montreuil Saint-André-Avellin QC CAN J0V1W0"
+},
+"conditions": [],
+"vuLe": "2026-11-23T20:59",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"agrandissement",
+"bâtiment",
+"garage"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"agrandissement",
+"bâtiment",
+"garage"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"agrandissement",
+"bâtiment",
+"garage"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 70,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne l'agrandissement d'un garage municipal. La durée prévue des travaux est estimée à 9 mois.",
+"pointsAttention": [
+"Visite obligatoire",
+"Délai de soumission fixé au 10 décembre 2026"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le projet est un agrandissement de bâtiment où les métiers de la maçonnerie et de la charpenterie/menuiserie sont très probables, ce qui correspond à l'intérêt de l'entreprise.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "fec67cea-b9aa-4f09-ab72-ceed987a6758",
+"numero": "AO261016-30",
+"titre": "La Source_ Aménagement de classes EHDAA - Phase 2",
+"organisme": "Centre de services scolaire des Navigateurs",
+"regions": [
+"Chaudière-Appalaches"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, 10%",
+"estimation": 417966,
+"dureeMois": "3",
+"surDemande": false,
+"fermeture": "2026-12-10T14:30",
+"publie": "2026-11-24T17:23",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "Le C.S.S. des Navigateurs demande des soumissions pour le\nréaménagement de locaux de classes et l'intégration de nouveaux locaux connexes\ndans une école existante. Les travaux incluent:\n· \nDémolition\net construction de portes-cadres-quincaillerie, cloisons, finis de plancher,\nplafonds.\n· \nDémolition\net ajout de finis muraux\n· \nReconfiguration\ndu système d'alimentation et de retour en fonction des nouveaux aménagements\n· \nNouveaux\nappareils d'éclairage et alimentation et nouvelles prises électriques et reseau\n· \nRaccord\nau panneau électrique principal\n· \nAjout\n/ reprogrammation en régulation\n· \nInterventions\nen protection incendie",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=fec67cea-b9aa-4f09-ab72-ceed987a6758",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-10 Au plus tard 14:30 Heure légale du Québec",
+"adresseDepot": "1860, 1re Rue Lévis QC CAN G6W5M6",
+"ouverture": "2026-12-10 14:45 Heure légale du Québec",
+"adresseOuverture": "1860, 1re Rue Lévis QC CAN G6W5M6"
+},
+"conditions": [
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-11-24T18:45",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"cloison",
+"construction d",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"cloison",
+"construction d",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"cloison",
+"construction d",
+"école"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne le réaménagement de locaux de classes et l'intégration de nouveaux locaux connexes dans une école existante. Les travaux incluent la démolition et construction de portes-cadres, cloisons, finis de plancher et plafonds.",
+"pointsAttention": [
+"délai court (3 mois)"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet concerne la construction de cloisons et finis intérieurs, ce qui touche à la menuiserie/finition intérieure, mais le cœur du contrat n'est pas la maçonnerie ou la charpenterie principale.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "8c83d84b-651c-4b12-acdc-f7ef573e84dd",
+"numero": "1004491",
+"titre": "REMPLACEMENT DES LAMPADAIRES AUX GARES BAIE D’URFÉ ET POINTE-CLAIRE",
+"organisme": "Réseau de Transport Métropolitain (EXO)",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "12",
+"surDemande": false,
+"fermeture": "2026-12-16T11:00",
+"publie": "2026-11-27T12:49",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72151500 - Installations électriques",
+"72151515 - Inspection d’installations électriques"
+],
+"description": "APPEL D’OFFRES NO 1004491\nREMPLACEMENT DES LAMPADAIRES AUX GARES BAIE D’URFÉ ET POINTE-CLAIRE \nRemplacement des\nlampadaires aux gares Baie d'Urfé et Pointe-Claire, situées sur la ligne de train 11\nVaudreuil/Hudson.\nPlus précisément, mais sans s'y limiter: \n-\nL'enlèvement et l'entreposage de la signalétique et des équipements fixés aux\nfûts des lampadaires existants; \n-Le débranchement des conducteurs d'alimentation électrique et des câbles de\ntélécommunication;\n- L'enlèvement et la disposition des lampadaires existants;\n- Le remplacement de tiges d'ancrage des fûts aux bases en béton existantes à\nconserver;\n- La fourniture et l'installation des nouveaux lampadaires, incluant les\nraccordements électriques;\n- La réinstallation de la signalétique et des équipements fixés au fût des\nlampadaires existants, incluant le remplacement de la quincaillerie et des\nmatériaux non récupérables; \n- Les essais électrotechniques avant et après les travaux;\n- Le nettoyage et la remise en état du site",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=8c83d84b-651c-4b12-acdc-f7ef573e84dd",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-16 Au plus tard 11:00 Heure légale du Québec",
+"adresseDepot": "1001 boulevard Robert Bourassa, 26e étage Montréal QC CAN H3B4L4",
+"ouverture": null,
+"adresseOuverture": "1001 boulevard Robert Bourassa, 26e étage Montréal QC CAN H3B4L4"
+},
+"conditions": [],
+"vuLe": "2026-11-27T14:48",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"béton",
+"remise en état"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"béton",
+"remise en état"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"béton",
+"remise en état"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"béton",
+"remise en état"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement des lampadaires aux gares Baie d'Urfé et Pointe-Claire, impliquant des travaux électriques et des modifications sur des bases en béton existantes.",
+"pointsAttention": [
+"visite obligatoire",
+"délai court",
+"cote de sécurité",
+"milieu occupé",
+"contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne principalement des travaux électriques et des modifications sur des bases en béton, ce qui n'est pas dans le cœur de métier de la maçonnerie/briqueterie ou de la charpenterie/menuiserie.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "353ccd7f-3591-4701-bab2-1d60fed6bab2",
+"numero": "26-036",
+"titre": "Banque d’entrepreneurs spécialisés à taux horaire – Électriciens",
+"organisme": "Centre de services scolaire Marguerite-Bourgeoys",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": 1465100,
+"dureeMois": "12",
+"surDemande": true,
+"fermeture": "2026-12-16T10:00",
+"publie": "2026-12-01T15:09",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72151500 - Installations électriques"
+],
+"description": "Le CSSMB souhaite retenir les services de plusieurs entrepreneurs et entrepreneurs spécialisés à taux horaire pour des travaux courants de construction.\nLes travaux concernés par ce contrat sont des travaux de régie interne et/ ou des travaux en situation d’urgence, dont les mandats, sont inférieurs à 25 000,00 $. \nCe mandat inclut donc des travaux d’urgence (24/7). \nPour les appels d’urgence, l’entrepreneur doit être en mesure de répondre en tout temps (24/7) et d’intervenir en 3 heures, suite à la réception de l’appel. \nLe CSSMB désire recevoir des offres de services pour établir des contrats à taux horaires dans le corps de métier suivant : Électricité;\nL’appel d’offres est un appel d’offres à exécution sur demande et trois (3) entreprises seront sélectionnées par corps de métier pour combler les besoins du CSSMB. \nL’entrepreneur doit être en mesure de réaliser tous les travaux requis dans la ou les disciplines pour lesquelles ils déposent une soumission. \nType d’appel d’offres\n Il s’agit d’un contrat à exécution sur demande.\nLe contrat est d’une durée initiale de 12 mois soit, du 15 janvier 2027 au 14 janvier 2028, avec une possibilité de 2 options de reconduction d'une année chacune.\n• Option #1 : 15 janvier 2028 au 14 janvier 2029;\n• Option #2 : 15 janvier 2029 au 14 janvier 2030;",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=353ccd7f-3591-4701-bab2-1d60fed6bab2",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-16 Au plus tard 10:00 Heure légale du Québec",
+"adresseDepot": "1100 bd Côte-Vertu Montréal QC CAN H4L4V1",
+"ouverture": "2026-12-16 10:00 Heure légale du Québec",
+"adresseOuverture": "1100 bd Côte-Vertu Montréal QC CAN H4L4V1"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-12-02T03:30",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": false,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la sélection d'entrepreneurs spécialisés en électricité pour des travaux courants de construction et d'urgence. Les mandats sont inférieurs à 25 000,00 $ et exigent une disponibilité 24/7.",
+"pointsAttention": [
+"Contrat sur demande",
+"Travaux d'urgence (24/7)",
+"Mandats inférieurs à 25 000,00 $"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres concerne exclusivement l'électricité et n'a aucun lien avec les métiers de la maçonnerie/briquetage ou de la charpenterie/menuiserie.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
 }
 ]
 }
