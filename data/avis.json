@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-16T15:12",
-"seaoLus": 307,
-"retenus": 309,
-"nouveaux": 9,
+"date": "2026-12-16T17:31",
+"seaoLus": 309,
+"retenus": 311,
+"nouveaux": 4,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -11860,108 +11860,6 @@
 }
 },
 {
-"id": "178a7685-d1d4-4bbe-8ea7-b27b68032697",
-"numero": "1144-2026-054",
-"titre": "Restauration des ouvertures de la Maison Jean-Marie-Moreau",
-"organisme": "Municipalité régionale de comté de Marguerite-D'Youville",
-"regions": [
-"Montérégie"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Non précisé sur l'avis",
-"estimation": null,
-"dureeMois": "10",
-"surDemande": false,
-"fermeture": "2026-12-10T10:00",
-"publie": "2026-11-25T17:25",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72100000 - Services de construction, de réparation et d’entretien d’immeubles"
-],
-"description": "Contrat numéro 1144-2026-054 pour la Restauration des ouvertures de la Maison Jean-Marie-Moreau, Verchères\nLa MRC de Marguerite-D’Youville désire recevoir des soumissions pour des travaux de restauration de la Maison Jean-Marie-Moreau, située au 609 route Marie-Victorin, à Verchères. Plus précisément, la MRC souhaite faire procéder une portée des travaux qui consiste principalement à remplacer les fenêtres par de nouvelles fenêtres, contre-fenêtres et chambranles traditionnels en bois, à restaurer les capuchons de cheminées en tôle et à restaurer le parement de bois des pignons principaux et pignons et frontons des lucarnes.",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=178a7685-d1d4-4bbe-8ea7-b27b68032697",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-12-10 Au plus tard 10:00 Heure légale du Québec",
-"adresseDepot": "609, route Marie-Victorin Verchères QC CAN J0L2R0",
-"ouverture": "2026-12-10 10:00 Heure légale du Québec",
-"adresseOuverture": "609, route Marie-Victorin Verchères QC CAN J0L2R0"
-},
-"conditions": [],
-"vuLe": "2026-11-25T18:28",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [
-"parement",
-"cheminée",
-"restauration"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie"
-],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"parement",
-"cheminée",
-"restauration",
-"fenêtre",
-"bois"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie",
-"Charpenterie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"parement",
-"cheminée",
-"restauration",
-"fenêtre",
-"bois"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie",
-"Charpenterie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"bois",
-"cheminée",
-"fenêtre",
-"parement",
-"restauration"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 75,
-"type": "Maçonnerie",
-"resume": "Le contrat concerne la restauration des ouvertures d'une maison, incluant le remplacement de fenêtres et contre-fenêtres en bois, la restauration des capuchons de cheminées en tôle, et la restauration du parement de bois des pignons et frontons.",
-"pointsAttention": [
-"délai court"
-],
-"recommandation": "Go",
-"mode": "Soumission directe",
-"raison": "Le contrat implique clairement des travaux de menuiserie (fenêtres, chambranles) et de restauration de bois (parement, cheminées), ce qui correspond directement aux compétences de l'entreprise.",
-"version": 3
-}
-},
-{
 "id": "e65abbc9-4b86-488b-935e-4c4c1bd38198",
 "numero": "ING-2026-6300",
 "titre": "Travaux de remplacement de ventilateurs et démarreurs au Centre socio-récréatif",
@@ -19695,106 +19593,6 @@
 }
 },
 {
-"id": "d4f20f7f-05e0-40ba-929b-6e5ba34e5fef",
-"numero": "2026-01",
-"titre": "Construction d'une station service autonome ",
-"organisme": "Le comité de développement de Saint-Marcel",
-"regions": [
-"Chaudière-Appalaches"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Non précisé sur l'avis",
-"estimation": null,
-"dureeMois": null,
-"surDemande": false,
-"fermeture": "2026-12-16T16:00",
-"publie": "2026-12-03T16:22",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72000000 - Construction et maintenance de bâtiments ou d’installations"
-],
-"description": "1. Nouveau\nréservoir\nFournir et\ninstaller :\n-1 réservoir en acier double paroi\nd’une capacité de 50 000 litres compartimenté en 30000 litres pour l’ordinaire,\n10 000 litres pour le super et 10 000 litres pour le diésel.\n-Un puits de regard d’une\ndimension de 6 pouces.\n2. Nouvelle\ntuyauterie d’alimentation de la distributrice\nFournir et\ninstaller :\n-3 nouvelles\nlignes flexibles double paroi de type 150 ULC 971.\n-3 puits d’accès\nen polyéthylène.\n-Une boîte de\ncaptage profonde pour la distributrice.\n-Tous les\nraccords nécessaires et batardeaux.\n-Impacts valves,\nflexibles et barres stabilisatrices sous la distributrice.\n3. Nouvelle\ntuyauterie d’évent (pas de circulation sur le réservoir)\nFournir et\ninstaller :\n-3 montées d’évent en tuyau d’acier\ngalvanisé de 2 pouces avec 2 capuchons pare-étincelles vissés directement sur\nle réservoir incluant la partie hors-sol.\n-Une protection cathodique sur\ntuyauterie d’évent.\n4. Pompe\nsubmersible\nFournir et\ninstaller :\n-3 pompes\nsubmersibles de ¾ HP (ou l’équivalent) pour l’ordinaire, le super et le diésel.\n-3 PLLD\nélectroniques.\n-3 boîtes de\ncontrôle avec isolation.\n5. Nouveau\ntuyau de remplissage (pas de circulation sur le réservoir)\nFournir et\ninstaller :\n-3 nouveaux\ntuyaux en acier galvanisé de remplissage de 4 pouces.\n-3 nouvelles\nboîtes de remplissage hors-sol anti-déversement.\n- 1 valve\nanti-déversement sur chaque tuyau de remplissage.\n-Une protection\ncathodique sur la tuyauterie de remplissage.\n6. Tablier\nde béton\nFabriquer un\nnouveau tablier de béton d’une dimension de 12’ X 24’ X 6 pouces d’épais avec\ntreillis métallique et rode d’armature avec joint de dilatation, le béton de\nforce de 35 MPA avec un sceller à béton\npour une meilleure résistance.\n7. Îlot\nde pompes et butoir de 4 pouces\nFournir et\ninstaller :\n-1 contour\nd’îlot en stainless d’une dimension de 4’ X 10’ X 12 pouces d’épais rempli de\nbéton de force 35 MPA.\n-8 ancrages ¾ ’’\npour lampadaire en T.\n-4 butoirs de\nprotection de 4’’ en acier galvanisé.\n8. Lampadaire\nen T\nLes lampadaires sont\nfournis par le Harnois Énergies.\n9. Dalle\nde béton dessus du réservoir incluant toutes les boites de services\nFabriquer une\ndalle de béton sur le dessus du réservoir incluant toutes les boîtes de service\nrequis, la dalle de béton aura une épaisseur de 8 pouces avec béton de force\nde 35 MPA avec treillis métallique et\nrode d’armature.\n10. Protection\ndu réservoir\nFournir et\ninstaller :\n-4 blocs de\nbéton pour protéger les tuyaux hors-sol sur le dessus du réservoir.\n11. Système\nde détection de fuite et pige électronique\nFournir et\ninstaller :\n-Moniteur EVO\nTS-600 avec imprimante ou détecteur de pige et de fuite électronique.\n-3 sondes de\nniveau de produits pour pige électronique.\n-3 sondes de\ndétection de fuite pour le puits d’accès.\n-1 sonde de\ndétection de fuite pour l’interstice du réservoir.\n-3 PLLD\nélectroniques pour les pompes submersibles.\n-Internet et\nport RS232.\n12. Distributrice\n(hors contrat)\nFourniture\net installation d’une distributrice à pression et i",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=d4f20f7f-05e0-40ba-929b-6e5ba34e5fef",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Voir les documents d'appel d'offres",
-"lienAutreSysteme": null,
-"limite": "2026-12-16 Au plus tard 16:00 Heure légale du Québec",
-"adresseDepot": null,
-"ouverture": null,
-"adresseOuverture": null
-},
-"conditions": [
-"L’offre doit être présentée par un fournisseur ayant un établissement au Québec.",
-"Le fournisseur doit posséder un système qualité dans le domaine couvert par le contrat et qui est conforme à la norme ISO au moment de déposer son offre.",
-"Le fournisseur doit posséder une accréditation délivrée par le ministre de l’Environnement basée sur la norme ISO 17025 au moment de déposer son offre.",
-"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
-],
-"vuLe": "2026-12-04T14:37",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [
-"béton"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie"
-],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [
-"béton",
-"construction d"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie",
-"Charpenterie"
-],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [
-"béton",
-"construction d"
-],
-"motsOk": true,
-"familles": [
-"Maçonnerie",
-"Charpenterie"
-],
-"tropCher": false
-}
-},
-"motsTrouves": [
-"béton",
-"construction d"
-],
-"motsOk": true,
-"nouveau": false,
-"analyse": {
-"pertinence": 10,
-"type": "Hors sujet",
-"resume": "L'appel d'offres concerne la construction d'une station service autonome, impliquant la fourniture et l'installation de réservoirs, tuyauterie, pompes et la fabrication de tabliers et dalles en béton.",
-"pointsAttention": [
-"visite obligatoire",
-"délai court",
-"cote de sécurité",
-"milieu occupé",
-"contrat sur demande"
-],
-"recommandation": "No-go",
-"mode": "Aucun",
-"raison": "Le projet est centré sur les travaux de génie civil et de mécanique/plomberie, sans lien direct avec la maçonnerie ou la charpenterie/menuiserie.",
-"version": 3
-}
-},
-{
 "id": "351916d8-ead0-485f-a23e-2bbc4ac5f7a9",
 "numero": "AO05",
 "titre": "Plomberie",
@@ -27125,7 +26923,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 30,
 "type": "Hors sujet",
@@ -27217,7 +27015,7 @@
 "réhabilitation"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -27313,7 +27111,7 @@
 "réhabilitation"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 70,
 "type": "Maçonnerie",
@@ -27410,7 +27208,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -27501,7 +27299,7 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -27593,7 +27391,7 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 60,
 "type": "Maçonnerie",
@@ -27678,7 +27476,7 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -27773,7 +27571,7 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 70,
 "type": "Maçonnerie",
@@ -27874,7 +27672,7 @@
 "restauration"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 40,
 "type": "Hors sujet",
@@ -27887,6 +27685,300 @@
 "raison": "Le cœur du contrat concerne le remplacement de fenêtres et la restauration de corniche, ce qui n'est pas le métier principal de la maçonnerie ou de la charpenterie/menuiserie.",
 "version": 3
 }
+},
+{
+"id": "7ead471d-0229-4e46-b76e-6063c876f83e",
+"numero": "SGN-2027-0401",
+"titre": "Travaux de rénovations et de maintien d’actifs – Complexe  aquatique de Varennes ",
+"organisme": "Ville de Varennes.",
+"regions": [
+"Montérégie"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "9",
+"surDemande": false,
+"fermeture": "2027-02-16T14:00",
+"publie": "2026-12-16T16:37",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "AVIS DE PROCÉDURE OUVERTE\nLa Ville de Varennes sollicite des\nsoumissions pour des travaux de rénovation et de maintien d’actifs au Complexe\naquatique de Varennes.\nLes travaux doivent débuter au plus\ntard le 1er avril 2027 et se terminer au plus tard le 3 octobre\n2027. \nConditions\nSeules seront\nconsidérées les soumissions présentées par des soumissionnaires qui rencontrent\nconditions d’admissibilité dûment prévues aux documents d’appels d’offres.\nVisite des lieux\nUne visite de\nl’emplacement des travaux sera effectuée par un représentant de la Ville les\n12, 13 et 14 janvier 2027. Tout soumissionnaire devra obligatoirement\nparticiper à l’une de ces visites et prendre rendez-vous en communiquant\navec le Service du génie à l’adresse genie@ville.varennes.qc.ca. Aucun\nrenseignement verbal fourni à un soumissionnaire lors de cette visite n’engage\nla responsabilité de la Ville.\nDocuments de\nsoumission\nLes documents d'appel d'offres et\ntout document auquel ils renvoient, de même que tout document additionnel qui y\nest lié ne peuvent être obtenus que par le biais du SÉAO (www.seao.gouv.qc.ca). L'obtention des documents est\nsujette à la tarification du SEAO.\nPour toute demande d’information, les\nsoumissionnaires pourront s’adresser à : \nM. Nicolas\nCharbonneau-Allard\nCourriel : génie@ville.varennes.qc.ca.\nRéception et ouverture des soumissions\nLes soumissions doivent être reçues\nau plus tard à 14 h 00, le 16 février 2027 à la réception de l’hôtel\nde ville de Varennes située au 175, rue Sainte-Anne, Varennes (Québec)\nJ3X 1T5. \nL’ouverture publique suivra\nimmédiatement à la Maison Saint-Louis située au 35, rue de la\nFabrique, Varennes (Québec) J3X 1T5.\nIl appartient au\nsoumissionnaire de s’assurer que sa soumission est déposée au lieu exact de\nréception et dans le délai prescrit. Toute soumission reçue après l’heure et la\ndate limite, ou déposée au mauvais endroit, sera retournée au soumissionnaire\nsans être ouverte. Aucune soumission ne peut être transmise par télécopieur,\npar courrier électronique ou par tout autre moyen de transmission électronique.\nVeuillez noter que la\ndate limite de réception des soumissions ainsi que la date d’ouverture des\nsoumissions prévues au présent avis pourraient être reportées par la\npublication d’un addenda sur le SEAO. Il est de la responsabilité des\nsoumissionnaires de faire cette vérification avant le dépôt de leur soumission.\nProcédure\nd'attribution\nLa Ville de Varennes ne s'engage à n'accepter ni la plus basse, ni aucune des soumissions reçues. \nLe contrat est attribué au\nsoumissionnaire ayant présenté la soumission conforme avec le prix proposé le\nplus bas. En cas d’égalité, le contrat est attribué par tirage au sort.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=7ead471d-0229-4e46-b76e-6063c876f83e",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2027-02-16 Au plus tard 14:00 Heure légale du Québec",
+"adresseDepot": "175, rue Saint-Anne CP 5000 Varennes QC CAN J3X1T5",
+"ouverture": "2027-02-16 14:15 Heure légale du Québec",
+"adresseOuverture": "35, rue de la Fabrique Varennes QC CAN J3X1R1"
+},
+"conditions": [],
+"vuLe": "2026-12-16T17:29",
+"source": "SEAO",
+"visiteObligatoire": true,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"rénovation"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"rénovation"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"rénovation"
+],
+"motsOk": true,
+"nouveau": true
+},
+{
+"id": "94bde365-08f6-40c7-b532-100369cf444c",
+"numero": "16rCR",
+"titre": "CAPJ - Réaménagement bâtiment en accueil et refuge d’urgence",
+"organisme": "GRT Nouvel Habitat",
+"regions": [
+"Chaudière-Appalaches"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "4",
+"surDemande": false,
+"fermeture": "2027-02-04T11:00",
+"publie": "2026-12-16T15:55",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72110000 - Construction de bâtiments résidentiels"
+],
+"description": "AVIS\nD’APPEL D’OFFRE\nCentre aide\net prévention jeunesse de Lévis\n56, côte du\nPassage\nLévis (Québec), G6V 5S7\n418-838-6906 | www.capjlevis.com\nDossier :\nCAPJ-Réaménagement\nLévis, le\n16 décembre 2026\nObjet :\nInvitation à soumissionner – CAPJ - Réaménagement du 16 Charles Rodrigue en\naccueil et refuge d’urgence.\nAVIS PUBLIC est donné que des offres cachetées, scellées seront reçues jusqu'à 11h00, heure locale en vigueur le 04 février 2026, au bureau du Centre Aide et Prévention Jeunesse de Lévis, 56,\ncôte du Passage. Lévis (Québec), G6V 5S8.\nLes intéressés pourront obtenir les documents de soumission au Service électronique d’appels d’offres (SEAO) en communiquant avec l’un des représentants par téléphone au numéro 1-418-646-0177 ou en consultant le site Web à l’adresse (http://www.seao.gouv.qc.ca/). Les documents peuvent être obtenus au coût établi par SEAO.\nSont autorisées à présenter des offres, les entreprises ayant leur siège social au Québec ainsi que toute autre entreprise qui respecte les accords de libération des marchés publics établis par le gouvernement du Québec. Les entreprises québécoises devront posséder une licence émise par la Régie du bâtiment du Québec, selon la Loi sur le bâtiment (RLRQ,c.B-1.1) couvrant les travaux requis. Cette licence devra être valide au moment du dépôt de la soumission.\nLes soumissions devront être accompagnées d’une garantie de soumission, sous la forme d’un cautionnement de soumission d’un montant égal à dix pour cent (10%) du montant de la soumission présentée, valide pour une période de quatre-vingt-dix (90) jours et libellée à l’ordre ou en faveur du Centre aide et prévention jeunesse de\nLévis.\nLes soumissionnaires seront responsables du choix des sous-traitants tant pour leur solvabilité que pour le contenu de leur soumission et devront s’assurer qu’ils détiennent les licences et permis requis. \nLe Centre aide et\nprévention jeunesse de Lévis ne s'engage à accepter ni la plus basse soumission ni aucune des soumissions reçues.\nDonné à Lévis, le 16 décembre 2026\nToutes\nles demandes d'information se feront par courriel seulement.\nAtt. Guillaume Labbé - guillaume@ccm2.ca",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=94bde365-08f6-40c7-b532-100369cf444c",
+"fourchette": "736 000 $ à 6 943 899 $",
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2027-02-04 Au plus tard 11:00 Heure légale du Québec",
+"adresseDepot": null,
+"ouverture": null,
+"adresseOuverture": null
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-12-16T17:29",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"nouveau": true
+},
+{
+"id": "7f72ee4b-36e8-48c4-a01e-f55deea4a24b",
+"numero": "15-77",
+"titre": "Mise aux normes de la ventilation des locaux D2021, D2021c, D2021d - Pavillon Benjamin-Sulte",
+"organisme": "Université du Québec à Trois-Rivières",
+"regions": [
+"Mauricie"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, 10%",
+"estimation": 200000,
+"dureeMois": "1",
+"surDemande": false,
+"fermeture": "2027-01-15T11:00",
+"publie": "2026-12-16T15:47",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72111101 - Construction de nouveaux immeubles d’appartements",
+"72151204 - Construction de systèmes de conduits et de ventilation (cvc)"
+],
+"description": "SÉANCE D’INFORMATION ET VISITE DU SITE\nLes Soumissionnaires sont invités à une séance d’information et\nà une visite des lieux le 7 janvier 2027 à 13h30. Le lieu de rencontre est à l’entrée principale du Pavillon Benjamin-Sulte. La\nprésence des Soumissionnaires est facultative. \nMelanie Laforme vous invite à une réunion Zoom\nplanifiée pour l’ouverture des soumissions. \nParticiper à la réunion Zoom \nhttps://uqtr.zoom.us/j/82121456796?pwd=fHDebDOKIz6MFS18KBBUJRHXiddmpo.1\nID de réunion : 821 2145 6796 \nMot de passe : 123664",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=7f72ee4b-36e8-48c4-a01e-f55deea4a24b",
+"fourchette": "139 000 $ à 347 399 $",
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-01-15 Au plus tard 11:00 Heure légale du Québec",
+"adresseDepot": "3351, boul. des Forges Trois-Rivières QC CAN G8Z4M3",
+"ouverture": "2027-01-15 11:00 Heure légale du Québec",
+"adresseOuverture": "3351, boul. des Forges Trois-Rivières QC CAN G8Z4M3"
+},
+"conditions": [],
+"vuLe": "2026-12-16T17:29",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": true
+},
+{
+"id": "f7ee58c8-802c-4c6a-a5c8-6beca7ae4334",
+"numero": "LOI-2026-12",
+"titre": "Construction d'un bâtiment de service au parc Guèvremont",
+"organisme": "Municipalité de Saint-Cyrille-de-Wendover.",
+"regions": [
+"Centre-du-Québec"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "2",
+"surDemande": false,
+"fermeture": "2027-01-12T11:00",
+"publie": "2026-12-16T15:12",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72120000 - Construction de bâtiments non résidentiels"
+],
+"description": "AVIS- PROCÉDURE\nOUVERTE\nCONSTRUCTION\nD’UN BÂTIMENT DE SERVICE AU PARC GUÈVREMONT\nLa\nMunicipalité de Saint-Cyrille-de-Wendover demande des soumissions pour la\nconstruction d’un bâtiment de service au parc Guèvremont.\nLes documents de\nsoumission sont disponibles sur le site du Système électronique d'appel\nd'offres (SÉAO) au www.seao.gouv.qc.ca. Seuls les documents fournis par SÉAO\nseront considérés par la Municipalité.\nLes soumissions, sous enveloppes\ncachetées et identifiées au nom de la procédure ouverte, devront être reçues\nphysiquement à l’hôtel de ville située au 4055, Principale,\nSaint-Cyrille-de-Wendover, Québec, J1Z 1C8 avant 11 h, le 12 janvier\n2027. L’ouverture publique des soumissions suivra au même endroit.\nToute demande\nde renseignements doit être adressée par courriel à monsieur Martin Boisclair,\nchargé de projet, au projet@stcyrille.qc.ca.\nLa Municipalité ne s’engage à accepter\nni la soumission la plus basse ni aucune des soumissions reçues. Le cas\néchéant, la Municipalité n'assumera aucuns frais de quelque nature qu'il soit\npouvant être réclamé par les soumissionnaires.\nDonné\nà Saint-Cyrille-de-Wendover, ce 17 décembre 2026.\nÉléa Claveau, notaire, OMA\nGreffière",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=f7ee58c8-802c-4c6a-a5c8-6beca7ae4334",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2027-01-12 Avant 11:00 Heure légale du Québec",
+"adresseDepot": "4055 rue Principale Saint-Cyrille-de-Wendover QC CAN J1Z1C8",
+"ouverture": "2027-01-12 11:00 Heure légale du Québec",
+"adresseOuverture": "4055 rue Principale Saint-Cyrille-de-Wendover QC CAN J1Z1C8"
+},
+"conditions": [
+"Conditions de conformité et autres conditions"
+],
+"vuLe": "2026-12-16T17:29",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"enveloppe"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"enveloppe",
+"bois",
+"construction d",
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"enveloppe",
+"bois",
+"construction d",
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bois",
+"bâtiment",
+"construction d",
+"enveloppe"
+],
+"motsOk": true,
+"nouveau": true
 },
 {
 "id": "merx-3495149355",
@@ -91328,6 +91420,212 @@
 "recommandation": "No-go",
 "mode": "Aucun",
 "raison": "L'appel d'offres concerne exclusivement l'électricité et n'a aucun lien avec les métiers de la maçonnerie/briquetage ou de la charpenterie/menuiserie.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "178a7685-d1d4-4bbe-8ea7-b27b68032697",
+"numero": "1144-2026-054",
+"titre": "Restauration des ouvertures de la Maison Jean-Marie-Moreau",
+"organisme": "Municipalité régionale de comté de Marguerite-D'Youville",
+"regions": [
+"Montérégie"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "10",
+"surDemande": false,
+"fermeture": "2026-12-10T10:00",
+"publie": "2026-11-25T17:25",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles"
+],
+"description": "Contrat numéro 1144-2026-054 pour la Restauration des ouvertures de la Maison Jean-Marie-Moreau, Verchères\nLa MRC de Marguerite-D’Youville désire recevoir des soumissions pour des travaux de restauration de la Maison Jean-Marie-Moreau, située au 609 route Marie-Victorin, à Verchères. Plus précisément, la MRC souhaite faire procéder une portée des travaux qui consiste principalement à remplacer les fenêtres par de nouvelles fenêtres, contre-fenêtres et chambranles traditionnels en bois, à restaurer les capuchons de cheminées en tôle et à restaurer le parement de bois des pignons principaux et pignons et frontons des lucarnes.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=178a7685-d1d4-4bbe-8ea7-b27b68032697",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-10 Au plus tard 10:00 Heure légale du Québec",
+"adresseDepot": "609, route Marie-Victorin Verchères QC CAN J0L2R0",
+"ouverture": "2026-12-10 10:00 Heure légale du Québec",
+"adresseOuverture": "609, route Marie-Victorin Verchères QC CAN J0L2R0"
+},
+"conditions": [],
+"vuLe": "2026-11-25T18:28",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"parement",
+"cheminée",
+"restauration"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"parement",
+"cheminée",
+"restauration",
+"fenêtre",
+"bois"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"parement",
+"cheminée",
+"restauration",
+"fenêtre",
+"bois"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bois",
+"cheminée",
+"fenêtre",
+"parement",
+"restauration"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 75,
+"type": "Maçonnerie",
+"resume": "Le contrat concerne la restauration des ouvertures d'une maison, incluant le remplacement de fenêtres et contre-fenêtres en bois, la restauration des capuchons de cheminées en tôle, et la restauration du parement de bois des pignons et frontons.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "Go",
+"mode": "Soumission directe",
+"raison": "Le contrat implique clairement des travaux de menuiserie (fenêtres, chambranles) et de restauration de bois (parement, cheminées), ce qui correspond directement aux compétences de l'entreprise.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "d4f20f7f-05e0-40ba-929b-6e5ba34e5fef",
+"numero": "2026-01",
+"titre": "Construction d'une station service autonome ",
+"organisme": "Le comité de développement de Saint-Marcel",
+"regions": [
+"Chaudière-Appalaches"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": null,
+"surDemande": false,
+"fermeture": "2026-12-16T16:00",
+"publie": "2026-12-03T16:22",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "1. Nouveau\nréservoir\nFournir et\ninstaller :\n-1 réservoir en acier double paroi\nd’une capacité de 50 000 litres compartimenté en 30000 litres pour l’ordinaire,\n10 000 litres pour le super et 10 000 litres pour le diésel.\n-Un puits de regard d’une\ndimension de 6 pouces.\n2. Nouvelle\ntuyauterie d’alimentation de la distributrice\nFournir et\ninstaller :\n-3 nouvelles\nlignes flexibles double paroi de type 150 ULC 971.\n-3 puits d’accès\nen polyéthylène.\n-Une boîte de\ncaptage profonde pour la distributrice.\n-Tous les\nraccords nécessaires et batardeaux.\n-Impacts valves,\nflexibles et barres stabilisatrices sous la distributrice.\n3. Nouvelle\ntuyauterie d’évent (pas de circulation sur le réservoir)\nFournir et\ninstaller :\n-3 montées d’évent en tuyau d’acier\ngalvanisé de 2 pouces avec 2 capuchons pare-étincelles vissés directement sur\nle réservoir incluant la partie hors-sol.\n-Une protection cathodique sur\ntuyauterie d’évent.\n4. Pompe\nsubmersible\nFournir et\ninstaller :\n-3 pompes\nsubmersibles de ¾ HP (ou l’équivalent) pour l’ordinaire, le super et le diésel.\n-3 PLLD\nélectroniques.\n-3 boîtes de\ncontrôle avec isolation.\n5. Nouveau\ntuyau de remplissage (pas de circulation sur le réservoir)\nFournir et\ninstaller :\n-3 nouveaux\ntuyaux en acier galvanisé de remplissage de 4 pouces.\n-3 nouvelles\nboîtes de remplissage hors-sol anti-déversement.\n- 1 valve\nanti-déversement sur chaque tuyau de remplissage.\n-Une protection\ncathodique sur la tuyauterie de remplissage.\n6. Tablier\nde béton\nFabriquer un\nnouveau tablier de béton d’une dimension de 12’ X 24’ X 6 pouces d’épais avec\ntreillis métallique et rode d’armature avec joint de dilatation, le béton de\nforce de 35 MPA avec un sceller à béton\npour une meilleure résistance.\n7. Îlot\nde pompes et butoir de 4 pouces\nFournir et\ninstaller :\n-1 contour\nd’îlot en stainless d’une dimension de 4’ X 10’ X 12 pouces d’épais rempli de\nbéton de force 35 MPA.\n-8 ancrages ¾ ’’\npour lampadaire en T.\n-4 butoirs de\nprotection de 4’’ en acier galvanisé.\n8. Lampadaire\nen T\nLes lampadaires sont\nfournis par le Harnois Énergies.\n9. Dalle\nde béton dessus du réservoir incluant toutes les boites de services\nFabriquer une\ndalle de béton sur le dessus du réservoir incluant toutes les boîtes de service\nrequis, la dalle de béton aura une épaisseur de 8 pouces avec béton de force\nde 35 MPA avec treillis métallique et\nrode d’armature.\n10. Protection\ndu réservoir\nFournir et\ninstaller :\n-4 blocs de\nbéton pour protéger les tuyaux hors-sol sur le dessus du réservoir.\n11. Système\nde détection de fuite et pige électronique\nFournir et\ninstaller :\n-Moniteur EVO\nTS-600 avec imprimante ou détecteur de pige et de fuite électronique.\n-3 sondes de\nniveau de produits pour pige électronique.\n-3 sondes de\ndétection de fuite pour le puits d’accès.\n-1 sonde de\ndétection de fuite pour l’interstice du réservoir.\n-3 PLLD\nélectroniques pour les pompes submersibles.\n-Internet et\nport RS232.\n12. Distributrice\n(hors contrat)\nFourniture\net installation d’une distributrice à pression et i",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=d4f20f7f-05e0-40ba-929b-6e5ba34e5fef",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2026-12-16 Au plus tard 16:00 Heure légale du Québec",
+"adresseDepot": null,
+"ouverture": null,
+"adresseOuverture": null
+},
+"conditions": [
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec.",
+"Le fournisseur doit posséder un système qualité dans le domaine couvert par le contrat et qui est conforme à la norme ISO au moment de déposer son offre.",
+"Le fournisseur doit posséder une accréditation délivrée par le ministre de l’Environnement basée sur la norme ISO 17025 au moment de déposer son offre.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-12-04T14:37",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"béton"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"béton",
+"construction d"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"béton",
+"construction d"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"béton",
+"construction d"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la construction d'une station service autonome, impliquant la fourniture et l'installation de réservoirs, tuyauterie, pompes et la fabrication de tabliers et dalles en béton.",
+"pointsAttention": [
+"visite obligatoire",
+"délai court",
+"cote de sécurité",
+"milieu occupé",
+"contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet est centré sur les travaux de génie civil et de mécanique/plomberie, sans lien direct avec la maçonnerie ou la charpenterie/menuiserie.",
 "version": 3
 },
 "fermeArchive": true,

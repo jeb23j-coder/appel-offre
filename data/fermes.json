@@ -63272,5 +63272,211 @@
 },
 "fermeArchive": true,
 "fermeLe": "2026-12-16"
+},
+{
+"id": "178a7685-d1d4-4bbe-8ea7-b27b68032697",
+"numero": "1144-2026-054",
+"titre": "Restauration des ouvertures de la Maison Jean-Marie-Moreau",
+"organisme": "Municipalité régionale de comté de Marguerite-D'Youville",
+"regions": [
+"Montérégie"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "10",
+"surDemande": false,
+"fermeture": "2026-12-10T10:00",
+"publie": "2026-11-25T17:25",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles"
+],
+"description": "Contrat numéro 1144-2026-054 pour la Restauration des ouvertures de la Maison Jean-Marie-Moreau, Verchères\nLa MRC de Marguerite-D’Youville désire recevoir des soumissions pour des travaux de restauration de la Maison Jean-Marie-Moreau, située au 609 route Marie-Victorin, à Verchères. Plus précisément, la MRC souhaite faire procéder une portée des travaux qui consiste principalement à remplacer les fenêtres par de nouvelles fenêtres, contre-fenêtres et chambranles traditionnels en bois, à restaurer les capuchons de cheminées en tôle et à restaurer le parement de bois des pignons principaux et pignons et frontons des lucarnes.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=178a7685-d1d4-4bbe-8ea7-b27b68032697",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-10 Au plus tard 10:00 Heure légale du Québec",
+"adresseDepot": "609, route Marie-Victorin Verchères QC CAN J0L2R0",
+"ouverture": "2026-12-10 10:00 Heure légale du Québec",
+"adresseOuverture": "609, route Marie-Victorin Verchères QC CAN J0L2R0"
+},
+"conditions": [],
+"vuLe": "2026-11-25T18:28",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"parement",
+"cheminée",
+"restauration"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"parement",
+"cheminée",
+"restauration",
+"fenêtre",
+"bois"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"parement",
+"cheminée",
+"restauration",
+"fenêtre",
+"bois"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bois",
+"cheminée",
+"fenêtre",
+"parement",
+"restauration"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 75,
+"type": "Maçonnerie",
+"resume": "Le contrat concerne la restauration des ouvertures d'une maison, incluant le remplacement de fenêtres et contre-fenêtres en bois, la restauration des capuchons de cheminées en tôle, et la restauration du parement de bois des pignons et frontons.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "Go",
+"mode": "Soumission directe",
+"raison": "Le contrat implique clairement des travaux de menuiserie (fenêtres, chambranles) et de restauration de bois (parement, cheminées), ce qui correspond directement aux compétences de l'entreprise.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
+},
+{
+"id": "d4f20f7f-05e0-40ba-929b-6e5ba34e5fef",
+"numero": "2026-01",
+"titre": "Construction d'une station service autonome ",
+"organisme": "Le comité de développement de Saint-Marcel",
+"regions": [
+"Chaudière-Appalaches"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": null,
+"surDemande": false,
+"fermeture": "2026-12-16T16:00",
+"publie": "2026-12-03T16:22",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "1. Nouveau\nréservoir\nFournir et\ninstaller :\n-1 réservoir en acier double paroi\nd’une capacité de 50 000 litres compartimenté en 30000 litres pour l’ordinaire,\n10 000 litres pour le super et 10 000 litres pour le diésel.\n-Un puits de regard d’une\ndimension de 6 pouces.\n2. Nouvelle\ntuyauterie d’alimentation de la distributrice\nFournir et\ninstaller :\n-3 nouvelles\nlignes flexibles double paroi de type 150 ULC 971.\n-3 puits d’accès\nen polyéthylène.\n-Une boîte de\ncaptage profonde pour la distributrice.\n-Tous les\nraccords nécessaires et batardeaux.\n-Impacts valves,\nflexibles et barres stabilisatrices sous la distributrice.\n3. Nouvelle\ntuyauterie d’évent (pas de circulation sur le réservoir)\nFournir et\ninstaller :\n-3 montées d’évent en tuyau d’acier\ngalvanisé de 2 pouces avec 2 capuchons pare-étincelles vissés directement sur\nle réservoir incluant la partie hors-sol.\n-Une protection cathodique sur\ntuyauterie d’évent.\n4. Pompe\nsubmersible\nFournir et\ninstaller :\n-3 pompes\nsubmersibles de ¾ HP (ou l’équivalent) pour l’ordinaire, le super et le diésel.\n-3 PLLD\nélectroniques.\n-3 boîtes de\ncontrôle avec isolation.\n5. Nouveau\ntuyau de remplissage (pas de circulation sur le réservoir)\nFournir et\ninstaller :\n-3 nouveaux\ntuyaux en acier galvanisé de remplissage de 4 pouces.\n-3 nouvelles\nboîtes de remplissage hors-sol anti-déversement.\n- 1 valve\nanti-déversement sur chaque tuyau de remplissage.\n-Une protection\ncathodique sur la tuyauterie de remplissage.\n6. Tablier\nde béton\nFabriquer un\nnouveau tablier de béton d’une dimension de 12’ X 24’ X 6 pouces d’épais avec\ntreillis métallique et rode d’armature avec joint de dilatation, le béton de\nforce de 35 MPA avec un sceller à béton\npour une meilleure résistance.\n7. Îlot\nde pompes et butoir de 4 pouces\nFournir et\ninstaller :\n-1 contour\nd’îlot en stainless d’une dimension de 4’ X 10’ X 12 pouces d’épais rempli de\nbéton de force 35 MPA.\n-8 ancrages ¾ ’’\npour lampadaire en T.\n-4 butoirs de\nprotection de 4’’ en acier galvanisé.\n8. Lampadaire\nen T\nLes lampadaires sont\nfournis par le Harnois Énergies.\n9. Dalle\nde béton dessus du réservoir incluant toutes les boites de services\nFabriquer une\ndalle de béton sur le dessus du réservoir incluant toutes les boîtes de service\nrequis, la dalle de béton aura une épaisseur de 8 pouces avec béton de force\nde 35 MPA avec treillis métallique et\nrode d’armature.\n10. Protection\ndu réservoir\nFournir et\ninstaller :\n-4 blocs de\nbéton pour protéger les tuyaux hors-sol sur le dessus du réservoir.\n11. Système\nde détection de fuite et pige électronique\nFournir et\ninstaller :\n-Moniteur EVO\nTS-600 avec imprimante ou détecteur de pige et de fuite électronique.\n-3 sondes de\nniveau de produits pour pige électronique.\n-3 sondes de\ndétection de fuite pour le puits d’accès.\n-1 sonde de\ndétection de fuite pour l’interstice du réservoir.\n-3 PLLD\nélectroniques pour les pompes submersibles.\n-Internet et\nport RS232.\n12. Distributrice\n(hors contrat)\nFourniture\net installation d’une distributrice à pression et i",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=d4f20f7f-05e0-40ba-929b-6e5ba34e5fef",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2026-12-16 Au plus tard 16:00 Heure légale du Québec",
+"adresseDepot": null,
+"ouverture": null,
+"adresseOuverture": null
+},
+"conditions": [
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec.",
+"Le fournisseur doit posséder un système qualité dans le domaine couvert par le contrat et qui est conforme à la norme ISO au moment de déposer son offre.",
+"Le fournisseur doit posséder une accréditation délivrée par le ministre de l’Environnement basée sur la norme ISO 17025 au moment de déposer son offre.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-12-04T14:37",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"béton"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"béton",
+"construction d"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"béton",
+"construction d"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"béton",
+"construction d"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la construction d'une station service autonome, impliquant la fourniture et l'installation de réservoirs, tuyauterie, pompes et la fabrication de tabliers et dalles en béton.",
+"pointsAttention": [
+"visite obligatoire",
+"délai court",
+"cote de sécurité",
+"milieu occupé",
+"contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet est centré sur les travaux de génie civil et de mécanique/plomberie, sans lien direct avec la maçonnerie ou la charpenterie/menuiserie.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-16"
 }
 ]
