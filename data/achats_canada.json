@@ -1,70 +1,12 @@
 {
  "meta": {
-  "date": "2026-12-15T02:42",
+  "date": "2026-12-15T23:45",
   "source": "AchatsCanada (CanadaBuys), données ouvertes du gouvernement du Canada",
   "licence": "Licence du gouvernement ouvert – Canada",
   "url": "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
-  "lus": 988
+  "lus": 990
  },
  "avis": [
-  {
-   "id": "ac-WS5918290264-Doc5918342189",
-   "source": "Achats Canada",
-   "numero": "WS5918290264",
-   "titre": "Préavis d'approvisionnement - Certificateur indépendant pour le Projet de remplacement du pont Alexandra",
-   "organisme": "Ministère des Travaux publics et des Services gouvernementaux (SPAC)",
-   "regions": [
-    "Outaouais"
-   ],
-   "typeAvis": "Demande de propositions",
-   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "001",
-   "cautionSoumission": "Voir les documents",
-   "estimation": null,
-   "fermeture": "2026-12-15T14:00",
-   "publie": "2026-10-07",
-   "debutPrevu": "2027-10-31",
-   "categorie": "Fédéral – construction",
-   "unspsc": [
-    "Service de construction et de réparation de ponts",
-    "Génie du bâtiment"
-   ],
-   "livraison": [
-    "Région de la capitale nationale (RCN)"
-   ],
-   "contact": "Labossiere, David-Alexandre (SPAC/PSPC) (il-lui / he-him) · david-alexandre.labossiere@tpsgc-pwgsc.gc.ca",
-   "description": "Sa Majesté le Roi du chef du Canada, représenté par le ministre des Travaux publics et Services gouvernementaux Canada et exerçant ses activités sous le nom de Services publics et Approvisionnement Canada («SPAC» ou «Canada»), envisage un processus d'approvisionnement pour la prestation de services de Certificateur indépendant («CI») dans le cadre du Projet de remplacement du pont Alexandra (le «Projet»).\nLe présent préavis d'approvisionnement («PDA») a pour objet de fournir aux parties intéressées des informations préliminaires concernant le besoin et le processus d'approvisionnement envisagé pour l’obtention de services de CI dans le cadre du Projet (le «Processus d'approvisionnement»). Le présent PDA vise également à promouvoir une sensibilisation précoce du marché et la mobilisation des organisations qui possèdent les qualifications et l'expérience requises pour fournir des services de IC pour le Projet.\nLe présent PDA ne fait pas partie du Processus d'approvisionnement et ne constitue pas une demande de soumissions, une demande de propositions ou un engagement de la part du Canada à aller de l'avant avec le Processus d'approvisionnement. Aucune entente ou contrat ne sera conclu sur la base du présent PDA. Le Canada se réserve le droit de modifier, d'annuler, de suspendre ou de modifier la stratégie d'approvisionnement et les exigences envisagées à tout moment.",
-   "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110027700?anId=ANONYMOUS"
-  },
-  {
-   "id": "ac-cb-800-29484688",
-   "source": "Achats Canada",
-   "numero": "26-58165",
-   "titre": "Séparation des égouts sanitaires et pluviaux - Phase 4",
-   "organisme": "Conseil national de recherches du Canada (CNRC)",
-   "regions": [
-    "Montréal"
-   ],
-   "typeAvis": "Demande de propositions",
-   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "006",
-   "cautionSoumission": "Voir les documents",
-   "estimation": null,
-   "fermeture": "2026-12-15T14:00",
-   "publie": "2026-10-01",
-   "debutPrevu": "2027-01-01",
-   "categorie": "Fédéral – construction",
-   "unspsc": [
-    "Service d'asphaltage d'autoroutes et de routes",
-    "Service de construction de canalisations d'égout"
-   ],
-   "livraison": [
-    "Région de la capitale nationale (RCN)"
-   ],
-   "contact": "Jonathan Bullard · jonathan.bullard@nrc-cnrc.gc.ca",
-   "description": "La Conseil national de recherches Canada (CNRC) doit faire appel à un entrepreneur pour la réalisation des travaux de séparation des égouts sanitaires et pluviaux– Phase 4 à 1200 rue Montréal, Ottawa, Ontario K1A 0R6",
-   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-800-29484688"
-  },
   {
    "id": "ac-cb-741-68764105",
    "source": "Achats Canada",
@@ -179,17 +121,17 @@
    "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110028475?anId=ANONYMOUS"
   },
   {
-   "id": "ac-cb-112-78372178",
+   "id": "ac-cb-345-47503948",
    "source": "Achats Canada",
-   "numero": "9K001-S27-0117",
-   "titre": "Refit Mobilier de bureau Gaspésie",
+   "numero": "9K001-S27-0120",
+   "titre": "Refit Fauteuils de bureau",
    "organisme": "Agence de développement économique du Canada pour les régions du Québec (DEC)",
    "regions": [
     "Gaspésie–Îles-de-la-Madeleine"
    ],
    "typeAvis": "Demande de propositions",
    "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "003",
+   "modification": "005",
    "cautionSoumission": "Voir les documents",
    "estimation": null,
    "fermeture": "2026-12-17T14:00",
@@ -202,19 +144,19 @@
    ],
    "livraison": [
     "Québec",
-    "Québec (sauf RCN)",
     "Gaspésie–Îles-de-la-Madeleine",
-    "Gaspé"
+    "Gaspé",
+    "Québec (sauf RCN)"
    ],
    "contact": "Alexandre Parenteau · alexandre.parenteau@dec-ced.gc.ca · (438) 458-3156",
-   "description": "Le présent APM est émis conformément à l’arrangement en matière d’approvisionnement (AMA) no E60PQ-140003/D de TPSGC, et il concerne un besoin des catégories suivantes définies dans l’AMA :\r\n\r\n- Catégorie 1 : Système panneaux d’interconnexion et de poste de travail;\r\n- Catégorie 2 : Produits pour les surfaces de travail;\r\n- Catégorie 3 : Produits de classement et de rangement;\r\n- Catégorie 6 : Produits de collaboration.\r\n\r\nDéveloppement économique Canada pour les régions du Québec a un besoin d’acheter des produits d’ameublement et de les faire livrer et installer à Gaspé, Québec, Gaspésie-Îles-de-la-Madeleine avant le 15 mars 2027.\r\n\r\nLe présent APM concerne un besoin devant faire l’objet d’une demande de soumissions auprès des fournisseurs généraux (titulaires d’un AMA).\r\nToutefois, si 2 entreprises autochtones ou plus présentent une soumission, le marché est réservé dans le cadre de la SAEA (seules les entreprises autochtones qui ont présenté une soumission seraient évaluées).\r\n\r\nCe besoin comporte des exigences relatives à la sécurité. Pour obtenir de plus amples renseignements, consulter le document de demande de soumissions. \r\n\r\nLes ficher CAO seront fournis sur demande. Veuillez nous contacter à l'adresse suivante : approvisionnements@dec-ced.gc.ca et mettre en Cc alexandre.parenteau@dec-ced.gc.ca. Nous vous répondrons dans un délai de 24 heures.",
-   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-112-78372178"
+   "description": "Le présent APM est émis conformément à l’arrangement en matière d’approvisionnement (AMA) no E60PQ-120001/H de TPSGC, et il concerne un besoin des catégories suivantes définies dans l’AMA :\r\n\r\n- Catégorie Fauteuils de bureau\r\n\r\nDéveloppement économique Canada pour les régions du Québec a un besoin d’acheter des produits d’ameublement et de les faire livrer et installer à Gaspé, Québec, Gaspésie-Îles-de-la-Madeleine avant le 15 mars 2027.\r\n\r\nLe présent APM concerne un besoin devant faire l’objet d’une demande de soumissions auprès des fournisseurs généraux (titulaires d’un AMA). Toutefois, si 2 entreprises autochtones ou plus présentent une soumission, le marché est réservé dans le cadre de la SAEA (seules les entreprises autochtones qui ont présenté une soumission seraient évaluées).\r\n\r\nCe besoin ne comporte aucune exigence relative à la sécurité. Pour de plus amples renseignements, veuillez consulter le document de demande de soumissions",
+   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-345-47503948"
   },
   {
-   "id": "ac-cb-345-47503948",
+   "id": "ac-cb-112-78372178",
    "source": "Achats Canada",
-   "numero": "9K001-S27-0120",
-   "titre": "Refit Fauteuils de bureau",
+   "numero": "9K001-S27-0117",
+   "titre": "Refit Mobilier de bureau Gaspésie",
    "organisme": "Agence de développement économique du Canada pour les régions du Québec (DEC)",
    "regions": [
     "Gaspésie–Îles-de-la-Madeleine"
@@ -234,13 +176,13 @@
    ],
    "livraison": [
     "Québec",
-    "Gaspé",
     "Québec (sauf RCN)",
-    "Gaspésie–Îles-de-la-Madeleine"
+    "Gaspésie–Îles-de-la-Madeleine",
+    "Gaspé"
    ],
-   "contact": "Alexandre Parenteau · alexandre.parenteau@dec-ced.gc.ca · (438) 458-3156",
-   "description": "Le présent APM est émis conformément à l’arrangement en matière d’approvisionnement (AMA) no E60PQ-120001/H de TPSGC, et il concerne un besoin des catégories suivantes définies dans l’AMA :\r\n\r\n- Catégorie Fauteuils de bureau\r\n\r\nDéveloppement économique Canada pour les régions du Québec a un besoin d’acheter des produits d’ameublement et de les faire livrer et installer à Gaspé, Québec, Gaspésie-Îles-de-la-Madeleine avant le 15 mars 2027.\r\n\r\nLe présent APM concerne un besoin devant faire l’objet d’une demande de soumissions auprès des fournisseurs généraux (titulaires d’un AMA). Toutefois, si 2 entreprises autochtones ou plus présentent une soumission, le marché est réservé dans le cadre de la SAEA (seules les entreprises autochtones qui ont présenté une soumission seraient évaluées).\r\n\r\nCe besoin comporte des exigences relatives à la sécurité. Pour obtenir de plus amples renseignements, consulter le document de demande de soumissions.",
-   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-345-47503948"
+   "contact": "Alexandre Parenteau · alexandre.parenteau@dec-ced.gc.ca · (438) 458-3165",
+   "description": "Le présent APM est émis conformément à l’arrangement en matière d’approvisionnement (AMA) no E60PQ-140003/D de TPSGC, et il concerne un besoin des catégories suivantes définies dans l’AMA :\r\n\r\n- Catégorie 1 : Système panneaux d’interconnexion et de poste de travail;\r\n- Catégorie 2 : Produits pour les surfaces de travail;\r\n- Catégorie 3 : Produits de classement et de rangement;\r\n- Catégorie 6 : Produits de collaboration.\r\n\r\nDéveloppement économique Canada pour les régions du Québec a un besoin d’acheter des produits d’ameublement et de les faire livrer et installer à Gaspé, Québec, Gaspésie-Îles-de-la-Madeleine avant le 15 mars 2027.\r\n\r\nLe présent APM concerne un besoin devant faire l’objet d’une demande de soumissions auprès des fournisseurs généraux (titulaires d’un AMA).\r\nToutefois, si 2 entreprises autochtones ou plus présentent une soumission, le marché est réservé dans le cadre de la SAEA (seules les entreprises autochtones qui ont présenté une soumission seraient évaluées).\r\n\r\nCe besoin ne comporte aucune exigence relative à la sécurité. Pour de plus amples renseignements, veuillez consulter le document de demande de soumissions.\r\n\r\nLes ficher CAO seront fournis sur demande. Veuillez nous contacter à l'adresse suivante : approvisionnements@dec-ced.gc.ca et mettre en Cc alexandre.parenteau@dec-ced.gc.ca. Nous vous répondrons dans un délai de 24 heures.",
+   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-112-78372178"
   },
   {
    "id": "ac-cb-608-76914904",
@@ -273,8 +215,8 @@
     "Services spécialisés dans les installations électriques"
    ],
    "livraison": [
-    "Canada",
-    "Québec (sauf RCN)"
+    "Québec (sauf RCN)",
+    "Canada"
    ],
    "contact": "Rene Beauchamp · rene.beauchamp@hc-sc.gc.ca",
    "description": "Les travaux faisant l'objet du présent contrat comprennent, sans s’y limiter, la fourniture de\r\ntous les matériaux ( à l’exception des bornes de recharge VE), la main-d’oeuvre, l’outillage et\r\nles équipements pour effectuer l’installation de prises pour véhicules électriques, au bâtiment\r\nsitué au 1001, rue St-Laurent Ouest, Longueuil.\r\n\r\nIl y aura une visite des lieux le 26 novembre 2026 à 10 :00 am heure local. Les soumissionnaires intéressés doivent se rendre à l’entrée du 1001, Saint-Laurent, Longueuil, Qc.\r\nLa visite des lieux pour ce projet est facultative. Le représentant du soumissionnaire doit envoyer un courriel à rene.beauchamp@hc-sc.gc.ca au plus tard 48 heures avant la visite des lieux.",
@@ -347,19 +289,48 @@
     "Colombie-Britannique",
     "Ontario (sauf RCN)",
     "Canada",
+    "Alberta",
     "Terre-Neuve-et-Labrador",
     "Nouvelle-Écosse",
     "Île-du-Prince-Édouard",
     "Région de la capitale nationale (RCN)",
     "Nouveau-Brunswick",
+    "Manitoba",
     "Saskatchewan",
-    "Alberta",
-    "Québec (sauf RCN)",
-    "Manitoba"
+    "Québec (sauf RCN)"
    ],
    "contact": "Timothy Berg · timothy.berg@cra-arc.gc.ca · (343) 294-7324",
    "description": "L’Agence du revenu du Canada (ARC) a besoin de pièces et de main-d’œuvre (soutien technique, programmation, installation, service et entretien) sur demande pour son système de sécurité intégré (SSI) aux emplacements de l’ARC partout au Canada.\r\n\r\nL’ARC envisage de convertir jusqu’à 51 sites utilisant actuellement une combinaison de systèmes de détection d’intrusion de contrôle de sécurité numérique et de systèmes de contrôle d’accès Kantech en une plateforme unifiée de contrôle d’intrusion et d’accès Kantech. Le nombre de sites indiqué ci-dessous représente les plans de conversion actuels prévus de l’ARC à des fins de planification et d’estimation seulement et ne constitue pas un engagement à convertir un nombre précis de sites.\r\n\r\nL’ARC a besoin des biens et services mentionnés ci-dessus dans les régions suivantes :\r\n1. Région de la capitale nationale (RCN) – jusqu’à 11 sites identifiés pour une conversion potentielle ;\r\n2. Ontario – jusqu’à 13 sites identifiés pour une conversion potentielle ;\r\n3. Québec – jusqu’à un site identifiés pour une conversion potentielle ;\r\n4. Atlantique – jusqu’à 4 sites identifiés pour une conversion potentielle ; et\r\n5. Ouest – jusqu’à 22 sites identifiés pour une conversion potentielle.\r\n\r\nLes soumissionnaires peuvent présenter une soumission pour une (1) ou plusieurs régions identifiées dans la présente DDP.\r\n\r\nUne (1) seule soumission est requise, quel que soit le nombre de régions pour lesquelles le soumissionnaire présente une soumission. La soumission du soumissionnaire doit indiquer clairement chaque région pour laquelle il propose de fournir les biens et services requis. Pour chaque soumission par région, le soumissionnaire doit fournir tous les renseignements exigés par la présente DDP, y compris les renseignements techniques, les renseignements sur les ressources et les prix propres à la région, dans le format prescrit dans les documents de demande de soumissions.\r\n\r\nLe besoin, l’expérience de projet, la certification, la qualification de l’entreprise ou d’autres éléments de la soumission qui ne sont pas propres à une région ne doivent être soumis qu’une seule fois et seront évalués pour toutes les régions incluses dans la soumission du soumissionnaire.\r\n\r\nSoumissions pour plusieurs régions :\r\nLes exigences propres à une région seront évaluées uniquement pour la région concernée. Les exigences qui ne sont pas propres à une région seront évaluées une fois et s’appliqueront à toutes les régions incluses dans la soumission du soumissionnaire.\r\n\r\nL’ARC évaluera chaque région de façon indépendante. Lorsqu’un soumissionnaire ne satisfait pas à une exigence propre à une région, l’ARC peut déclarer la soumission non recevable pour cette région seulement.\r\n\r\nIl est entendu que le fait de déterminer qu’une soumission est non recevable pour une (1) région ne rendra pas en soi la soumission du soumissionnaire non recevable pour toute autre région pour laquelle une soumission a été présentée, pourvu que toutes les exigences applicables à ces régions soient respectées.\r\n\r\nL’ARC a l’intention d’attribuer jusqu’à cinq (5) contrats pour répondre à ce besoin. Un soumissionnaire peut se voir attribuer un contrat pour une (1) région, plusieurs régions ou les cinq (5) régions. La durée du ou des contrats subséquents sera de trois (3) années fermes. Le ou les contrats comprendront quatre (4) options irrévocables d’un an pour en prolonger la durée. Le ou les contrats comprendront également des dispositions permettant à l’ARC d’ajouter, de supprimer ou de modifier des produits et des sites.\r\n\r\nUne soumission doit respecter les exigences de la demande de soumissions et satisfaire à tous les critères d’évaluation obligatoires pour être déclarée recevable. Pour chaque région, la soumission recevable ayant obtenu la note combinée la plus élevée pour le mérite technique et le prix sera recommandée pour l’attribution d’un contrat. Chaque région sera évaluée séparément. Lorsqu’un même soumissionnaire est classé au premier rang pour plusieurs régions, l’ARC attribuera un seul contrat couvrant les régions pour lesquelles ce soumissionnaire est le soumissionnaire recevable le mieux classé.\r\n\r\nLe Processus de conformité des soumissions et de correction (PCSC) défini dans la partie 4.2 s'appliquera.\r\n\r\nLes documents de proposition et les renseignements à l’appui doivent être présentés en français ou en anglais.\r\n\r\nLes questions doivent être adressées par écrit à l’autorité contractante par courriel : Timothy.Berg@cra-arc.gc.ca\r\n\r\nLes soumissions doivent être soumises en utilisant le service « Connect » fourni par la Société canadienne des postes. Lors de la réponse, la proposition DOIT être remise à :\r\n\r\nAgence du revenu du Canada\r\nUnité de réception des soumissions \r\nBRUg@cra-arc.gc.ca\r\n\r\nLes soumissions ne seront pas acceptées si elles sont envoyées directement à cette adresse courriel. Cette adresse électronique doit être utilisée pour demander à l’Agence d’ouvrir une conversation Connexion postel, comme indiqué dans les instructions uniformisées 2003. Les soumissionnaires ne doivent pas utiliser leur propre contrat de licence pour le service Connexion postel pour entamer une conversation Connexion postel avec l’Agence.\r\n\r\nL’Agence se réserve le droit de négocier avec les fournisseurs au sujet de tout approvisionnement.\r\n\r\nDes exigences en matière de sécurité sont associées à cette exigence. Pour des renseignements supplémentaires, consulter le document de demande de soumissions.\r\n\r\nLe présent approvisionnement est assujetti au Programme de contrats fédéraux (PCF) pour l’équité en matière d’emploi.\r\n\r\nLa présente demande de soumissions 1000536720/B annulé et remplace le numéro de la demande de soumissions précédente 1000536720/A datée du 2026-03-27 avec date de clôture 2026-05-19 à 14 h HAE.\r\n\r\nCette demande de soumissions est ouverte uniquement aux fournisseurs canadiens et aux fournisseurs d'un partenaire commercial applicable. Pour de plus amples renseignements, consultez le ",
    "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-435-94227930"
+  },
+  {
+   "id": "ac-WS5940349738-Doc5940371210",
+   "source": "Achats Canada",
+   "numero": "WS5940349738",
+   "titre": "modernisation des ascenseurs, situé au 580, rue Booth",
+   "organisme": "Ministère des Travaux publics et des Services gouvernementaux (SPAC)",
+   "regions": [
+    "Outaouais"
+   ],
+   "typeAvis": "Demande de propositions",
+   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
+   "modification": "000",
+   "cautionSoumission": "Voir les documents",
+   "estimation": null,
+   "fermeture": "2027-01-06T14:00",
+   "publie": "2026-12-14",
+   "debutPrevu": null,
+   "categorie": "Fédéral – construction",
+   "unspsc": [
+    "Élévateurs",
+    "Services de construction de bâtiments agricoles"
+   ],
+   "livraison": [
+    "Région de la capitale nationale (RCN)"
+   ],
+   "contact": "Sullivan, Patrick (SPAC/PSPC) (il-lui / he-him) · patrick.sullivan@tpsgc-pwgsc.gc.ca",
+   "description": "DESCRIPTION DU PROJETCe projet consiste àModernisation des ascenseurs dans la tour de bureaux du 580, rue Booth. Les travaux doivent être achevés 84 semaines après l'attribution du contrat.DEMANDES DE RENSEIGNEMENTSToutes les demandes de renseignements et les autres communications ayant trait à la demande de soumissions doivent être adressées uniquement à l’autorité contractante dont le nom est indiqué dans la demande de soumissions, au moyen de l’onglet « Messages de l’événement » dans AchatsCanada (SAP Ariba). Le défaut de se conformer à cette exigence pourrait avoir pour conséquence que la soumission soit déclarée non recevable.",
+   "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110034103?anId=ANONYMOUS"
   },
   {
    "id": "ac-WS6010667497-Doc6010667572",
@@ -388,35 +359,6 @@
    "contact": "Angell, Robert (SPAC/PSPC) · robert.angell@tpsgc-pwgsc.gc.ca",
    "description": "Ce marché fait l'objet d'un processus concurrentiel réservé exclusivement aux titulaires de l'accord d'approvisionnement pour les entrepreneurs généraux et les corps de métier spécialisés (GCSA) qui sont qualifiés pour le volet. Les travaux consistent généralement en des services de construction pour le projet décrit dans les documents de sollicitation, incluant toute la main-d'œuvre, les matériaux, l'équipement, la supervision et les services connexes nécessaires à la réalisation des travaux requis. Si vous souhaitez devenir un fournisseur qualifié dans le cadre du GCSA, vous pouvez consulter tous les documents pertinents au : RFSA – Services d'entrepreneur général et de corps de métier spécialisés – Avis d'appel d'offres sur CanadaBuys.\n \nLe projet consiste en une rénovation complète des locaux à bureaux, avec l'installation de murs insonorisés, une nouvelle peinture, du nouveau tapis.",
    "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/WS6010667497-Doc6010667572"
-  },
-  {
-   "id": "ac-cb-776-64300264",
-   "source": "Achats Canada",
-   "numero": "NCC-DC-001-RFSQ",
-   "titre": "Refection Pont de la promenade Rockcliffe et du Passage superieur du chemin Richmond KZM",
-   "organisme": "Commission de la capitale nationale (CCN)",
-   "regions": [
-    "Outaouais"
-   ],
-   "typeAvis": "Demande pour un arrangement en matière d’approvisionnement",
-   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "001",
-   "cautionSoumission": "Voir les documents",
-   "estimation": null,
-   "fermeture": "2027-01-07T14:00",
-   "publie": "2026-12-03",
-   "debutPrevu": "2027-02-22",
-   "categorie": "Fédéral – construction",
-   "unspsc": [
-    "Service de construction et de réparation de ponts"
-   ],
-   "livraison": [
-    "Ottawa",
-    "Région de la capitale nationale (RCN)"
-   ],
-   "contact": "Fatou Faye · contracts@ncc-ccn.ca · 613000000",
-   "description": "La CCN souhaite établir une liste d’entrepreneurs en construction qualifiés admissibles à participer à deux demandes de prix (DP) subséquentes sur invitation distinctes pour la réfection de ponts : (1) le passage supérieur du chemin Richmond à la Kichi Zibi Mikan (KZM) et (2) le pont de la promenade Rockcliffe sur la promenade Sir-George-Étienne-Cartier.Cette première étape vise à évaluer l’expérience des entrepreneurs, les qualifications du personnel clé proposé ainsi que les approches préconisées en matière d’exécution des travaux, de santé et sécurité, de protection de l’environnement et de contrôle de la qualité. Aucun prix n’est demandé dans le cadre du présent appel de présélection. Tous les répondants qui obtiendront les notes techniques minimales requises pour chacun des critères applicables ainsi qu’une note globale minimale de 70 points sur 100 seront présélectionnés pour les deux demandes de prix envisagées. Chaque demande de prix subséquente devrait être évaluée en fonction de la conformité aux exigences et du prix soumis, et le contrat devrait être attribué au soumissionnaire conforme ayant présenté le prix le plus bas, conformément aux modalités qui y seront précisées. Aucun contrat n’est attribué dans le cadre du présent appel de présélection.Le répondant doit être une entité unique.",
-   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-776-64300264"
   },
   {
    "id": "ac-WS5812890038-Doc5996603432",
@@ -477,6 +419,35 @@
    "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110033567?anId=ANONYMOUS"
   },
   {
+   "id": "ac-cb-776-64300264",
+   "source": "Achats Canada",
+   "numero": "NCC-DC-001-RFSQ",
+   "titre": "Refection Pont de la promenade Rockcliffe et du Passage superieur du chemin Richmond KZM",
+   "organisme": "Commission de la capitale nationale (CCN)",
+   "regions": [
+    "Outaouais"
+   ],
+   "typeAvis": "Demande pour un arrangement en matière d’approvisionnement",
+   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
+   "modification": "002",
+   "cautionSoumission": "Voir les documents",
+   "estimation": null,
+   "fermeture": "2027-01-07T14:00",
+   "publie": "2026-12-03",
+   "debutPrevu": "2027-02-22",
+   "categorie": "Fédéral – construction",
+   "unspsc": [
+    "Service de construction et de réparation de ponts"
+   ],
+   "livraison": [
+    "Ottawa",
+    "Région de la capitale nationale (RCN)"
+   ],
+   "contact": "Fatou Faye · contracts@ncc-ccn.ca · 613000000",
+   "description": "La CCN souhaite établir une liste d’entrepreneurs en construction qualifiés admissibles à participer à deux demandes de prix (DP) subséquentes sur invitation distinctes pour la réfection de ponts : (1) le passage supérieur du chemin Richmond à la Kichi Zibi Mikan (KZM) et (2) le pont de la promenade Rockcliffe sur la promenade Sir-George-Étienne-Cartier.Cette première étape vise à évaluer l’expérience des entrepreneurs, les qualifications du personnel clé proposé ainsi que les approches préconisées en matière d’exécution des travaux, de santé et sécurité, de protection de l’environnement et de contrôle de la qualité. Aucun prix n’est demandé dans le cadre du présent appel de présélection. Tous les répondants qui obtiendront les notes techniques minimales requises pour chacun des critères applicables ainsi qu’une note globale minimale de 70 points sur 100 seront présélectionnés pour les deux demandes de prix envisagées. Chaque demande de prix subséquente devrait être évaluée en fonction de la conformité aux exigences et du prix soumis, et le contrat devrait être attribué au soumissionnaire conforme ayant présenté le prix le plus bas, conformément aux modalités qui y seront précisées. Aucun contrat n’est attribué dans le cadre du présent appel de présélection.Le répondant doit être une entité unique.",
+   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-776-64300264"
+  },
+  {
    "id": "ac-cb-750-47438441",
    "source": "Achats Canada",
    "numero": "9F030-20260208/A",
@@ -487,7 +458,7 @@
    ],
    "typeAvis": "Demande de propositions",
    "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "000",
+   "modification": "002",
    "cautionSoumission": "Voir les documents",
    "estimation": null,
    "fermeture": "2027-01-08T14:00",
@@ -502,37 +473,8 @@
     "Montréal"
    ],
    "contact": "Johnathon Gillis · johnathon.gillis@asc-csa.gc.ca · 15144980523",
-   "description": "L’Agence spatiale canadienne (ASC) souhaite obtenir des services d’exploitation et d’entretien des systèmes mécaniques et de plomberie au Centre spatial John-H.-Chapman (CSJC), situé au 6767, route de l’Aéroport, Longueuil (Québec), Canada.\r\n\r\nLe CSJC est une installation d’environ 30 000 mètres carrés comprenant des espaces de bureaux, des laboratoires, une centrale thermique, un centre de contrôle et d’autres installations spécialisées.\r\n\r\nL’objectif du contrat est d’assurer l’exploitation et l’entretien sécuritaires, fiables et continus des systèmes mécaniques et de plomberie du site, notamment les systèmes de chauffage, de refroidissement, de traitement de l’air et de traitement de l’eau, ainsi que les équipements connexes.\r\n\r\nLe contrat est axé sur le rendement, le Canada définissant les résultats attendus et les normes de service à respecter. L’entrepreneur sera responsable de fournir le personnel qualifié, la supervision, les ressources, les outils, l’équipement et les méthodes de travail nécessaires pour satisfaire aux exigences du contrat, à l’exception de l’équipement expressément désigné comme étant fourni par le Canada.\r\n\r\nLa portée des travaux comprend également les bâtiments auxiliaires ainsi que les systèmes mécaniques et de plomberie connexes désignés dans le contrat.",
+   "description": "L’Agence spatiale canadienne (ASC) souhaite obtenir des services d’exploitation et d’entretien des systèmes mécaniques et de plomberie au Centre spatial John-H.-Chapman (CSJC), situé au 6767, route de l’Aéroport, Longueuil (Québec), Canada.\r\n\r\nLe CSJC est une installation d’environ 30 000 mètres carrés comprenant des espaces de bureaux, des laboratoires, une centrale thermique, un centre de contrôle et d’autres installations spécialisées.\r\n\r\nL’objectif du contrat est d’assurer l’exploitation et l’entretien sécuritaires, fiables et continus des systèmes mécaniques et de plomberie du site, notamment les systèmes de chauffage, de refroidissement, de traitement de l’air et de traitement de l’eau, ainsi que les équipements connexes.\r\n\r\nLe contrat est axé sur le rendement, le Canada définissant les résultats attendus et les normes de service à respecter. L’entrepreneur sera responsable de fournir le personnel qualifié, la supervision, les ressources, les outils, l’équipement et les méthodes de travail nécessaires pour satisfaire aux exigences du contrat, à l’exception de l’équipement expressément désigné comme étant fourni par le Canada.\r\n\r\nLa portée des travaux comprend également les bâtiments auxiliaires ainsi que les systèmes mécaniques et de plomberie connexes désignés dans le contrat.\r\n------------------------------------------------------------------------------------\r\n\r\nMOD001 – Les questions et réponses portant sur l’ensemble des questions reçues à ce jour ont été publiées dans le cadre de la demande de soumissions.",
    "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-750-47438441"
-  },
-  {
-   "id": "ac-cb-254-69191977",
-   "source": "Achats Canada",
-   "numero": "5P300-26-0204/A",
-   "titre": "Entretrien des Pelouses Cartier-Brébeuf",
-   "organisme": "Agence Parcs Canada (PC)",
-   "regions": [
-    "Capitale-Nationale"
-   ],
-   "typeAvis": "Demande de propositions",
-   "methode": "Concurrentielle - Traditionnelle",
-   "modification": "000",
-   "cautionSoumission": "Voir les documents",
-   "estimation": null,
-   "fermeture": "2027-01-14T14:00",
-   "publie": "2026-12-11",
-   "debutPrevu": "2027-04-01",
-   "categorie": "Fédéral – construction",
-   "unspsc": [
-    "Services de paysager"
-   ],
-   "livraison": [
-    "Canada",
-    "Québec"
-   ],
-   "contact": "Mathieu Paquette · mathieu.paquette@pc.gc.ca · 438342-2941",
-   "description": "5P300-26-0204/A Entretrien des Pelouses Cartier-Brébeuf\r\n\r\n\r\nLES SOUMISSIONS REÇUES PAR FAX ET PAR COURRIER ÉLECTRONIQUE SERONT ACCEPTÉES COMME OFFICIELLES. \r\n\r\nACTUELLEMENT, PARCS CANADA N'ACCEPTE PAS LES SOUMISSIONS VIA SAP ARIBA, VOUS DEVEZ SOUMETTRE VOTRE OFFRE PAR TÉLÉCOPIEUR OU PAR COURRIEL COMME QU’INDIQUÉ DANS LE DOCUMENT DE SOLLICITATION. \r\n\r\nLES SOUMISSIONS REÇUES EN PERSONNE OU PAR COURRIER NE SERONT PAS ACCEPTÉES.\r\n\r\nLa seule adresse électronique acceptable pour les réponses aux demandes de soumissions est soumissionsest-bidseast@pc.gc.ca. Les soumissions soumises par courrier électronique directement à l'autorité contractante ou à une adresse électronique autre que soumissionsest-bidseast@pc.gc.ca ne seront pas acceptées. \r\n\r\nLa seule transmission par télécopieur acceptable pour les réponses aux demandes de soumissions est le 1-877-558-2349.\r\n\r\nLa taille maximale du fichier de courrier électronique que Parcs Canada est en mesure de recevoir est de 15 mégaoctets. Le soumissionnaire est responsable de toute erreur attribuable à la transmission ou à la réception de la soumission envoyée par courriel en raison de la taille du fichier. \r\n\r\nLe soumissionnaire doit être conscient de la taille du courriel dans son ensemble, et pas seulement des pièces jointes. Veuillez prendre en considération que certaines pièces jointes, lorsqu'elles sont envoyées, peuvent être redimensionnées pendant le transfert du courriel. Si la taille du courriel est trop importante, le soumissionnaire doit envoyer l'offre dans plusieurs courriels correctement étiquetés avec le numéro de la demande, le nom du projet, et indiquer combien de courriels sont inclus (ex. 1 de 2).\r\n\r\nLes courriels contenant des liens vers les documents de demandes de soumissions ne seront pas acceptés. Les documents de demandes de soumissions doivent être envoyés sous forme de pièces jointes aux courriels.\r\n\r\n\r\nBESOIN \r\n\r\nLe Canada cherche à obtenir des offres pour fournir l’entretien des pelouses du lieu historique national du Canada Cartier-Brébeuf à Parcs Canada.\r\n\r\n\r\nPÉRIODE DU CONTRAT / DATE DE LIVRAISON \r\n\r\nLa Période du contrat est du 1 avril 2027 au 31 mars 2030 inclusivement avec option de prolongation du Contrat pour au plus trois (3) périodes supplémentaires d’une (1) année chacune.\r\n\r\n\r\n\r\n\r\n\r\n\r\nVISITE FACULTATIVE DES LIEUX\r\n\r\na. Visite facultative des lieux. Le Canada recommande aux Offrants de visiter les lieux. La visite facultative des lieux aura lieu au parc Cartier Brébeuf : 175, rue de l'Espinay, Québec (QC) G1L 2H7, le 18 décembre 2026, et commencera à 10 :00 am. \r\nb. Communication avec autorité contractante. Pour participer à la visite des lieux, les Offrants doivent communiquer avec autorité contractante au plus tard le 17 décembre 2026 pour confirmer leur présence et fournir le nom de leur(s) représentant(s). Le Canada pourrait demander aux Offrants de signer une feuille de présence. Les Offrants qui ne prendront pas part à la visite n'auront pas la possibilité d'avoir un autre rendez-vous, mais pourront quand même soumettre une offre.\r\n\r\n\r\n\r\n\r\nDEMANDES DE RENSEIGNEMENTS\r\n\r\nLes demandes de renseignements de nature technique et contractuelle doivent être présentées à l’autorité contractante.\r\n\r\nLes demandes de renseignements concernant la présente demande de soumissions doivent être présentées par écrit et devraient être reçues au plus tard dans les cing (5) jours civiles précédents la date de clôture de la demande de soumissions pour accorder suffisamment de temps pour y répondre. Les demandes de renseignements reçues après ce délai risquent de NE PAS recevoir une réponse.\r\n\r\n\r\nRENSEIGNEMENTS \r\n\r\nLe Règlement sur les parcs nationaux exige que tous les travaux soient effectués en conformité avec les ordonnances, les lois, les règles et les règlements liés à la Loi sur les parcs nationaux.\r\n\r\nLes entrepreneurs qui s’estiment qualifiés pour offrir les services en question et qui ont l’intention de présenter une soumission doivent obtenir les documents d’appel d’offres auprès du service d’appels d’offres électroniques du gouvernement à http://canadabuys.canada.ca/fr/occasions-de-marche. Par ailleurs, ils pourront se procurer, par ce service, tout addenda éventuel. Les entreprises qui choisissent de préparer leur offre en se fondant sur des documents provenant d’autres sources le font à leurs propres risques. Les soumissions tardives ne seront pas prises en considération.\r\n\r\nL’État se réserve le droit de négocier avec les fournisseurs les conditions de tout marché.\r\n\r\nLes documents peuvent être soumis dans l’une ou l’autre des langues officielles. Parcs Canada a mis tous les efforts possibles pour présenter des documents équivalents dans les deux langues officielles, toutefois, si vous trouvez des différences entre les documents anglais et les documents français, s.v.p. veuillez aviser l’agent au contrat dont le nom apparaît sur cette opportunité, le plus tôt possible pour que nous remédiions à la situation.",
-   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-254-69191977"
   },
   {
    "id": "ac-cb-301-34318302",
@@ -598,6 +540,35 @@
    "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-378-33439647"
   },
   {
+   "id": "ac-cb-254-69191977",
+   "source": "Achats Canada",
+   "numero": "5P300-26-0204/A",
+   "titre": "Entretrien des Pelouses Cartier-Brébeuf",
+   "organisme": "Agence Parcs Canada (PC)",
+   "regions": [
+    "Capitale-Nationale"
+   ],
+   "typeAvis": "Demande de propositions",
+   "methode": "Concurrentielle - Traditionnelle",
+   "modification": "001",
+   "cautionSoumission": "Voir les documents",
+   "estimation": null,
+   "fermeture": "2027-01-14T14:00",
+   "publie": "2026-12-11",
+   "debutPrevu": "2027-04-01",
+   "categorie": "Fédéral – construction",
+   "unspsc": [
+    "Services de paysager"
+   ],
+   "livraison": [
+    "Canada",
+    "Québec"
+   ],
+   "contact": "Mathieu Paquette · mathieu.paquette@pc.gc.ca · 438342-2941",
+   "description": "5P300-26-0204/A Entretrien des Pelouses Cartier-Brébeuf\r\n\r\n\r\nLES SOUMISSIONS REÇUES PAR FAX ET PAR COURRIER ÉLECTRONIQUE SERONT ACCEPTÉES COMME OFFICIELLES. \r\n\r\nACTUELLEMENT, PARCS CANADA N'ACCEPTE PAS LES SOUMISSIONS VIA SAP ARIBA, VOUS DEVEZ SOUMETTRE VOTRE OFFRE PAR TÉLÉCOPIEUR OU PAR COURRIEL COMME QU’INDIQUÉ DANS LE DOCUMENT DE SOLLICITATION. \r\n\r\nLES SOUMISSIONS REÇUES EN PERSONNE OU PAR COURRIER NE SERONT PAS ACCEPTÉES.\r\n\r\nLa seule adresse électronique acceptable pour les réponses aux demandes de soumissions est soumissionsest-bidseast@pc.gc.ca. Les soumissions soumises par courrier électronique directement à l'autorité contractante ou à une adresse électronique autre que soumissionsest-bidseast@pc.gc.ca ne seront pas acceptées. \r\n\r\nLa seule transmission par télécopieur acceptable pour les réponses aux demandes de soumissions est le 1-877-558-2349.\r\n\r\nLa taille maximale du fichier de courrier électronique que Parcs Canada est en mesure de recevoir est de 15 mégaoctets. Le soumissionnaire est responsable de toute erreur attribuable à la transmission ou à la réception de la soumission envoyée par courriel en raison de la taille du fichier. \r\n\r\nLe soumissionnaire doit être conscient de la taille du courriel dans son ensemble, et pas seulement des pièces jointes. Veuillez prendre en considération que certaines pièces jointes, lorsqu'elles sont envoyées, peuvent être redimensionnées pendant le transfert du courriel. Si la taille du courriel est trop importante, le soumissionnaire doit envoyer l'offre dans plusieurs courriels correctement étiquetés avec le numéro de la demande, le nom du projet, et indiquer combien de courriels sont inclus (ex. 1 de 2).\r\n\r\nLes courriels contenant des liens vers les documents de demandes de soumissions ne seront pas acceptés. Les documents de demandes de soumissions doivent être envoyés sous forme de pièces jointes aux courriels.\r\n\r\n\r\nBESOIN \r\n\r\nLe Canada cherche à obtenir des offres pour fournir l’entretien des pelouses du lieu historique national du Canada Cartier-Brébeuf à Parcs Canada.\r\n\r\n\r\nPÉRIODE DU CONTRAT / DATE DE LIVRAISON \r\n\r\nLa Période du contrat est du 1 avril 2027 au 31 mars 2030 inclusivement avec option de prolongation du Contrat pour au plus trois (3) périodes supplémentaires d’une (1) année chacune.\r\n\r\n\r\n\r\n\r\n\r\n\r\nVISITE FACULTATIVE DES LIEUX\r\n\r\na. Visite facultative des lieux. Le Canada recommande aux Offrants de visiter les lieux. La visite facultative des lieux aura lieu au parc Cartier Brébeuf : 175, rue de l'Espinay, Québec (QC) G1L 2H7, le 18 décembre 2026, et commencera à 10 :00 am. \r\nb. Communication avec autorité contractante. Pour participer à la visite des lieux, les Offrants doivent communiquer avec autorité contractante au plus tard le 17 décembre 2026 pour confirmer leur présence et fournir le nom de leur(s) représentant(s). Le Canada pourrait demander aux Offrants de signer une feuille de présence. Les Offrants qui ne prendront pas part à la visite n'auront pas la possibilité d'avoir un autre rendez-vous, mais pourront quand même soumettre une offre.\r\n\r\n\r\n\r\n\r\nDEMANDES DE RENSEIGNEMENTS\r\n\r\nLes demandes de renseignements de nature technique et contractuelle doivent être présentées à l’autorité contractante.\r\n\r\nLes demandes de renseignements concernant la présente demande de soumissions doivent être présentées par écrit et devraient être reçues au plus tard dans les cing (5) jours civiles précédents la date de clôture de la demande de soumissions pour accorder suffisamment de temps pour y répondre. Les demandes de renseignements reçues après ce délai risquent de NE PAS recevoir une réponse.\r\n\r\n\r\nRENSEIGNEMENTS \r\n\r\nLe Règlement sur les parcs nationaux exige que tous les travaux soient effectués en conformité avec les ordonnances, les lois, les règles et les règlements liés à la Loi sur les parcs nationaux.\r\n\r\nLes entrepreneurs qui s’estiment qualifiés pour offrir les services en question et qui ont l’intention de présenter une soumission doivent obtenir les documents d’appel d’offres auprès du service d’appels d’offres électroniques du gouvernement à http://canadabuys.canada.ca/fr/occasions-de-marche. Par ailleurs, ils pourront se procurer, par ce service, tout addenda éventuel. Les entreprises qui choisissent de préparer leur offre en se fondant sur des documents provenant d’autres sources le font à leurs propres risques. Les soumissions tardives ne seront pas prises en considération.\r\n\r\nL’État se réserve le droit de négocier avec les fournisseurs les conditions de tout marché.\r\n\r\nLes documents peuvent être soumis dans l’une ou l’autre des langues officielles. Parcs Canada a mis tous les efforts possibles pour présenter des documents équivalents dans les deux langues officielles, toutefois, si vous trouvez des différences entre les documents anglais et les documents français, s.v.p. veuillez aviser l’agent au contrat dont le nom apparaît sur cette opportunité, le plus tôt possible pour que nous remédiions à la situation.",
+   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-254-69191977"
+  },
+  {
    "id": "ac-WS5939058772-Doc5967370568",
    "source": "Achats Canada",
    "numero": "WS5939058772",
@@ -625,6 +596,34 @@
    "contact": "Cloutier, Annabelle (SPAC/PSPC) (elle-la / she-her) · annabelle.cloutier@tpsgc-pwgsc.gc.ca",
    "description": "TPSGC, au nom de Pêches et Océans Canada – Ports pour petits bateaux (MPO-PPB) publie cette demande de soumissions pour la construction d’un nouveau havre à Natashquan. Tous les détails relatifs au besoin se trouvent dans l’invitation à soumissionner.",
    "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032207?anId=ANONYMOUS"
+  },
+  {
+   "id": "ac-cb-162-50094669",
+   "source": "Achats Canada",
+   "numero": "10252066",
+   "titre": "Services de soutien électrique",
+   "organisme": "Ministère du Patrimoine canadien (PCH)",
+   "regions": [
+    "Outaouais"
+   ],
+   "typeAvis": "Demande d’offre à commandes",
+   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
+   "modification": "000",
+   "cautionSoumission": "Voir les documents",
+   "estimation": null,
+   "fermeture": "2027-01-29T14:00",
+   "publie": "2026-12-14",
+   "debutPrevu": null,
+   "categorie": "Fédéral – construction",
+   "unspsc": [
+    "Services électriques"
+   ],
+   "livraison": [
+    "Région de la capitale nationale (RCN)"
+   ],
+   "contact": "Martin Lafleur · contrats-contracting@pch.gc.ca · (000) 000-0000",
+   "description": "Le Ministère du Patrimoine canadien cherche à obtenir des offres pour fournir des services de soutien électrique dans le cadre de divers événements et projets dans la région de la capitale nationale. Il peut s’agir d’événements qui se répètent d’une année à l’autre ou d’événements spéciaux ponctuels qui se produisent « au fur et à mesure des besoins ». Jusqu’à deux (2) offres à commandes pour ces services peuvent être émises.",
+   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-162-50094669"
   },
   {
    "id": "ac-cb-189-50499867",
@@ -685,8 +684,8 @@
     "Services de location et de crédit-bail de machinerie et de matériel de construction"
    ],
    "livraison": [
-    "Canada",
-    "Québec (sauf RCN)"
+    "Québec (sauf RCN)",
+    "Canada"
    ],
    "contact": "Marc-Antoine Cuerrier · marc-antoine.cuerrier@bgis.com · (343) 571-8867",
    "description": "Avis#1\r\nLes documents suivants sont publiés à titre d'information générale: \r\n\r\nPresentation: Optional Information Session \r\nNom du document: \r\nRFP BCH2026-250-01 Optional Information Session EN BCH 2026-12-07.PDF \r\n\r\nPrésentation: Session d’information facultative \r\nNom du document: \r\nDDP BCH2026-250-01 Session d’Information facultative FR MC 2026-12-07.PDF",
