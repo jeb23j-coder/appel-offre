@@ -27125,7 +27125,20 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 30,
+"type": "Hors sujet",
+"resume": "Le projet consiste à remplacer des fenêtres, le revêtement métallique et l'étanchéité des fondations d'une école. La durée prévue est de 2 mois et le montant estimé est de 740 000 $.",
+"pointsAttention": [
+"visite facultative est prévue",
+"toutes les soumissionnaires seront réputés avoir visité les lieux"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet concerne principalement le remplacement de fenêtres et l'étanchéité des fondations, ce qui n'est pas le cœur de métier de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "a12c55b7-ed60-4376-87f1-bd151e8fd15b",
@@ -27204,7 +27217,19 @@
 "réhabilitation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux de réhabilitation complète de deux convoyeurs à boues pour le Service de l'Eau de Montréal. La durée prévue est de 13 mois.",
+"pointsAttention": [
+"Visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne des travaux d'infrastructure (convoyeurs à boues) et n'implique ni maçonnerie, ni charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "4e1641f3-d7e3-4d20-bf07-97c0216c6a86",
@@ -27288,7 +27313,21 @@
 "réhabilitation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 70,
+"type": "Maçonnerie",
+"resume": "Le mandat concerne la réhabilitation des infrastructures au site de Pointe-à-la-Renommée, avec une durée prévue de 12 mois. Les mots-clés indiquent une attention portée à l'enveloppe et à la réhabilitation.",
+"pointsAttention": [
+"Délai de soumission strict (2 février 2027 à 14 h).",
+"Exigence de garantie de soumission (cautionnement).",
+"Montant estimé non publié."
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le mandat est une réhabilitation d'infrastructures qui implique probablement des travaux de maçonnerie et/ou de structure, ce qui correspond à l'intérêt principal de l'entreprise.",
+"version": 3
+}
 },
 {
 "id": "95a21c27-cde0-407a-b2cb-b0ad534c776e",
@@ -27371,7 +27410,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement de la chaudière électrique d'une école secondaire. Les travaux incluent le remplacement de la chaudière et l'ajout de volets coupe-feu.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne le remplacement d'une chaudière et non des travaux de maçonnerie, charpenterie ou menuiserie.",
+"version": 3
+}
 },
 {
 "id": "fd1f0529-375a-456e-9159-080bf4d30029",
@@ -27450,7 +27501,23 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Cet appel d'offres concerne l'installation d'éclairage public de rues au DEL dans plusieurs secteurs de Rouyn-Noranda. La durée prévue est de 4 mois.",
+"pointsAttention": [
+"visite obligatoire",
+"délai court",
+"cote de sécurité",
+"milieu occupé",
+"contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres concerne l'installation d'éclairage public et n'a aucun lien avec les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "2ab0d24a-be60-4b5c-9b61-b4060623e847",
@@ -27526,7 +27593,19 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 60,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne les travaux de maintien d'actifs à la Maison du Brasseur et de l'Entrepôt de Lachine. Les mots-clés mentionnés incluent 'enveloppe', ce qui suggère des travaux sur la structure ou l'extérieur du bâtiment.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le contrat concerne le maintien d'actifs d'un bâtiment, et les travaux pourraient inclure des éléments de maçonnerie ou de rénovation de façade, mais le cœur du contrat n'est pas explicitement défini.",
+"version": 3
+}
 },
 {
 "id": "55fa3bb5-9e9f-4f34-879d-309eb4023e78",
@@ -27599,7 +27678,19 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'Université Bishop's recherche un entrepreneur pour effectuer l'ajout de chaudières hors pointe. Le contrat est estimé à 260 000 $ et la durée prévue est de 4 mois.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne l'installation de chaudières et n'implique ni maçonnerie, ni charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "29817fbc-13fd-48c1-94a6-dd2f80f53d2a",
@@ -27682,7 +27773,19 @@
 "construction d"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 70,
+"type": "Maçonnerie",
+"resume": "Le projet concerne la conception et la construction d'un bâtiment préfabriqué servant de caserne de pompiers temporaire à Kuujjuaq. Cela inclut la construction du bâtiment et la préparation du site.",
+"pointsAttention": [
+"délai court (fin du contrat le 15 novembre 2027)"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le projet inclut la construction d'un bâtiment et la conception de charpente, ce qui correspond aux compétences de l'entreprise.",
+"version": 3
+}
 },
 {
 "id": "33506892-e76a-49aa-9a6a-e2cf5c10dedd",
@@ -27771,7 +27874,19 @@
 "restauration"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 40,
+"type": "Hors sujet",
+"resume": "Le projet consiste à remplacer les fenêtres de la façade arrière et gauche, ainsi qu'à restaurer la corniche en façade principale d'un édifice scolaire. Il inclut également le remplacement d'une unité de ventilation.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Sous-traitance",
+"raison": "Le cœur du contrat concerne le remplacement de fenêtres et la restauration de corniche, ce qui n'est pas le métier principal de la maçonnerie ou de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
