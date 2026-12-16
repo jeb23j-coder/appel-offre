@@ -27754,7 +27754,19 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 70,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne des travaux de rénovation et de maintien d'actifs au Complexe aquatique de Varennes, avec une durée prévue de 9 mois. Une visite des lieux est obligatoire pour les soumissionnaires.",
+"pointsAttention": [
+"Visite obligatoire"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le projet est un travail de rénovation d'un bâtiment qui implique probablement des travaux de maçonnerie et/ou de charpenterie, ce qui correspond au cœur de métier de l'entreprise.",
+"version": 3
+}
 },
 {
 "id": "94bde365-08f6-40c7-b532-100369cf444c",
@@ -27829,7 +27841,19 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "Il s'agit d'un appel d'offres pour le réaménagement d'un bâtiment destiné à un accueil et refuge d'urgence. La durée prévue du projet est de 4 mois.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet concerne un réaménagement de bâtiment, ce qui peut inclure des travaux de maçonnerie ou de charpenterie, mais le titre ne spécifie pas clairement que ces métiers sont le cœur du contrat.",
+"version": 3
+}
 },
 {
 "id": "7f72ee4b-36e8-48c4-a01e-f55deea4a24b",
@@ -27891,7 +27915,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Cet avis concerne la mise aux normes de la ventilation des locaux d'un pavillon universitaire. Il s'agit d'une séance d'information et d'une visite du site.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne la ventilation et la mise aux normes, ce qui n'est pas dans le cœur de métier de la maçonnerie/charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "f7ee58c8-802c-4c6a-a5c8-6beca7ae4334",
@@ -27978,7 +28014,19 @@
 "enveloppe"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 60,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne la construction d'un bâtiment de service au parc Guèvremont. Les mots-clés mentionnent le bois, le bâtiment et la construction.",
+"pointsAttention": [
+"délai court (2 mois)"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le contrat concerne la construction d'un bâtiment où les métiers de la maçonnerie et/ou de la charpenterie sont probablement impliqués, mais le titre ne spécifie pas clairement le cœur du travail.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
