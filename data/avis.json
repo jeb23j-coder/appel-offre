@@ -26496,7 +26496,19 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "Le projet consiste en la démolition et la reconstruction de systèmes intérieurs, ébénisterie, travaux mécaniques, électriques et de peinture pour la réfection d'une cafétéria au Cégep de Trois-Rivières.",
+"pointsAttention": [
+"Délai de 4 mois"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un gros projet de rénovation/reconstruction où les métiers de la charpenterie/menuiserie (ébénisterie) sont mentionnés, mais le cœur semble être sur les systèmes intérieurs et mécaniques.",
+"version": 3
+}
 },
 {
 "id": "c03bb12b-1716-4d32-9006-0719bde5fc6e",
@@ -26572,7 +26584,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement des luminaires dans plusieurs écoles du Centre de services scolaire de l'Estuaire. La durée prévue est de 8 mois pour un montant estimé de 500 000 $.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne l'installation électrique et l'éclairage, ce qui n'est pas le cœur de métier de la maçonnerie/charpenterie.",
+"version": 3
+}
 },
 {
 "id": "b27640bf-8a69-434f-9468-0acde7e193aa",
@@ -26639,7 +26663,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement et la modification de panneaux de contrôle (PLC) à une usine de filtration de l'eau potable. Les travaux impliquent le démantèlement d'équipements, la modification de panneaux, la programmation et l'installation de câblages.",
+"pointsAttention": [
+"aucune"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Ce contrat n'a aucun lien avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
