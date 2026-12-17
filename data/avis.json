@@ -25961,7 +25961,20 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne la mise à niveau de la chaufferie, le remplacement de chaudières et le remplacement du drainage pluvial-sanitaire pour l'école Notre-Dame-des-Victoires. Les travaux incluent des aspects électriques, d'architecture et de structure.",
+"pointsAttention": [
+"Visite des lieux obligatoire",
+"Délai de réalisation de 9 mois"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le contrat concerne un bâtiment scolaire, et bien que les travaux mentionnent l'architecture et la structure, le cœur n'est pas explicitement la maçonnerie ou la charpenterie, mais il y a une part importante de travaux de bâtiment.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
