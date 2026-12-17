@@ -25780,7 +25780,19 @@
 "terrasse"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement d'une caméra gamma à l'Hôpital Sainte-Croix. Le montant estimé est de 175 000 $ pour une durée prévue de 4 mois.",
+"pointsAttention": [
+"Contrat sur demande : non"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet n'a aucun lien avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "bafcfca0-924c-4693-916e-8f1d5b5fe0ff",
@@ -25845,7 +25857,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'organisme souhaite établir un contrat à exécution sur demande pour réaliser des travaux de construction courants en électricité dans ses immeubles. L'appel d'offres concerne spécifiquement les taux horaires pour les électriciens compagnons et apprentis.",
+"pointsAttention": [
+"Contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres concerne exclusivement les travaux d'électricité et n'a aucun lien avec la maçonnerie ou la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "d3e66aee-c561-4f6e-9e91-2c2155c92be1",
@@ -25909,7 +25933,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux de réaménagement de la laverie de l'Hôpital de Mont-Laurier, incluant le remplacement d'un lave-vaisselle et l'aménagement d'une laverie temporaire.",
+"pointsAttention": [
+"Visite des lieux (non obligatoire) le 08 Janvier 2027 à 08 h."
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet n'implique ni maçonnerie, ni charpenterie/menuiserie, et est hors du champ d'intérêt de l'entreprise.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
