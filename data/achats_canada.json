@@ -1,70 +1,12 @@
 {
  "meta": {
-  "date": "2026-12-16T21:29",
+  "date": "2026-12-17T11:38",
   "source": "AchatsCanada (CanadaBuys), données ouvertes du gouvernement du Canada",
   "licence": "Licence du gouvernement ouvert – Canada",
   "url": "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
-  "lus": 979
+  "lus": 974
  },
  "avis": [
-  {
-   "id": "ac-WS5994725800-Doc5994809219",
-   "source": "Achats Canada",
-   "numero": "WS5994725800",
-   "titre": "EF928-261348_Arrangement en matière d'approvisionnement en décontamination et déconstruction",
-   "organisme": "Ministère des Travaux publics et des Services gouvernementaux (SPAC)",
-   "regions": [
-    "Outaouais"
-   ],
-   "typeAvis": "Demande pour un arrangement en matière d’approvisionnement",
-   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "001",
-   "cautionSoumission": "Voir les documents",
-   "estimation": null,
-   "fermeture": "2026-12-17T14:00",
-   "publie": "2026-11-17",
-   "debutPrevu": null,
-   "categorie": "Fédéral – construction",
-   "unspsc": [
-    "Services de démolition",
-    "Services de décontamination",
-    "Retrait et décontamination de l'amiante"
-   ],
-   "livraison": [
-    "Québec (sauf RCN)"
-   ],
-   "contact": "Zanoun, Fahad (SPAC/PSPC) · fahad.zanoun@tpsgc-pwgsc.gc.ca",
-   "description": "Travaux publics et Services gouvernementaux Canada (TPSGC), publie cette demande d’arrangement en approvisionnement à la recherche d’offrants pouvant fournir des services dans le domaine de l’élimination et la gestion de matériaux dangereux, de la démolition et déconstruction ainsi que de l’isolation d’éléments mécaniques services pour Services Publics et Approvisionnement Canada au Québec. Tous les détails relatifs au besoin se trouvent dans l’invitation à soumissionner. \nDEMANDE D’ARRANGEMENTS EN MATIÈRE D’APPROVISIONNEMENT\nCe document est une demande d’arrangements en matière d’approvisionnement. Les arrangements en matière d’approvisionnement sont des arrangements non exécutoires entre le Canada et des fournisseurs servant à faciliter le processus d’approvisionnement et ne sont pas des contrats. Des contrats pourraient découler des demandes de soumissions émises en vertu d’un arrangement en matière d’approvisionnement, mais un contrat n’existera qu’au moment où un contrat est attribué.",
-   "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110031744?anId=ANONYMOUS"
-  },
-  {
-   "id": "ac-WS5921450814-Doc5933509398",
-   "source": "Achats Canada",
-   "numero": "WS5921450814",
-   "titre": "EF937-270658 - réfection des cours",
-   "organisme": "Ministère des Travaux publics et des Services gouvernementaux (SPAC) (Agence des services frontaliers du Canada (ASFC))",
-   "regions": [
-    "Laval"
-   ],
-   "typeAvis": "Demande de propositions",
-   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "007",
-   "cautionSoumission": "Voir les documents",
-   "estimation": null,
-   "fermeture": "2026-12-17T14:00",
-   "publie": "2026-10-15",
-   "debutPrevu": null,
-   "categorie": "Fédéral – construction",
-   "unspsc": [
-    "Services de construction d'édifices publics spécialisés"
-   ],
-   "livraison": [
-    "Montréal"
-   ],
-   "contact": "Lussier, Joël (SPAC/PSPC) · joel.lussier@tpsgc-pwgsc.gc.ca",
-   "description": "Travaux publics et Services gouvernementaux Canada (TPSGC), au nom de l’Agence des Services Frontaliers du Canada publie cette DEMANDE DE PROPOSITION (DDP) afin de retenir les services d’un entrepreneur général pour la réalisation des travaux de réfection des cours du Centre de Surveillance de l’Immigration CSI Laval. Tous les détails relatifs au besoin se trouvent dans l’invitation à soumissionner.",
-   "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110028475?anId=ANONYMOUS"
-  },
   {
    "id": "ac-cb-345-47503948",
    "source": "Achats Canada",
@@ -90,8 +32,8 @@
    "livraison": [
     "Québec",
     "Gaspé",
-    "Gaspésie–Îles-de-la-Madeleine",
-    "Québec (sauf RCN)"
+    "Québec (sauf RCN)",
+    "Gaspésie–Îles-de-la-Madeleine"
    ],
    "contact": "Alexandre Parenteau · alexandre.parenteau@dec-ced.gc.ca · (438) 458-3156",
    "description": "Le présent APM est émis conformément à l’arrangement en matière d’approvisionnement (AMA) no E60PQ-120001/H de TPSGC, et il concerne un besoin des catégories suivantes définies dans l’AMA :\r\n\r\n- Catégorie Fauteuils de bureau\r\n\r\nDéveloppement économique Canada pour les régions du Québec a un besoin d’acheter des produits d’ameublement et de les faire livrer et installer à Gaspé, Québec, Gaspésie-Îles-de-la-Madeleine avant le 15 mars 2027.\r\n\r\nLe présent APM concerne un besoin devant faire l’objet d’une demande de soumissions auprès des fournisseurs généraux (titulaires d’un AMA). Toutefois, si 2 entreprises autochtones ou plus présentent une soumission, le marché est réservé dans le cadre de la SAEA (seules les entreprises autochtones qui ont présenté une soumission seraient évaluées).\r\n\r\nCe besoin ne comporte aucune exigence relative à la sécurité. Pour de plus amples renseignements, veuillez consulter le document de demande de soumissions",
@@ -121,13 +63,43 @@
    ],
    "livraison": [
     "Québec",
-    "Gaspésie–Îles-de-la-Madeleine",
     "Québec (sauf RCN)",
+    "Gaspésie–Îles-de-la-Madeleine",
     "Gaspé"
    ],
    "contact": "Alexandre Parenteau · alexandre.parenteau@dec-ced.gc.ca · (438) 458-3165",
    "description": "Le présent APM est émis conformément à l’arrangement en matière d’approvisionnement (AMA) no E60PQ-140003/D de TPSGC, et il concerne un besoin des catégories suivantes définies dans l’AMA :\r\n\r\n- Catégorie 1 : Système panneaux d’interconnexion et de poste de travail;\r\n- Catégorie 2 : Produits pour les surfaces de travail;\r\n- Catégorie 3 : Produits de classement et de rangement;\r\n- Catégorie 6 : Produits de collaboration.\r\n\r\nDéveloppement économique Canada pour les régions du Québec a un besoin d’acheter des produits d’ameublement et de les faire livrer et installer à Gaspé, Québec, Gaspésie-Îles-de-la-Madeleine avant le 15 mars 2027.\r\n\r\nLe présent APM concerne un besoin devant faire l’objet d’une demande de soumissions auprès des fournisseurs généraux (titulaires d’un AMA).\r\nToutefois, si 2 entreprises autochtones ou plus présentent une soumission, le marché est réservé dans le cadre de la SAEA (seules les entreprises autochtones qui ont présenté une soumission seraient évaluées).\r\n\r\nCe besoin ne comporte aucune exigence relative à la sécurité. Pour de plus amples renseignements, veuillez consulter le document de demande de soumissions.\r\n\r\nLes ficher CAO seront fournis sur demande. Veuillez nous contacter à l'adresse suivante : approvisionnements@dec-ced.gc.ca et mettre en Cc alexandre.parenteau@dec-ced.gc.ca. Nous vous répondrons dans un délai de 24 heures.",
    "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-112-78372178"
+  },
+  {
+   "id": "ac-WS5994725800-Doc5994809219",
+   "source": "Achats Canada",
+   "numero": "WS5994725800",
+   "titre": "EF928-261348_Arrangement en matière d'approvisionnement en décontamination et déconstruction",
+   "organisme": "Ministère des Travaux publics et des Services gouvernementaux (SPAC)",
+   "regions": [
+    "Outaouais"
+   ],
+   "typeAvis": "Demande pour un arrangement en matière d’approvisionnement",
+   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
+   "modification": "002",
+   "cautionSoumission": "Voir les documents",
+   "estimation": null,
+   "fermeture": "2026-12-17T14:00",
+   "publie": "2026-11-17",
+   "debutPrevu": null,
+   "categorie": "Fédéral – construction",
+   "unspsc": [
+    "Services de démolition",
+    "Services de décontamination",
+    "Retrait et décontamination de l'amiante"
+   ],
+   "livraison": [
+    "Québec (sauf RCN)"
+   ],
+   "contact": "Zanoun, Fahad (SPAC/PSPC) · fahad.zanoun@tpsgc-pwgsc.gc.ca",
+   "description": "Travaux publics et Services gouvernementaux Canada (TPSGC), publie cette demande d’arrangement en approvisionnement à la recherche d’offrants pouvant fournir des services dans le domaine de l’élimination et la gestion de matériaux dangereux, de la démolition et déconstruction ainsi que de l’isolation d’éléments mécaniques services pour Services Publics et Approvisionnement Canada au Québec. Tous les détails relatifs au besoin se trouvent dans l’invitation à soumissionner. \nDEMANDE D’ARRANGEMENTS EN MATIÈRE D’APPROVISIONNEMENT\nCe document est une demande d’arrangements en matière d’approvisionnement. Les arrangements en matière d’approvisionnement sont des arrangements non exécutoires entre le Canada et des fournisseurs servant à faciliter le processus d’approvisionnement et ne sont pas des contrats. Des contrats pourraient découler des demandes de soumissions émises en vertu d’un arrangement en matière d’approvisionnement, mais un contrat n’existera qu’au moment où un contrat est attribué.",
+   "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110031744?anId=ANONYMOUS"
   },
   {
    "id": "ac-cb-608-76914904",
@@ -198,6 +170,34 @@
    "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032227?anId=ANONYMOUS"
   },
   {
+   "id": "ac-cb-165-25227243",
+   "source": "Achats Canada",
+   "numero": "21120-27-5609959/A",
+   "titre": "Fourniture et installation d’un système de filets de sécurité aériens",
+   "organisme": "Service correctionnel du Canada (SCC)",
+   "regions": [],
+   "typeAvis": "Demande de propositions",
+   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
+   "modification": "000",
+   "cautionSoumission": "Voir les documents",
+   "estimation": null,
+   "fermeture": "2027-01-04T14:00",
+   "publie": "2026-12-16",
+   "debutPrevu": null,
+   "categorie": "Fédéral – construction",
+   "unspsc": [
+    "Services spécialisés en construction et services professionnels (corps de métier)"
+   ],
+   "livraison": [
+    "Donnacona",
+    "Québec (sauf RCN)",
+    "Canada"
+   ],
+   "contact": "Stéphanie Gigoux · NHQ.ContractingBidSubmissions-SoumissionsOffresContrat.AC@csc-scc.gc.ca · (343) 496-3470",
+   "description": "Ce besoin vise : Le Service correctionnel du Canada, Institution Donnacona dans la région du Québec. \r\n\r\nAccord commercial : Accord de libre-échange canadien (ALEC).\r\n\r\nPolitique sur l’Approvisionnement réciproque : Seuls les Fournisseurs canadiens sont admissibles à cette demande de proposition.\r\n\r\nStratégie de marché concurrentiel : soumission recevable ayant le prix le plus bas. \r\n\r\nRéservé en vertu de la Stratégie d’approvisionnement auprès des entreprises autochtones : Ce marché n’est pas réservé aux fournisseurs autochtones. \r\n\r\nEntente sur les revendications territoriales globales : Cet approvisionnement n’est pas assujetti à une entente sur les revendications territoriales globales. \r\n\r\nExigences de sécurité : Ce marché ne comporte pas d’exigences relatives à la sécurité.\r\n\r\nNature des besoins : \r\n\r\nVoici un résumé de l’énoncé des travaux pour ce besoin. \r\n\r\nLe Service correctionnel du Canada (SCC) a besoin de la fourniture et de l’installation d’un système de filets suspendus sécurisés au-dessus de trois cours extérieures à l’Établissement de Donnacona afin de prévenir l’introduction d’objets interdits par voie aérienne.\r\n\r\nObjectifs : Renforcer la sécurité des établissements en empêchant l’introduction d’objets interdits (en particulier par voie aérienne) et en améliorant l’intégrité du périmètre.\r\n\r\nProduits livrables :\r\n\r\nL’entrepreneur doit fournir et installer un système de filets suspendus sécurisés conformément aux dessins et aux spécifications techniques fournis par le SCC, y compris :\r\n\r\n• Rehaussement de la clôture existante au-dessus des barbelés dans les trois cours extérieures de l’Établissement de Donnacona.\r\n• Fourniture et installation de câbles d’acier pour soutenir le filet dans les trois cours.\r\n• Fourniture et installation de filets au-dessus des trois cours extérieures et des fenêtres des cellules adjacentes\r\n• Installation d’un système conçu pour demeurer pleinement fonctionnel et sécuritaire tout au long de l’année, y compris dans les conditions hivernales et les conditions météorologiques normales rencontrées au Québec. Fournir et installer un moyen d’enlever en toute sécurité la neige et la glace accumulées du système de filet, conformément aux dessins et aux spécifications techniques fournis par le SCC.\r\n• Fournir un certificat d’ingénieur confirmant que l’installation terminée est conforme aux dessins et aux spécifications techniques fournis par le SCC.\r\n\r\nConditions pour la participation des fournisseurs non indiquées dans les documents d’invitation à soumissionner : aucune\r\n\r\nQuantité estimative de marchandises : consulter l’énoncé des travaux et la base de paiement du document d’invitation.\r\n\r\nDurée du marché et délai de livraison : \r\n\r\nDurée des travaux : L’entrepreneur doit exécuter et compléter les travaux dans les six (6) semaines à partir de l’avis de l’acceptation de l’offre.\r\n\r\nNuméro de dossier : 21120-27-5609959\r\n\r\nAutorité contractante : Stéphanie Gigoux \r\nNuméro de téléphone : 343-496-3470\r\nCourriel : NHQ.ContractingBidSubmissions-SoumissionsOffresContrat.AC@csc-scc.gc.ca \r\n\r\nNOTE AUX SOUMISSIONNAIRES : Les soumissionnaires peuvent obtenir l’énoncé complet des travaux et les critères d’évaluation en téléchargeant le document d’invitation à soumissionner et les documents connexes à partir du site Web : Achats Canada / occasions de marché \r\n\r\nL’État se réserve le droit de négocier tout approvisionnement avec les fournisseurs. \r\n\r\nLes documents peuvent être soumis dans l’une ou l’autre des langues officielles du Canada (français ou anglais).\r\n\r\nAprès l’attribution du contrat, les soumissionnaires peuvent demander un compte rendu des résultats du processus de demande de soumissions. Les soumissionnaires devraient en faire la demande à l’autorité contractante dans les quinze (15) jours ouvrables suivant la réception des résultats du processus de demande de soumissions. Le compte rendu peut être fourni par écrit, par téléphone ou en personne. \r\n\r\nSoutien en approvisionnement Canada (SAC) offre des séminaires aux entreprises qui aimeraient en apprendre davantage sur la façon de vendre des biens et services au gouvernement du Canada. Ces séminaires sont GRATUITS.\r\n\r\nLes sujets abordés comprennent :\r\n- Comprendre le processus d'approvisionnement fédéral;\r\n- Apprendre comment trouver des opportunités; \r\n- Savoir comment soumissionner des marchés;\r\n- Découvrir comment se préparer à vendre au gouvernement.\r\n\r\nLe calendrier complet des événements est disponible sur le site de Soutien en approvisionnement Canada sous la rubrique trouver un événement (Soutien en approvisionnement Canada : Trouver un événement - Canada.ca)",
+   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-165-25227243"
+  },
+  {
    "id": "ac-cb-435-94227930",
    "source": "Achats Canada",
    "numero": "1000536720B",
@@ -232,17 +232,17 @@
    ],
    "livraison": [
     "Colombie-Britannique",
-    "Ontario (sauf RCN)",
     "Canada",
-    "Saskatchewan",
-    "Terre-Neuve-et-Labrador",
+    "Ontario (sauf RCN)",
     "Nouvelle-Écosse",
     "Île-du-Prince-Édouard",
     "Région de la capitale nationale (RCN)",
+    "Saskatchewan",
     "Alberta",
-    "Manitoba",
+    "Terre-Neuve-et-Labrador",
+    "Nouveau-Brunswick",
     "Québec (sauf RCN)",
-    "Nouveau-Brunswick"
+    "Manitoba"
    ],
    "contact": "Timothy Berg · timothy.berg@cra-arc.gc.ca · (343) 294-7324",
    "description": "L’Agence du revenu du Canada (ARC) a besoin de pièces et de main-d’œuvre (soutien technique, programmation, installation, service et entretien) sur demande pour son système de sécurité intégré (SSI) aux emplacements de l’ARC partout au Canada.\r\n\r\nL’ARC envisage de convertir jusqu’à 51 sites utilisant actuellement une combinaison de systèmes de détection d’intrusion de contrôle de sécurité numérique et de systèmes de contrôle d’accès Kantech en une plateforme unifiée de contrôle d’intrusion et d’accès Kantech. Le nombre de sites indiqué ci-dessous représente les plans de conversion actuels prévus de l’ARC à des fins de planification et d’estimation seulement et ne constitue pas un engagement à convertir un nombre précis de sites.\r\n\r\nL’ARC a besoin des biens et services mentionnés ci-dessus dans les régions suivantes :\r\n1. Région de la capitale nationale (RCN) – jusqu’à 11 sites identifiés pour une conversion potentielle ;\r\n2. Ontario – jusqu’à 13 sites identifiés pour une conversion potentielle ;\r\n3. Québec – jusqu’à un site identifiés pour une conversion potentielle ;\r\n4. Atlantique – jusqu’à 4 sites identifiés pour une conversion potentielle ; et\r\n5. Ouest – jusqu’à 22 sites identifiés pour une conversion potentielle.\r\n\r\nLes soumissionnaires peuvent présenter une soumission pour une (1) ou plusieurs régions identifiées dans la présente DDP.\r\n\r\nUne (1) seule soumission est requise, quel que soit le nombre de régions pour lesquelles le soumissionnaire présente une soumission. La soumission du soumissionnaire doit indiquer clairement chaque région pour laquelle il propose de fournir les biens et services requis. Pour chaque soumission par région, le soumissionnaire doit fournir tous les renseignements exigés par la présente DDP, y compris les renseignements techniques, les renseignements sur les ressources et les prix propres à la région, dans le format prescrit dans les documents de demande de soumissions.\r\n\r\nLe besoin, l’expérience de projet, la certification, la qualification de l’entreprise ou d’autres éléments de la soumission qui ne sont pas propres à une région ne doivent être soumis qu’une seule fois et seront évalués pour toutes les régions incluses dans la soumission du soumissionnaire.\r\n\r\nSoumissions pour plusieurs régions :\r\nLes exigences propres à une région seront évaluées uniquement pour la région concernée. Les exigences qui ne sont pas propres à une région seront évaluées une fois et s’appliqueront à toutes les régions incluses dans la soumission du soumissionnaire.\r\n\r\nL’ARC évaluera chaque région de façon indépendante. Lorsqu’un soumissionnaire ne satisfait pas à une exigence propre à une région, l’ARC peut déclarer la soumission non recevable pour cette région seulement.\r\n\r\nIl est entendu que le fait de déterminer qu’une soumission est non recevable pour une (1) région ne rendra pas en soi la soumission du soumissionnaire non recevable pour toute autre région pour laquelle une soumission a été présentée, pourvu que toutes les exigences applicables à ces régions soient respectées.\r\n\r\nL’ARC a l’intention d’attribuer jusqu’à cinq (5) contrats pour répondre à ce besoin. Un soumissionnaire peut se voir attribuer un contrat pour une (1) région, plusieurs régions ou les cinq (5) régions. La durée du ou des contrats subséquents sera de trois (3) années fermes. Le ou les contrats comprendront quatre (4) options irrévocables d’un an pour en prolonger la durée. Le ou les contrats comprendront également des dispositions permettant à l’ARC d’ajouter, de supprimer ou de modifier des produits et des sites.\r\n\r\nUne soumission doit respecter les exigences de la demande de soumissions et satisfaire à tous les critères d’évaluation obligatoires pour être déclarée recevable. Pour chaque région, la soumission recevable ayant obtenu la note combinée la plus élevée pour le mérite technique et le prix sera recommandée pour l’attribution d’un contrat. Chaque région sera évaluée séparément. Lorsqu’un même soumissionnaire est classé au premier rang pour plusieurs régions, l’ARC attribuera un seul contrat couvrant les régions pour lesquelles ce soumissionnaire est le soumissionnaire recevable le mieux classé.\r\n\r\nLe Processus de conformité des soumissions et de correction (PCSC) défini dans la partie 4.2 s'appliquera.\r\n\r\nLes documents de proposition et les renseignements à l’appui doivent être présentés en français ou en anglais.\r\n\r\nLes questions doivent être adressées par écrit à l’autorité contractante par courriel : Timothy.Berg@cra-arc.gc.ca\r\n\r\nLes soumissions doivent être soumises en utilisant le service « Connect » fourni par la Société canadienne des postes. Lors de la réponse, la proposition DOIT être remise à :\r\n\r\nAgence du revenu du Canada\r\nUnité de réception des soumissions \r\nBRUg@cra-arc.gc.ca\r\n\r\nLes soumissions ne seront pas acceptées si elles sont envoyées directement à cette adresse courriel. Cette adresse électronique doit être utilisée pour demander à l’Agence d’ouvrir une conversation Connexion postel, comme indiqué dans les instructions uniformisées 2003. Les soumissionnaires ne doivent pas utiliser leur propre contrat de licence pour le service Connexion postel pour entamer une conversation Connexion postel avec l’Agence.\r\n\r\nL’Agence se réserve le droit de négocier avec les fournisseurs au sujet de tout approvisionnement.\r\n\r\nDes exigences en matière de sécurité sont associées à cette exigence. Pour des renseignements supplémentaires, consulter le document de demande de soumissions.\r\n\r\nLe présent approvisionnement est assujetti au Programme de contrats fédéraux (PCF) pour l’équité en matière d’emploi.\r\n\r\nLa présente demande de soumissions 1000536720/B annulé et remplace le numéro de la demande de soumissions précédente 1000536720/A datée du 2026-03-27 avec date de clôture 2026-05-19 à 14 h HAE.\r\n\r\nCette demande de soumissions est ouverte uniquement aux fournisseurs canadiens et aux fournisseurs d'un partenaire commercial applicable. Pour de plus amples renseignements, consultez le ",
@@ -259,7 +259,7 @@
    ],
    "typeAvis": "Demande de propositions",
    "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "002",
+   "modification": "003",
    "cautionSoumission": "Voir les documents",
    "estimation": null,
    "fermeture": "2027-01-06T14:00",
@@ -316,7 +316,7 @@
    ],
    "typeAvis": "Demande pour un arrangement en matière d’approvisionnement",
    "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "002",
+   "modification": "003",
    "cautionSoumission": "Voir les documents",
    "estimation": null,
    "fermeture": "2027-01-07T14:00",
@@ -345,7 +345,7 @@
    ],
    "typeAvis": "Demande de propositions",
    "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "001",
+   "modification": "002",
    "cautionSoumission": "Voir les documents",
    "estimation": null,
    "fermeture": "2027-01-07T14:00",
@@ -422,39 +422,6 @@
    "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-301-34318302"
   },
   {
-   "id": "ac-cb-378-33439647",
-   "source": "Achats Canada",
-   "numero": "601699 - 04",
-   "titre": "DDP - 1495 Chemin Heron - L'entrepreneur en services de viabilisation du site",
-   "organisme": "Société immobilière du Canada Limitée (SIC)",
-   "regions": [
-    "Outaouais"
-   ],
-   "typeAvis": "Demande de propositions",
-   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "001",
-   "cautionSoumission": "Voir les documents",
-   "estimation": null,
-   "fermeture": "2027-01-14T14:00",
-   "publie": "2026-11-23",
-   "debutPrevu": "2027-02-15",
-   "categorie": "Fédéral – construction",
-   "unspsc": [
-    "Services de construction de routes et d'autoroutes",
-    "Service de construction de canalisations d'égout",
-    "Service de construction de services publics souterrains",
-    "Services publics de distribution d'eau et d'égouts"
-   ],
-   "livraison": [
-    "Canada",
-    "Région de la capitale nationale (RCN)",
-    "Ottawa"
-   ],
-   "contact": "Alexandra Cleave · acleave@bch-mc.ca",
-   "description": "Cette demande de propositions (DDP) est lancée afin d’obtenir les services professionnels d’un entrepreneur pour la propriété située au 1495, chemin Heron, à Ottawa (Ontario).",
-   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-378-33439647"
-  },
-  {
    "id": "ac-cb-254-69191977",
    "source": "Achats Canada",
    "numero": "5P300-26-0204/A",
@@ -512,6 +479,34 @@
    "contact": "Ratte, Julien (SPAC/PSPC) · julien.ratte@tpsgc-pwgsc.gc.ca",
    "description": "Travaux publics et Services gouvernementaux Canada (TPSGC), au nom de Pêches et Océans Canada publie cette demande de proposition (DDP) pour la construction d'une nouvelle salle TI à la base de Québec. Tous les détails relatifs au besoin se trouvent dans l’invitation à soumissionner.",
    "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032309?anId=ANONYMOUS"
+  },
+  {
+   "id": "ac-WS5921450814-Doc5933509398",
+   "source": "Achats Canada",
+   "numero": "WS5921450814",
+   "titre": "EF937-270658 - réfection des cours",
+   "organisme": "Ministère des Travaux publics et des Services gouvernementaux (SPAC) (Agence des services frontaliers du Canada (ASFC))",
+   "regions": [
+    "Laval"
+   ],
+   "typeAvis": "Demande de propositions",
+   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
+   "modification": "008",
+   "cautionSoumission": "Voir les documents",
+   "estimation": null,
+   "fermeture": "2027-01-15T14:00",
+   "publie": "2026-10-15",
+   "debutPrevu": null,
+   "categorie": "Fédéral – construction",
+   "unspsc": [
+    "Services de construction d'édifices publics spécialisés"
+   ],
+   "livraison": [
+    "Montréal"
+   ],
+   "contact": "Lussier, Joël (SPAC/PSPC) · joel.lussier@tpsgc-pwgsc.gc.ca",
+   "description": "Travaux publics et Services gouvernementaux Canada (TPSGC), au nom de l’Agence des Services Frontaliers du Canada publie cette DEMANDE DE PROPOSITION (DDP) afin de retenir les services d’un entrepreneur général pour la réalisation des travaux de réfection des cours du Centre de Surveillance de l’Immigration CSI Laval. Tous les détails relatifs au besoin se trouvent dans l’invitation à soumissionner.",
+   "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110028475?anId=ANONYMOUS"
   },
   {
    "id": "ac-WS5762930164-Doc5979192369",
@@ -663,6 +658,39 @@
    "contact": "Marc-Antoine Cuerrier · marc-antoine.cuerrier@bgis.com · (343) 571-8867",
    "description": "Avis#1\r\nLes documents suivants sont publiés à titre d'information générale: \r\n\r\nPresentation: Optional Information Session \r\nNom du document: \r\nRFP BCH2026-250-01 Optional Information Session EN BCH 2026-12-07.PDF \r\n\r\nPrésentation: Session d’information facultative \r\nNom du document: \r\nDDP BCH2026-250-01 Session d’Information facultative FR MC 2026-12-07.PDF",
    "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-498-86450743"
+  },
+  {
+   "id": "ac-cb-378-33439647",
+   "source": "Achats Canada",
+   "numero": "601699 - 04",
+   "titre": "DDP - 1495 Chemin Heron - L'entrepreneur en services de viabilisation du site",
+   "organisme": "Société immobilière du Canada Limitée (SIC)",
+   "regions": [
+    "Outaouais"
+   ],
+   "typeAvis": "Demande de propositions",
+   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
+   "modification": "002",
+   "cautionSoumission": "Voir les documents",
+   "estimation": null,
+   "fermeture": "2027-02-09T14:00",
+   "publie": "2026-11-23",
+   "debutPrevu": "2027-02-15",
+   "categorie": "Fédéral – construction",
+   "unspsc": [
+    "Services de construction de routes et d'autoroutes",
+    "Service de construction de canalisations d'égout",
+    "Service de construction de services publics souterrains",
+    "Services publics de distribution d'eau et d'égouts"
+   ],
+   "livraison": [
+    "Canada",
+    "Ottawa",
+    "Région de la capitale nationale (RCN)"
+   ],
+   "contact": "Alexandra Cleave · acleave@bch-mc.ca",
+   "description": "Cette demande de propositions (DDP) est lancée afin d’obtenir les services professionnels d’un entrepreneur pour la propriété située au 1495, chemin Heron, à Ottawa (Ontario).",
+   "lien": "https://canadabuys.canada.ca/fr/occasions-de-marche/appels-d-offres/cb-378-33439647"
   },
   {
    "id": "ac-WS4128712580-Doc4128852077",
