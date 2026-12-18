@@ -25426,7 +25426,19 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 60,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne la réfection du gymnase Coliseum du Cégep de l'Outaouais, avec une durée prévue de 5 mois et un montant estimé de 550 000 $. Les travaux incluent le remplacement de la surface de plancher et la réfection des murs et structures.",
+"pointsAttention": [
+"Contrat sur demande : non"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un gros projet de bâtiment où la maçonnerie et la charpenterie sont probablement incluses dans les travaux de réfection des murs et structures, nécessitant une soumission par sous-traitance.",
+"version": 3
+}
 },
 {
 "id": "2d3188b5-1720-4211-b463-3ec1e611e320",
@@ -25491,7 +25503,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Le projet concerne le remplacement de la tuyauterie du système de climatisation principale du Collège. Les travaux impliquent des interventions en mécanique, électricité, contrôle et architecture.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet concerne des travaux de plomberie/CVC et mécanique, ce qui n'est pas le cœur de métier de la maçonnerie/charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "9b15d6a1-2043-4b8a-8bab-f09f7b5949ba",
@@ -25565,7 +25589,19 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "Il s'agit de la rénovation des vestiaires du gymnase du Pavillon Lucien-Brault de l'Université du Québec en Outaouais. La durée prévue du projet est de 4 mois avec un montant estimé de 500 000,00 $.",
+"pointsAttention": [
+"Visite obligatoire"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un bâtiment nécessitant des travaux de rénovation, ce qui peut inclure des lots de maçonnerie ou de charpenterie, mais le titre ne spécifie pas clairement le cœur du contrat.",
+"version": 3
+}
 },
 {
 "id": "ea0cef1c-bc01-4aa9-91cf-93e0bc1ec67a",
@@ -25628,7 +25664,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "Le projet consiste au réaménagement d’une section du 3e étage du pavillon Alexandre-Taché de l’Université du Québec en Outaouais pour y installer le centre de recherche Horizon.",
+"pointsAttention": [
+"délai de 6 mois"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un réaménagement de bâtiment, ce qui implique potentiellement des travaux de maçonnerie ou de charpenterie, mais le titre ne spécifie pas clairement le cœur du contrat.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
