@@ -5456,210 +5456,6 @@
 "estimationVerifiee": true
 },
 {
-"id": "e8c061e6-3324-484d-8f59-925a7d325ab7",
-"source": "SEAO",
-"numero": "CCSSSBJ-AO-2026-05",
-"titre": " Rénovations extérieures de deux bâtiments résidentiels Cluster C6-9 et C6-11, Chisasibi (Québec)",
-"organisme": "Conseil Cri de la santé et des services sociaux de la Baie James",
-"regions": [
-"Nord-du-Québec"
-],
-"fermeture": "2026-09-18T16:00",
-"publie": "2026-08-28T14:16",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=e8c061e6-3324-484d-8f59-925a7d325ab7",
-"fermeArchive": true,
-"fermeLe": "2026-09-18",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-18T17:21",
-"soumissions": [
-{
-"nom": "LA COMPAGNIE DE CONSTRUCTION ET DE DÉVELOPPEMENT CRIE LTÉE",
-"montant": 881000.0
-},
-{
-"nom": "LES ENTREPRISES PROTEAU ET GARNEAU INC.",
-"montant": 1080083.0
-}
-]
-},
-"estimation": 800000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "5c51cb76-7831-440c-b05f-5529b5329ab3",
-"source": "SEAO",
-"numero": "44547097",
-"titre": "Sécurisation des fenêtres situé au 2, boulevard de la Salette, Saint-Jérôme (Québec) J7Y 5G5",
-"organisme": "SQI-Direction immobilière de Laval, des Laurentides et de Lanaudière",
-"regions": [
-"Laurentides"
-],
-"fermeture": "2026-09-18T15:00",
-"publie": "2026-06-25T14:10",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=5c51cb76-7831-440c-b05f-5529b5329ab3",
-"fermeArchive": true,
-"fermeLe": "2026-09-18",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-21T10:07",
-"soumissions": [
-{
-"nom": "CONSTRUCTION MATTEAU INC.",
-"montant": 1197686.0
-},
-{
-"nom": "ROLAND GRENIER CONSTRUCTION LIMITÉE",
-"montant": 1725887.0
-}
-]
-},
-"estimation": 2955000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "906bf431-8be2-4158-939e-4bc90386d10d",
-"source": "SEAO",
-"numero": "2026-003",
-"titre": "Conception et construction d'une piste à rouleaux (Pumptrack)",
-"organisme": "Ville de Saint-Pamphile",
-"regions": [
-"Chaudière-Appalaches"
-],
-"fermeture": "2026-09-18T11:00",
-"publie": "2026-07-14T16:23",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=906bf431-8be2-4158-939e-4bc90386d10d",
-"fermeArchive": true,
-"fermeLe": "2026-09-18",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-18T11:35",
-"soumissions": [
-{
-"nom": "TempsLibre",
-"montant": null
-},
-{
-"nom": "VELOSOLUTIONS CANADA INC.",
-"montant": null
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "cfba800a-26c0-4b08-8d90-935b79872c87",
-"source": "SEAO",
-"numero": "260700003",
-"titre": "Réfection de la toiture école Notre-Dame-de-Lourdes St-Jean",
-"organisme": "Centre de services scolaire des Hautes-Rivières",
-"regions": [
-"Montérégie"
-],
-"fermeture": "2026-09-18T10:00",
-"publie": "2026-08-18T09:48",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=cfba800a-26c0-4b08-8d90-935b79872c87",
-"fermeArchive": true,
-"fermeLe": "2026-09-18",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-18T15:08",
-"soumissions": [
-{
-"nom": "J. Raymond et Fils Inc.",
-"montant": 511815.0
-},
-{
-"nom": "TOITURE ALPHA",
-"montant": 616000.0
-},
-{
-"nom": "CONSTRUCTION G.C.P. INC.",
-"montant": 626037.04
-}
-]
-},
-"estimation": 474063,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "9ed18b16-d975-4660-987b-00c9eda93044",
-"source": "SEAO",
-"numero": "P26-006",
-"titre": "Réaménagement de la baie 23 et réfection de béton aux baies 14, 16A & 16B au Centre d’exploitation Vieux-Longueuil",
-"organisme": "Réseau de transport de Longueuil",
-"regions": [
-"Montérégie"
-],
-"fermeture": "2026-09-18T10:00",
-"publie": "2026-08-05T15:45",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=9ed18b16-d975-4660-987b-00c9eda93044",
-"fermeArchive": true,
-"fermeLe": "2026-09-18",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-18T10:53",
-"soumissions": [
-{
-"nom": "Parko inc.",
-"montant": 1167469.52
-},
-{
-"nom": "9496-1687 Québec inc.",
-"montant": 1240068.61
-},
-{
-"nom": "9140-2594 QUÉBEC INC.",
-"montant": 1471450.05
-},
-{
-"nom": "Construction Deric inc.",
-"montant": 1490780.8
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "ee4ef3f8-0a05-4ac5-9ca9-a3ff85352e97",
-"source": "SEAO",
-"numero": "AOC-075370-V2",
-"titre": "Construction d'un appartement supervisé - RAC4",
-"organisme": "Santé Québec Gaspésie",
-"regions": [
-"Gaspésie–Îles-de-la-Madeleine"
-],
-"fermeture": "2026-09-18T09:00",
-"publie": "2026-08-27T16:25",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=ee4ef3f8-0a05-4ac5-9ca9-a3ff85352e97",
-"fermeArchive": true,
-"fermeLe": "2026-09-18",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-18T10:21",
-"soumissions": [
-{
-"nom": "LFG Construction",
-"montant": 913991.0
-},
-{
-"nom": "9248-7933 Québec inc. ",
-"montant": 1067500.0
-}
-]
-},
-"estimation": 700000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
 "id": "22e7f986-8851-4704-ae25-0402aa953fb8",
 "numero": "7000018353",
 "titre": "Hôtel de ville - Réfection d'un bassin de toiture ",
@@ -65764,5 +65560,598 @@
 },
 "fermeArchive": true,
 "fermeLe": "2026-12-17"
+},
+{
+"id": "5b00847c-2fa6-42fc-9586-18f9099ed8c7",
+"numero": "FABG2411",
+"titre": "Construction caserne de pompiers et garage de voirie",
+"organisme": "Municipalité de Frelighsburg",
+"regions": [
+"Estrie",
+"Montérégie"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "12",
+"surDemande": false,
+"fermeture": "2026-12-11T14:00",
+"publie": "2026-11-11T11:11",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"95000000 - Terrains, bâtiments, constructions et voies de communication"
+],
+"description": "La Municipalité de Frelighsburg désire obtenir des soumissions pour retenir les services d'un entrepreneur général en construction en vue de réaliser les travaux pour le projet de construction d’une caserne de pompiers et d’un garage pour la voirie sur le lot 5 896 365 du chemin Saint-Armand.\nLa Municipalité recourt à une procédure ouverte suivant le prix proposé le plus bas. Le contrat sera attribué au soumissionnaire qui aura présenté, dans le délai fixé, la soumission jugée conforme aux exigences des documents d’appel d’offres et dont le prix proposé est le plus bas.\nLe présent contrat est assujetti à l’Accord de commerce et de coopération entre le Québec et l’Ontario (ACCQO) et à l’Accord de libre-échange canadien (ALEC).\nLes documents d'appel d'offres ainsi que toutes modifications à ceux-ci ne peuvent être obtenus que par l'intermédiaire du système électronique d'appel d'offres SEAO (www.seao.ca).\nLes soumissions doivent être reçues au plus tard le 11 décembre 2026 à 14 h 00, heure locale. Elles peuvent être transmises par voie électronique, exclusivement par l’intermédiaire du système électronique d’appel d’offres (SEAO), ou remises en main propre, en format papier et sous enveloppe scellée, au bureau de la Municipalité de Frelighsburg, situé au 2, place de l’Hôtel-de-Ville, Frelighsburg (Québec) J0J 1C0.\nL’enveloppe doit porter la mention « SOUMISSION – Construction caserne-garage ».\nToute soumission reçue après cette échéance sera rejetée.\nLes soumissions seront ouvertes et divulguées publiquement par le représentant de la Municipalité de Frelighsburg au même endroit immédiatement après l'heure fixée pour la clôture de l’appel d’offres.\nPour tout renseignement complémentaire relatif au présent appel d’offres, les soumissionnaires doivent obligatoirement communiquer par courriel avec M. Sergey Golikov, directeur général de la Municipalité de Frelighsburg, à l’adresse direction@frelighsburg.ca, en prenant soin d’indiquer le titre du projet dans leur demande.\nLa Municipalité de Frelighsburg ne s’engage à accepter ni la plus basse ni aucune des soumissions reçues et n’assume aucune obligation de quelque nature que ce soit envers le ou les soumissionnaires.\nDonné à Frelighsburg, le 11 novembre 2026",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=5b00847c-2fa6-42fc-9586-18f9099ed8c7",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-11 Au plus tard 14:00 Heure légale du Québec",
+"adresseDepot": "2, place de l'Hotel de ville Frelighsburg QC CAN J0J1C0",
+"ouverture": "2026-12-11 14:00 Heure légale du Québec",
+"adresseOuverture": "2, place de l'Hotel de ville Frelighsburg QC CAN J0J1C0"
+},
+"conditions": [
+"Conditions de conformité et autres conditions"
+],
+"vuLe": "2026-11-11T13:24",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"enveloppe"
+],
+"motsOk": false,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"enveloppe",
+"construction d",
+"garage",
+"caserne"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"enveloppe",
+"construction d",
+"garage",
+"caserne"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"caserne",
+"construction d",
+"enveloppe",
+"garage"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne la construction d'une caserne de pompiers et d'un garage pour la voirie. Le contrat est pour un entrepreneur général et la durée prévue est de 12 mois.",
+"pointsAttention": [
+"visite obligatoire",
+"délai court"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un gros projet de construction où la maçonnerie et la charpenterie/menuiserie seront probablement des lots à soumissionner par l'entrepreneur général.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-18"
+},
+{
+"id": "155a4d19-0088-4324-bbf0-6a6c3b044a37",
+"numero": "307257",
+"titre": "Travaux divers sur demande aux logements et aires communes vacants et/ou occupés des résidences",
+"organisme": "OMH de Montréal (OMHM)",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "36",
+"surDemande": true,
+"fermeture": "2026-12-18T11:00",
+"publie": "2026-11-18T14:01",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
+"72150000 - Travaux et maintenance liés aux métiers du bâtiment"
+],
+"description": "OBJET DU CONTRAT\n1.1. L’OMHM procède à un appel d’offres public pour des travaux sur demande de remise en état et réparation de logements vacants ou occupés, aires communes et sécurisation des lieux après sinistres, dans les résidences Enharmonie.\n1.2. Le contrat consiste à rendre les services et réaliser tous les travaux Conformément aux documents contractuels. Sans s’y limiter, le FOURNISSEUR doit effectuer des travaux visant la remise en état de logements vacants, la rénovation de logements occupés, ainsi que divers travaux généraux.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=155a4d19-0088-4324-bbf0-6a6c3b044a37",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-18 Avant 11:00 Heure légale du Québec",
+"adresseDepot": "400, boul. Rosemont Montréal QC CAN H2S0A2",
+"ouverture": "2026-12-18 11:00 Heure légale du Québec",
+"adresseOuverture": "400, boul. Rosemont Montréal QC CAN H2S0A2"
+},
+"conditions": [],
+"vuLe": "2026-11-18T14:14",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"remise en état"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"remise en état",
+"rénovation",
+"logement"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"remise en état",
+"rénovation",
+"logement"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"logement",
+"remise en état",
+"rénovation"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne des travaux sur demande de remise en état et réparation de logements vacants ou occupés, ainsi que des aires communes et la sécurisation des lieux après sinistres.",
+"pointsAttention": [
+"Contrat sur demande"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le contrat est général et inclut la rénovation de logements, ce qui peut contenir des lots de maçonnerie ou de charpenterie, mais le cœur n'est pas spécifiquement ces métiers.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-18"
+},
+{
+"id": "c7321c65-429d-43e9-a335-78734c248402",
+"numero": "US-26-C2-1204-00",
+"titre": "Rénovation et étanchéité du bassin de captation à la Faculté de génie",
+"organisme": "Université de Sherbrooke -Service des ressources financières-  Section de l'approvisionnement",
+"regions": [
+"Estrie"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Lettre de garantie irrévocable, \"10 % du prix total proposé dans la Soumission.\"",
+"estimation": 237081,
+"dureeMois": "2",
+"surDemande": false,
+"fermeture": "2026-12-14T14:00",
+"publie": "2026-11-25T09:32",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
+"72152700 - Pose et réparation de béton",
+"72153200 - Revêtement, calfeutrage, étanchéité et ignifugeage"
+],
+"description": "Objet de l’appel d’offres :\nLe projet consiste à\nune réfection de la structure de béton d’un bassin de captation des eaux dans\nle réservoir C2-0017, afin d'assurer la pérennité des installations. Il s’agit\nd’un grand bassin de captation des eaux qui répond au besoin des laboratoires\nhydrauliques de plusieurs laboratoires dans la faculté de génie. Des fissures\nde béton sont à injecter, des sections de béton sont à réparer. Des travaux de\nmembrane d’étanchéité seront aussi faits sur le plancher et les murs du bassin. \nDescription sommaire des options :\nAucune option n'est prévue au contrat.\nDurée du contrat :\n2 mois\nGarantie de soumission :\nUne garantie de soumission correspondant à dix pour cent (10 %) du montant total de la soumission\nGarantie d'exécution :\nUne garantie d’exécution et une garantie des obligations de l’entrepreneur pour gages, matériaux et services équivalant à cinquante pour cent (50 %) du montant du contrat chacune.\nDisponibilité du document d'appel d'offres :\nLes documents d'appel d'offres sont disponibles auprès du système électronique d'appel d'offres SEAO.\nPrésentation des soumissions:\nSeules les soumissions reçues au plus tard à l'heure et à la date limites fixées pour la réception des soumissions seront considérées. Il est de la responsabilité du soumissionnaire de s'assurer que les documents soient acheminés conformément aux modalités des documents d’appel d’offres.\nRéception des soumissions\nÀ moins d'indication contraire, la réception des soumissions est le lundi 14 décembre 2026, à 14h00. Veuillez référez à la section 1.07 du document Régie.\nVisite des lieux\nUne visite des lieux, non obligatoires est prévue le mardi 1er décembre 2026, 13h30. Veuillez référez à la section 1.02 du document Régie",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=c7321c65-429d-43e9-a335-78734c248402",
+"fourchette": null,
+"cautionExecution": "Oui (taux aux documents)",
+"cautionGages": "Oui, 50 %",
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-14 Au plus tard 14:00 Heure légale du Québec",
+"adresseDepot": "2500, boul. Université, service des immeubles (B4) Sherbrooke QC CAN J1K2R1",
+"ouverture": "2026-12-14 14:15 Heure légale du Québec",
+"adresseOuverture": "2500, boul. Université, service des immeubles (B4) Sherbrooke QC CAN J1K2R1"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-11-25T15:23",
+"source": "SEAO",
+"visiteObligatoire": true,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"fissure",
+"béton",
+"réfection"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"fissure",
+"béton",
+"réfection",
+"rénovation"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"fissure",
+"béton",
+"réfection",
+"rénovation"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"béton",
+"fissure",
+"réfection",
+"rénovation"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 20,
+"type": "Hors sujet",
+"resume": "Le projet consiste en la réfection de la structure de béton d'un bassin de captation d'eaux, incluant l'injection de fissures et la réparation de sections de béton, ainsi que des travaux de membrane d'étanchéité.",
+"pointsAttention": [
+"Visite des lieux non obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Sous-traitance",
+"raison": "Le contrat concerne principalement des travaux de béton et d'étanchéité, ce qui n'est pas le cœur de métier de la briqueteur-maçon et charpentier-menuisier.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-18"
+},
+{
+"id": "e65abbc9-4b86-488b-935e-4c4c1bd38198",
+"numero": "ING-2026-6300",
+"titre": "Travaux de remplacement de ventilateurs et démarreurs au Centre socio-récréatif",
+"organisme": "Ville de Sept-Îles",
+"regions": [
+"Côte-Nord"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "8",
+"surDemande": false,
+"fermeture": "2026-12-18T10:00",
+"publie": "2026-11-25T16:54",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72151200 - Construction et maintenance de systèmes de chauffage, de ventilation et de climatisation (cvc)",
+"72151204 - Construction de systèmes de conduits et de ventilation (cvc)",
+"72151207 - Installation et maintenance de systèmes de chauffage, de ventilation et de climatisation (cvc)",
+"72151500 - Installations électriques",
+"72151507 - Installation de commandes électroniques"
+],
+"description": "1.1 OBJET DE L’APPEL D’OFFRESLa Ville de Sept-Îles requiert des soumissions pour des travaux en ventilation, en électricité et en contrôle incluant, sans s’y limiter, tout matériel, matériaux et main d’œuvre requis à la pleine exécution des éléments ci-dessous : Salle mécanique # 1 (en haut de l’escalier est)Le remplacement des démarreurs du ventilateur d’alimentation et du ventilateur de retour du système de ventilation central principal du Centre socio-récréatif (système # 1). Ces contrôles seront remplacés par des entraînements à fréquence variable (EFV). Les travaux devront être exécutés selon les plans et le devis technique préparés par TR3E faisant partie intégrante du présent devis. Le contrat inclut la fourniture, l’installation, le raccordement, les essais et la mise en marche de tous les équipements. Salle mécanique # 2 (en haut de l’escalier ouest) Le remplacement du ventilateur d’alimentation d’air du gymnase du Centre socio-récréatif (système # 5). Le ventilateur d’alimentation existant a un débit de 12000 pcm et un moteur de 7.5HP à 600V 3 phases. Le ventilateur et son moteur seront remplacés par deux ventilateurs au débit de 6000 pcm chacun et deux moteurs de 5HP à 600V 3 phases. Le contrat inclut le raccordement des moteurs et le passage du câble jusqu’au centre de commande moteur (CCM), et l’enroulement et la sécurisation de l’excédent de câble à proximité du CCM. Le branchement à même le CCM et l’ajustement des protections des démarreurs existants conservés seront effectués par la Ville. L’adjudicataire devra effectuer les essais et mise en marche à la suite des branchements effectués par la Ville. Les électriciens de la Ville seront présents lors des essais et de la mise en marche et interviendront advenant tout problème en lien au branchement qu’ils auront effectué. 1.2 LOCALISATION DES TRAVAUXLes travaux auront lieu au 500, avenue Jolliet à Sept-Îles.3.9 ÉCHÉANCIER DES TRAVAUXLes travaux devront être réalisés dans un délai maximal de 6 semaines consécutives à partir de l’autorisation de la Ville de commencer les travaux. [...]Considérant l’envergure des travaux à réaliser et les contraintes d’exécution, l’adjudicataire doit mettre en place tous les effectifs requis pour respecter les délais d’exécution, pour la livraison de l’ensemble des ouvrages et pour compléter certains travaux précis, soit :- L’ensemble des travaux prévus au contrat doit être complété au plus tard le 30 septembre 2027.- L’accès aux services d’urgence (policiers, ambulanciers et pompiers, etc.) : en tout temps.- Mise en place d’une balise de protection pour protéger l’aire de travail : en tout temps.- Continuité d’exploitation du réseau de ventilation et stratégie pour minimiser l’impact et les temps d’arrêt. - Gestion des déchets, matériaux de démolition et matières recyclables: en tout temps.- Maintien de la propreté et bon ordre de toutes les zones utilisées et passages empruntés. L'adjudicataire a la responsabilité complète des travaux. Il doit les di",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=e65abbc9-4b86-488b-935e-4c4c1bd38198",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt papier (en personne ou par la poste)",
+"lienAutreSysteme": null,
+"limite": "2026-12-18 Avant 10:00 Heure légale du Québec",
+"adresseDepot": "SERVICE DES AFFAIRES JURIDIQUES (Ville de Sept-Îles) 700, boulevard Laure, bureau 227 Sept-Îles QC CAN G4R1Y1",
+"ouverture": "2026-12-18 10:00 Heure légale du Québec",
+"adresseOuverture": "SALLE DU CONSEIL MUNICIPAL (Ville de Sept-Îles) 700, boulevard Laure, bureau 229 Sept-Îles QC CAN G4R1Y1"
+},
+"conditions": [
+"Conditions de conformité et autres conditions"
+],
+"vuLe": "2026-11-25T18:28",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": false,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement de ventilateurs et de démarreurs dans le système de ventilation et d'électricité d'un centre socio-récréatif. Les travaux sont prévus sur une durée maximale de 6 semaines.",
+"pointsAttention": [
+"délai court"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne exclusivement des travaux de ventilation et d'électricité, ce qui n'est pas dans le domaine de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-18"
+},
+{
+"id": "26645f20-e9bc-465f-b3bc-953812f7d50f",
+"numero": "GRO-055-824-2",
+"titre": "Réfection des façades - Lot 2 - École polyvalente Arvida",
+"organisme": "Centre de services scolaire De La Jonquière.",
+"regions": [
+"Saguenay–Lac-Saint-Jean"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, 10% du prix total proposé dans la soumission",
+"estimation": 3931722,
+"dureeMois": "10",
+"surDemande": false,
+"fermeture": "2026-12-18T10:00",
+"publie": "2026-11-30T09:20",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72151400 - Installation de revêtements muraux",
+"72152400 - Installation de portes et de fenêtres"
+],
+"description": "Le projet consiste à changer\nles portes extérieures les fenêtres le revêtement de brique, ainsi que l’imperméabilisation\ndes perrons. Ajustement des thermopompes suivant les travaux de fenestration.\nTravaux d’étanchéité des murs extérieur en effectuant le changement de\nrevêtement de brique. Le tout sur la façade avant de bâtiment.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=26645f20-e9bc-465f-b3bc-953812f7d50f",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-18 Au plus tard 10:00 Heure légale du Québec",
+"adresseDepot": "3842, boul. Harvey Jonquière QC CAN G7X2Z4",
+"ouverture": null,
+"adresseOuverture": "3842, boul. Harvey Jonquière QC CAN G7X2Z4"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-11-30T18:56",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"brique",
+"façade",
+"réfection des façades",
+"réfection"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"brique",
+"façade",
+"réfection des façades",
+"réfection",
+"fenêtre",
+"bâtiment",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"brique",
+"façade",
+"réfection des façades",
+"réfection",
+"fenêtre",
+"bâtiment",
+"école"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"brique",
+"bâtiment",
+"façade",
+"fenêtre",
+"réfection",
+"réfection des façades",
+"école"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 95,
+"type": "Maçonnerie",
+"resume": "Le projet consiste à changer les portes extérieures, les fenêtres et le revêtement de brique de la façade avant d'une école polyvalente. Cela inclut l'étanchéisation des murs extérieurs par le changement du revêtement de brique.",
+"pointsAttention": [
+"Délai de 10 mois"
+],
+"recommandation": "Go",
+"mode": "Soumission directe",
+"raison": "Le cœur du contrat concerne la réfection de la façade et le changement du revêtement de brique, ce qui correspond directement aux compétences de maçonnerie et de briquetage.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-18"
+},
+{
+"id": "acdddea2-d096-498e-98c0-6dd23fc765ca",
+"numero": "26-055",
+"titre": "Inspection et réparation des équipements de cirque",
+"organisme": "Centre de services scolaire des Trois-Lacs",
+"regions": [
+"Montérégie"
+],
+"typeAvis": "Avis d’appel d’offres régionalisé",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": 27700,
+"dureeMois": "3",
+"surDemande": false,
+"fermeture": "2026-12-18T10:00",
+"publie": "2026-12-01T15:05",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "Fournir un service d’inspection et de réparation des équipements de cirque utilisés dans les établissements du Centre de services scolaire des Trois-Lacs cités à l’annexe 1. \nL’adjudicataire devra respecter les horaires de cours du Centre de services scolaire des Trois-Lacs de façon à ne pas perturber les cours au quotidien, en conséquence, les inspections devront être planifiées avec le chargé de projet du Centre de services scolaire des Trois-Lacs. (Voir annexe II pour le calendrier scolaire et journées pédagogiques). L’ensemble des inspections, la production des rapports et les travaux devront être complétées avant le 8 mars 2027. Dix jours suivant l’adjudication, l’adjudicataire devra fournir le calendrier des visites projetées pour approbation. \nL’entrepreneur devra notamment : \nFournir la main-d’œuvre qualifiée et en quantité suffisante; \nFournir son équipement de protection individuelle conforme aux exigences réglementaires en vigueur; \nFournir les outils et équipements appropriés aux travaux demandés par le Centre de services scolaire des Trois-Lacs, lorsque requis; \nFournir une estimation des coûts des travaux pour chaque travail de construction demandé; \nFournir les matériaux nécessaires à la demande du Centre de services scolaire des Trois-Lacs pour accomplir les travaux de construction dans lesquels l’entrepreneur est impliqué; \nFournir des services pour l’ensemble des bâtiments du Centre de services scolaire des Trois-Lacs.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=acdddea2-d096-498e-98c0-6dd23fc765ca",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-18 Avant 10:00 Heure légale du Québec",
+"adresseDepot": "400, Avenue Saint Charles Pavillon B Vaudreuil-Dorion QC CAN J7V6B1",
+"ouverture": null,
+"adresseOuverture": "400, Avenue Saint Charles Pavillon B Vaudreuil-Dorion QC CAN J7V6B1"
+},
+"conditions": [],
+"vuLe": "2026-12-02T03:30",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"construction d",
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"construction d",
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bâtiment",
+"construction d"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 10,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne l'inspection et la réparation des équipements de cirque dans les établissements du Centre de services scolaire des Trois-Lacs. L'entrepreneur devra fournir la main-d'œuvre, l'équipement et les matériaux nécessaires pour ces travaux.",
+"pointsAttention": [
+"délai court (travaux à compléter avant le 8 mars 2027)"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat ne concerne pas les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-18"
 }
 ]
