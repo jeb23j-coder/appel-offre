@@ -25442,7 +25442,21 @@
 "agrandissement"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 20,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux de systèmes intérieurs, isolation, peinture et signalisation pour l'agrandissement et le réaménagement d'un bloc opératoire et d'une chirurgie d'un jour à l'Hôpital Charles-Le Moyne. Le montant estimé est de 6 982 189,00 $ pour une durée prévue de 18 mois.",
+"pointsAttention": [
+"Délai de soumission (date de fermeture : 2027-01-26T15:00)",
+"Exigences de garantie de soumission (10% du montant de la soumission)",
+"Recommandation de soumission par voie électronique via SEAO"
+],
+"recommandation": "No-go",
+"mode": "Sous-traitance",
+"raison": "Le contrat concerne principalement les systèmes intérieurs, l'isolation et la peinture, ce qui n'est pas le cœur de métier de la briqueteur-maçon et charpentier-menuisier.",
+"version": 3
+}
 },
 {
 "id": "80391489-0ee0-41a5-879f-17c59c7113f6",
@@ -25502,7 +25516,20 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "Il s'agit des travaux d'agrandissement de l'écocentre Rose-Cohen par la Ville de Sherbrooke. La durée prévue pour les travaux est de 24 mois, avec un début possible des travaux le 3 mai 2027.",
+"pointsAttention": [
+"Délai de 24 mois",
+"Travaux préparatoires possibles avant mai 2027"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un agrandissement de bâtiment où la maçonnerie ou la charpenterie pourraient être impliquées, mais le titre ne spécifie pas clairement le cœur du contrat.",
+"version": 3
+}
 },
 {
 "id": "21684936-bf43-4899-88a5-56d68c3b5f17",
@@ -25584,7 +25611,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Cet appel d'offres concerne la mise aux normes de disjoncteurs pour quatre écoles du Centre de services scolaire de Montréal. La durée prévue pour la soumission est de 3 mois et le montant estimé est de 518 450,00 $.",
+"pointsAttention": [
+"visite formelle des lieux organisée par l’ORGANSIME PUBLIC le 5 janvier 2027 à 9 : 00."
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne la mise aux normes électriques dans des bâtiments scolaires et n'a aucun lien avec les métiers de la maçonnerie, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "480286ff-f243-499d-84a4-64d36e492518",
@@ -25663,7 +25702,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 90,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne la rénovation de l'enveloppe extérieure d'une école située à Montréal, couvrant une superficie de 1 400m2. La durée prévue pour la réalisation des travaux est de 46 semaines.",
+"pointsAttention": [
+"Visite obligatoire (15 janvier 2027 à 10h00)"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le projet est centré sur la rénovation de l'enveloppe extérieure d'un bâtiment, ce qui implique fortement les métiers de la maçonnerie et potentiellement de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
