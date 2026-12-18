@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-18T14:31",
-"seaoLus": 284,
-"retenus": 286,
-"nouveaux": 4,
+"date": "2026-12-18T17:38",
+"seaoLus": 285,
+"retenus": 287,
+"nouveaux": 1,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -25426,7 +25426,7 @@
 "réfection"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 60,
 "type": "Bâtiment (nos métiers en partie)",
@@ -25503,7 +25503,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -25589,7 +25589,7 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Bâtiment (nos métiers en partie)",
@@ -25664,7 +25664,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Bâtiment (nos métiers en partie)",
@@ -25677,6 +25677,68 @@
 "raison": "Le projet est un réaménagement de bâtiment, ce qui implique potentiellement des travaux de maçonnerie ou de charpenterie, mais le titre ne spécifie pas clairement le cœur du contrat.",
 "version": 3
 }
+},
+{
+"id": "e9abd623-2c0f-4225-8303-a6efc317aadc",
+"numero": "AO 21585",
+"titre": "Travaux à exécution sur demande d'un entrepreneur spécialisé en peinture et plâtrerie",
+"organisme": "Ville de Sherbrooke",
+"regions": [
+"Estrie"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "36",
+"surDemande": true,
+"fermeture": "2027-01-19T14:00",
+"publie": "2026-12-18T16:03",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72151301 - Peinture de bâtiment résidentiel",
+"72151302 - Peinture de bâtiments commerciaux",
+"72151303 - Peinture de bâtiments industriels"
+],
+"description": "La Ville de Sherbrooke demande des\nsoumissions pour les services d’un entrepreneur spécialisé en peinture et plâtrerie,\nle tout tel que décrit au devis technique qui est joint au présent\ndocument.\nLe contrat est d’une durée prévue de trois (3)\nans.\nDate d'ouverture : \nDate : 19 janvier 2027\nHeure : Au plus tard 14 h 00",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=e9abd623-2c0f-4225-8303-a6efc317aadc",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-01-19 Au plus tard 14:00 Heure légale du Québec",
+"adresseDepot": "Service de l'approvisionnement responsable 145, rue Wellington Nord, Bureau 200 Sherbrooke QC CAN J1H5C1",
+"ouverture": null,
+"adresseOuverture": "Service de l'approvisionnement responsable 145, rue Wellington Nord, Bureau 200 Sherbrooke QC CAN J1H5C1"
+},
+"conditions": [],
+"vuLe": "2026-12-18T17:37",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": true
 },
 {
 "id": "merx-3495149355",
