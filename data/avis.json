@@ -1,8 +1,8 @@
 {
 "meta": {
-"date": "2026-12-18T17:38",
-"seaoLus": 285,
-"retenus": 287,
+"date": "2026-12-19T10:43",
+"seaoLus": 286,
+"retenus": 288,
 "nouveaux": 1,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
@@ -25738,7 +25738,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -25751,6 +25751,66 @@
 "raison": "Le contrat concerne la peinture et la plâtrerie, ce qui n'est pas le cœur de métier de la maçonnerie/briquetage et charpenterie/menuiserie.",
 "version": 3
 }
+},
+{
+"id": "9ebef4ab-ae9b-4903-82c3-2ed69fff5290",
+"numero": "AIN2026-72024",
+"titre": "Démolition intérieure, désamiantage et décontamination du pavillon Lehmann à l’IUSMD",
+"organisme": "Santé Québec Ouest de l'ile de Montréal-Universitaire",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’intention",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "4",
+"surDemande": false,
+"fermeture": "2027-01-04T23:59",
+"publie": "2026-12-18T17:49",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "Santé Québec Ouest-de-l'Île-de-Montréal – Universitaire souhaite\noctroyer un contrat de gré à gré dans le cadre du projet visant de la\ndémolition intérieure, le désamiantage et la décontamination du pavillon\nLehmann à l’IUSMD avec le fournisseur Espace Construction inc. \nLe 23 janvier 2026, un\nimportant dégât d’eau a affecté les deux étages du pavillon Lehmann de l’Institut\nuniversitaire en santé mentale Douglas (IUSMD), entraînant l’interruption de\nses activités de recherche. La présence généralisée de matériaux contenant de\nl’amiante et les risques de dispersion des fibres ont conduit à une restriction\nd’accès aux deux étages par la Commission des normes, de l’équité, de la santé\net de la sécurité du travail (CNESST), suivant sa décision du 3 février 2026.\nLes rapports de\ncaractérisation et d’inspection de PL Services Conseils des 6 septembre 2024 et\n24 février 2026 confirment notamment la présence d’amiante dans les crépis\ncimentaires des murs et des plafonds, certains revêtements de plancher et\ncalorifuges. Les concentrations d’amiante chrysotile relevées dans certains\ncrépis atteignent de 10 à 25 %. Les inspections réalisées après le sinistre ont\négalement révélé des matériaux friables, des plafonds endommagés et une\ndispersion de débris potentiellement contaminés dans les laboratoires.\nLes interventions de\nnettoyage, de sécurisation et d’encapsulage réalisées depuis le sinistre ont\npermis de réduire certains risques et de préparer les interventions\nsubséquentes. Elles ne permettent toutefois pas de rétablir des conditions\npropices à une reprise normale et sécuritaire des activités de recherche.\nL’étendue généralisée de\nla contamination, l’imbrication des matériaux amiantés avec les composantes\nstructurales et électromécaniques ainsi que l’interconnexion des réseaux\ntechniques limitent considérablement les possibilités de réoccupation partielle\nou progressive des laboratoires.\nLa date prévue de conclusion du contrat est celle prévue à\nl'avis SEAO.\nSanté Québec Ouest-de-l'Île-de-Montréal – Universitaire invoque le fait qu'un\nappel d'offres public ne servirait pas l'intérêt public pour conclure le\ncontrat de gré à gré.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=9ebef4ab-ae9b-4903-82c3-2ed69fff5290",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2027-01-04",
+"adresseDepot": null,
+"ouverture": null,
+"adresseOuverture": null
+},
+"conditions": [],
+"vuLe": "2026-12-19T10:41",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": true
 },
 {
 "id": "merx-3495149355",
