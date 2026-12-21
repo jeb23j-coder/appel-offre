@@ -25813,7 +25813,20 @@
 "réhabilitation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Le projet concerne la réhabilitation et la mise à niveau du système CVCA URA-1 et P-128 au Collège de Maisonneuve. Le projet se déroule en milieu occupé et doit minimiser les impacts sur le fonctionnement de l'organisme.",
+"pointsAttention": [
+"visite obligatoire",
+"milieu occupé"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne la plomberie et la climatisation, ce qui n'est pas le cœur de métier de la maçonnerie/charpenterie.",
+"version": 3
+}
 },
 {
 "id": "d8d9aa62-43e1-4056-a86b-4fd8108867ed",
@@ -25897,7 +25910,19 @@
 "charpente"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 30,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement de transformateurs de courant 735 kV et inclut des travaux de bâtiment, des fondations en béton armé, de la charpente métallique et des travaux d'implantation électrique.",
+"pointsAttention": [
+"Montant estimé entre 10 000 000 $ et 20 000 000 $"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat est centré sur des travaux électriques et civils lourds, et n'a pas pour cœur de métier la maçonnerie ou la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
