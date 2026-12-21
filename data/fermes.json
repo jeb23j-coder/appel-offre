@@ -5260,202 +5260,6 @@
 "estimationVerifiee": true
 },
 {
-"id": "b301a240-0dc3-4465-9bcf-bfe4eeda22a4",
-"source": "SEAO",
-"numero": "532460452601",
-"titre": "Réfection de la toiture principale de la caserne #9",
-"organisme": "Municipalité de Stanbridge East",
-"regions": [
-"Estrie"
-],
-"fermeture": "2026-09-21T15:00",
-"publie": "2026-08-31T15:50",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=b301a240-0dc3-4465-9bcf-bfe4eeda22a4",
-"fermeArchive": true,
-"fermeLe": "2026-09-21",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-22T11:50",
-"soumissions": [
-{
-"nom": "GAGNÉ & ROY INC.",
-"montant": 132882.36
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "730614be-7e16-4b90-a0ff-27ad07ce445a",
-"source": "SEAO",
-"numero": "2025. 121",
-"titre": "La construction d'un pavillon sportif municipal et fourniture des équipements intégrés",
-"organisme": "Municipalité Saint-Jean-de-l'Île-d'Orléans",
-"regions": [
-"Capitale-Nationale"
-],
-"fermeture": "2026-09-21T14:00",
-"publie": "2026-07-13T17:07",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=730614be-7e16-4b90-a0ff-27ad07ce445a",
-"fermeArchive": true,
-"fermeLe": "2026-09-21",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-24T09:51",
-"soumissions": [
-{
-"nom": "Deltec Construction 2022 inc",
-"montant": 1349933.44
-},
-{
-"nom": "Nova Construction M.P. inc.",
-"montant": 1408325.67
-},
-{
-"nom": " Impec Entrepreneur Général inc.",
-"montant": 1424743.76
-},
-{
-"nom": "Constructions Envergure Inc.",
-"montant": 1456000.0
-},
-{
-"nom": "POINTCO INC.",
-"montant": 1570604.49
-},
-{
-"nom": "LAURÉAT PEPIN INC.",
-"montant": 1780152.46
-},
-{
-"nom": "LES CONSTRUCTIONS BELAND & LAPOINTE INC.",
-"montant": 2066445.67
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "c3d12b2e-9f22-4d01-af1e-8529d2d1d159",
-"source": "SEAO",
-"numero": "2026-09-01",
-"titre": "Réfection d'un toiture métallique d'un bâtiment (entrepôt Vieux-Moulin) - Réserve faunique des Laurentides",
-"organisme": "Société des établissements de plein air du Québec (Sépaq).",
-"regions": [
-"Capitale-Nationale"
-],
-"fermeture": "2026-09-21T11:00",
-"publie": "2026-09-01T13:33",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=c3d12b2e-9f22-4d01-af1e-8529d2d1d159",
-"fermeArchive": true,
-"fermeLe": "2026-09-21",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-22T11:25",
-"soumissions": [
-{
-"nom": "Construction Citadelle Inc.",
-"montant": 114415.0
-},
-{
-"nom": "TOITURES QUATRE-SAISONS INC.",
-"montant": 157925.0
-},
-{
-"nom": "GAGNÉ & ROY INC.",
-"montant": 161300.0
-},
-{
-"nom": "IMPÉRIAL ENTREPRENEUR GÉNÉRAL",
-"montant": 230031.57
-},
-{
-"nom": "RAYMOND MARTIN LTÉE",
-"montant": 239659.26
-}
-]
-},
-"estimation": 250000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "ad4ce291-87b6-4904-b06f-9d230dcb8cb1",
-"source": "SEAO",
-"numero": "M23 01223M501",
-"titre": "Réfection des marquises - École Le Carrefour",
-"organisme": "Centre de services scolaire des Laurentides.",
-"regions": [
-"Laurentides"
-],
-"fermeture": "2026-09-21T10:45",
-"publie": "2026-09-02T11:59",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=ad4ce291-87b6-4904-b06f-9d230dcb8cb1",
-"fermeArchive": true,
-"fermeLe": "2026-09-21",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-21T13:21",
-"soumissions": [
-{
-"nom": "LES CONSTRUCTIONS LANGLOIS MARLEAU INC.",
-"montant": 165000.0
-},
-{
-"nom": "CONSTRUCTION SAVCO INC.",
-"montant": 171000.0
-},
-{
-"nom": "MILE CONSTRUCTION INC.",
-"montant": 173950.4
-},
-{
-"nom": "CONSTRUCTION PIERRE LALANDE INC.",
-"montant": 327777.0
-}
-]
-},
-"estimation": 110000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "185d0755-a896-4b10-a8c6-86ae75718e2d",
-"source": "SEAO",
-"numero": "09E1-01-2526-AOP",
-"titre": "Réfection du plancher du gymnase École St-Augustine",
-"organisme": "Centre de services scolaire du Littoral",
-"regions": [
-"Côte-Nord"
-],
-"fermeture": "2026-09-21T10:00",
-"publie": "2026-08-24T10:13",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=185d0755-a896-4b10-a8c6-86ae75718e2d",
-"fermeArchive": true,
-"fermeLe": "2026-09-21",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-21T10:06",
-"soumissions": [
-{
-"nom": "GROUPE D'INVESTISSEMENT ET DE DEVELOPPEMENT COMMUNAUTAIRE MECATINA INC.",
-"montant": 351600.0
-},
-{
-"nom": "CONSTRUCTION POLARIS CMM INC.",
-"montant": 697000.0
-}
-]
-},
-"estimation": 372000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
 "id": "22e7f986-8851-4704-ae25-0402aa953fb8",
 "numero": "7000018353",
 "titre": "Hôtel de ville - Réfection d'un bassin de toiture ",
@@ -59015,7 +58819,26 @@
 }
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-15"
+"fermeLe": "2026-12-15",
+"fourchette": null,
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-21T10:36",
+"soumissions": [
+{
+"nom": "GROUPE GEYSER INC.",
+"montant": 23989533.75
+},
+{
+"nom": "MGB ASSOCIÉS INC.",
+"montant": 29126999.62
+},
+{
+"nom": "CELEB CONSTRUCTION LTÉE",
+"montant": 29627907.75
+}
+]
+}
 },
 {
 "id": "b562fc29-ddb7-4e4c-b709-3178c4c8b524",
@@ -60992,7 +60815,30 @@
 }
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-16"
+"fermeLe": "2026-12-16",
+"fourchette": null,
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-21T09:09",
+"soumissions": [
+{
+"nom": "ÉQUIPE TA INC.",
+"montant": 17450000.0
+},
+{
+"nom": "GRONDIN ACOUSTIQUE INC.",
+"montant": 22605000.0
+},
+{
+"nom": "PICHÉ SYSTÈME INTÉRIEUR INC.",
+"montant": 27414000.0
+},
+{
+"nom": "CONSTRUCTION MICHEL GAGNON LTÉE",
+"montant": 29777777.0
+}
+]
+}
 },
 {
 "id": "6d34f8a4-5036-4614-aca6-1cd14219ff35",
@@ -66230,7 +66076,22 @@
 }
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-18"
+"fermeLe": "2026-12-18",
+"fourchette": null,
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-21T10:34",
+"soumissions": [
+{
+"nom": "SCHINDLER ELEVATOR CORPORATION",
+"montant": 1260421.0
+},
+{
+"nom": "Ascenseurs TK (Canada) Limitée",
+"montant": 1306236.0
+}
+]
+}
 },
 {
 "id": "08a99b2a-d53d-4dd9-8be1-022aeb0cf75a",
@@ -66527,5 +66388,272 @@
 },
 "fermeArchive": true,
 "fermeLe": "2026-12-18"
+},
+{
+"id": "9176c0f1-bbd3-4fdd-be46-ca0f08376d5e",
+"numero": "498/2026",
+"titre": " Travaux de mise aux normes des conduites de drainage de toiture de la Centrale de traitement d’eau (CTE) - 2e demande",
+"organisme": "Ville de Granby",
+"regions": [
+"Estrie"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "3",
+"surDemande": false,
+"fermeture": "2026-12-21T14:00",
+"publie": "2026-12-01T10:14",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
+"72101510 - Maintenance ou réparation de la plomberie",
+"72151100 - Installation de plomberie",
+"72151906 - Pose de drains",
+"72152602 - Gouttières et tuyaux de descente d’eaux pluviales"
+],
+"description": "AVIS\nPUBLIC – PROCÉDURE OUVERTE\nAppel d'offres 498/2026 \nTravaux\nde mise aux normes des conduites de drainage de toiture de la Centrale de\ntraitement d’eau (CTE) - 2e demande\nDes soumissions scellées seront reçues par la Ville de Granby\nau plus tard 14 h, heure locale en vigueur, lundi, 21 décembre 2026, pour des travaux de mise aux normes des\ndrains de toit situés à la Centrale de traitement d’eau.\nPour être reçue, toute soumission doit se trouver\nphysiquement (sous forme papier), sous pli cacheté, à la réception de\nl'Hôtel de Ville situé au 87, rue Principale à Granby, au plus tard à\nl'heure et la date mentionnées ci-haut.\nLe soumissionnaire doit se procurer le document d’appel\nd’offres directement du Système Électronique d’Appel d’Offres (SÉAO) au coût\nétabli en consultant le site internet seao.gouv.qc.ca.\nLe soumissionnaire doit avoir un établissement au Québec ou\ndans un territoire visé par un accord intergouvernemental de libéralisation des\nmarchés applicable à la Ville de Granby selon les conditions de l’appel\nd’offres.\nLa Ville de Granby ne s'engage à accepter ni la plus basse ni\naucune des soumissions présentées et n'encourt aucune obligation envers les\nsoumissionnaires. Les soumissions seront ouvertes publiquement, immédiatement\naprès l'expiration du délai fixé pour leur réception, à l'Hôtel de Ville de\nGranby. Les soumissionnaires sont invités à assister à l'ouverture des\nsoumissions.\n Granby, le 1er\ndécembre 2026\nSteve-Éric Picard\nChef de division - Approvisionnements",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=9176c0f1-bbd3-4fdd-be46-ca0f08376d5e",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2026-12-21 Au plus tard 14:00 Heure légale du Québec",
+"adresseDepot": "87 rue Principale Granby QC CAN J2G2T8",
+"ouverture": null,
+"adresseOuverture": "87 rue Principale Granby QC CAN J2G2T8"
+},
+"conditions": [
+"Conditions de conformité et autres conditions"
+],
+"vuLe": "2026-12-02T03:30",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": false,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne les travaux de mise aux normes des conduites de drainage de toiture de la Centrale de traitement d’eau (CTE). La durée prévue est de 3 mois.",
+"pointsAttention": [
+"visite obligatoire"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat concerne la plomberie et le drainage, ce qui est hors du champ d'expertise de la maçonnerie/charpenterie/menuiserie.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-21"
+},
+{
+"id": "e2719600-874c-40a0-96ef-eebb8ddb5a6e",
+"numero": "RM-097-2026",
+"titre": "Remplacement du système de clés",
+"organisme": "CEGEP de La Pocatière",
+"regions": [
+"Bas-Saint-Laurent"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": 750000,
+"dureeMois": "6",
+"surDemande": false,
+"fermeture": "2026-12-21T11:00",
+"publie": "2026-12-04T14:15",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72101505 - Services de serrurerie"
+],
+"description": "Le Cégep de La Pocatière souhaite remplacer son système de clés\nmécaniques. Il s’agira d’un système de clés restreint de type institutionnel,\nutilisé pour assurer une meilleure sécurité ainsi qu’un meilleur contrôle des\nmouvements des employés et des visiteurs dans divers bâtiments.\nLe projet contiendra 221 cylindres mortaises à noyaux amovibles, 977\nnoyaux réguliers pour serrures cylindriques, ainsi que 90 cylindres à tiges\nà noyaux amovibles. Les quantités énumérées sont pour des fins de\nsoumission. Les quantités finales devront être valider sur place, par\nl’entrepreneur spécialisé retenu.\nLe projet comprend le remplacement de 899 nouvelles serrures\ncylindriques, de 12 serrures mortes cylindriques et de 610 plaques de\nfinition en forme de U pour l’installation des nouvelles serrures cylindriques,\nen remplacement des serrures mortaises.\nLes plaques de finition en U devront couvrir les préparations des serrures\nmortaises existantes.\nLe projet contient la fourniture des produits suivants :\n-200 anneaux sécurisés d’un diamètre d’un pouce (1’’), et\n-50 anneaux sécurisés d’un diamètre d’un pouce et cinq huit (1 5/8)\nInclure l’outillage nécessaire pour sceller les anneaux.\nLes produits équivalents devront être certifiés selon les normes\nBHMA/ANSI, et devront respecter la normalisation du client.\nLes nouvelles serrures cylindriques devront être certifiées BHMA/ANSI\n156.2-2011, série 4000, grade 1, homologuées UL 3 heures.\nLe soumissionnaire retenu devra effectuer les relevés de chaque serrure\nafin de valider les quantités, les types de cylindres ainsi que la quincaillerie\nexistante dans laquelle les nouveaux cylindres seront installés.\nDans le cadre des relevés des serrures, le soumissionnaire en serrurerie\ndevra informer, le client des composantes de quincaillerie défectueuses à\nremplacer. Ces remplacements seront traités en demande de changement.\nDans certains secteurs névralgiques, le technicien en serrurerie sera\naccompagné d’un gardien de sécurité pour effectuer le relevé de la\nquincaillerie.\nLes travaux ne devront pas nuire aux activités pédagogiques et\nadministratives. Toute interruption temporaire de l’utilisation d’une porte\nnévralgique devra être autorisée préalablement.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=e2719600-874c-40a0-96ef-eebb8ddb5a6e",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-21 Au plus tard 11:00 Heure légale du Québec",
+"adresseDepot": "140 4e avenue La Pocatière QC CAN G0R1Z0",
+"ouverture": "2026-12-21 11:00 Heure légale du Québec",
+"adresseOuverture": "140 4e avenue La Pocatière QC CAN G0R1Z0"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales.",
+"Sommaire des critères de sélection"
+],
+"vuLe": "2026-12-04T14:36",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "Le projet consiste à remplacer le système de clés mécaniques d'un Cégep pour améliorer la sécurité. Cela implique le remplacement de cylindres, de serrures cylindriques et de plaques de finition.",
+"pointsAttention": [
+"Toute interruption temporaire de l'utilisation d'une porte névralgique devra être autorisée préalablement."
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "L'appel d'offres concerne exclusivement des travaux de serrurerie et n'a aucun lien avec la maçonnerie, la charpenterie ou la menuiserie.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-21"
+},
+{
+"id": "7bd9b4c1-29db-42f9-ab83-e707da383638",
+"numero": "MRC - C2V 26-058",
+"titre": "ÉDIFICE CENTENAIRE DE LA MRC D’ARGENTEUIL - TRAVAUX DIVERS ET ENTRETIEN",
+"organisme": "MRC d'Argenteuil",
+"regions": [
+"Laurentides"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "3",
+"surDemande": false,
+"fermeture": "2026-12-21T11:00",
+"publie": "2026-12-04T14:11",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "Le présent appel d'offres consiste à obtenir des soumissions pour la réalisation de travaux divers et d'entretien de l'édifice centenaire de la MRC d'Argenteuil situé au 430 rue Grace à Lachute. Les travaux consistent, notamment, à procéder au rejointement des joints endommagés et au remplacement des pierres et des briques endommagées sur le bâtiment. Se référer au devis technique pour prendre connaissance de la portée et de l'ampleur des travaux.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=7bd9b4c1-29db-42f9-ab83-e707da383638",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt papier (en personne ou par la poste)",
+"lienAutreSysteme": null,
+"limite": "2026-12-21 Au plus tard 11:00 Heure légale du Québec",
+"adresseDepot": "430, rue Grace Lachute QC CAN J8H1M6",
+"ouverture": "2026-12-21 11:15 Heure légale du Québec",
+"adresseOuverture": "430, rue Grace Lachute QC CAN J8H1M6"
+},
+"conditions": [],
+"vuLe": "2026-12-04T14:36",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"brique",
+"pierre"
+],
+"motsOk": false,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"brique",
+"pierre",
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"brique",
+"pierre",
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"brique",
+"bâtiment",
+"pierre"
+],
+"motsOk": true,
+"nouveau": false,
+"analyse": {
+"pertinence": 95,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne les travaux divers et l'entretien d'un édifice centenaire, incluant le rejointement des joints endommagés et le remplacement des pierres et des briques endommagées.",
+"pointsAttention": [
+"Visite obligatoire"
+],
+"recommandation": "Go",
+"mode": "Soumission directe",
+"raison": "Le contrat concerne directement la maçonnerie (rejointoiement et remplacement de briques et pierres) et correspond parfaitement aux intérêts de l'entreprise.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-21"
 }
 ]
