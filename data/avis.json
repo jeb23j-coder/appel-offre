@@ -25635,7 +25635,19 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement d'un réservoir de mazout à l'école Courval à Neuville. La durée prévue du projet est de 2 mois pour un montant estimé de 250 000 $.",
+"pointsAttention": [
+"Contrat sur demande : non"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet concerne l'installation d'un réservoir et n'a aucun lien avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "3f2052bc-6e3a-4ba9-8986-1deac493d686",
@@ -25710,7 +25722,19 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 60,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "L'appel d'offres concerne la rénovation d'un centre multifonctionnel incluant des agrandissements, un entrepôt et une entrée avec ascenseur. La durée prévue est de 9 mois.",
+"pointsAttention": [
+"Contrat sur demande : non"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet est un agrandissement et une rénovation d'un bâtiment, ce qui inclut potentiellement des travaux de maçonnerie et/ou de charpenterie, mais le cœur du contrat n'est pas explicitement défini.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
