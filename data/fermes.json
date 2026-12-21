@@ -58678,7 +58678,46 @@
 }
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-15"
+"fermeLe": "2026-12-15",
+"fourchette": null,
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-15T15:14",
+"soumissions": [
+{
+"nom": "LE GROUPE DECAREL INC.",
+"montant": 29145000.0
+},
+{
+"nom": "CONSTRUCTIONS BÂTIMENTS QUÉBEC (BQ) INC.",
+"montant": 29427851.25
+},
+{
+"nom": "MARIEVILLE CONSTRUCTION INC.",
+"montant": 29471885.27
+},
+{
+"nom": "Construction Richelieu",
+"montant": 29606062.5
+},
+{
+"nom": "CONSTRUCTION G.C.P. INC.",
+"montant": 29988944.6
+},
+{
+"nom": "LES CONSTRUCTIONS LAVACON INC.",
+"montant": 31022612.62
+},
+{
+"nom": "SIDCAN INC.",
+"montant": 31271820.3
+},
+{
+"nom": "MAGIL CONSTRUCTION EST DU CANADA INC.",
+"montant": 32124015.0
+}
+]
+}
 },
 {
 "id": "d7be5230-671d-403a-9d39-9f824749e41f",
@@ -61202,7 +61241,41 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-16"
+"fermeLe": "2026-12-16",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-16T15:50",
+"soumissions": [
+{
+"nom": "9496-1687 Québec inc.",
+"montant": 849170.0
+},
+{
+"nom": "PROCOVA INC.",
+"montant": 882000.0
+},
+{
+"nom": "Anjalec Construction Inc.",
+"montant": 906688.0
+},
+{
+"nom": "Concept P.V.R. Inc.",
+"montant": 944868.0
+},
+{
+"nom": "PROCONSTRUCTION",
+"montant": 1041765.0
+},
+{
+"nom": "CONSTRUCTION PIERRE LALANDE INC.",
+"montant": 1163163.0
+},
+{
+"nom": "CONSTRUCTION MAJU LTÉE",
+"montant": 1318200.0
+}
+]
+}
 },
 {
 "id": "da8ebabf-8651-46a8-a795-59af684f9a2d",

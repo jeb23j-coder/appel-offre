@@ -1,8 +1,8 @@
 {
 "meta": {
-"date": "2026-12-21T15:06",
-"seaoLus": 285,
-"retenus": 287,
+"date": "2026-12-21T17:25",
+"seaoLus": 287,
+"retenus": 289,
 "nouveaux": 2,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
@@ -25635,7 +25635,7 @@
 "école"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -25722,7 +25722,7 @@
 "rénovation"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 60,
 "type": "Bâtiment (nos métiers en partie)",
@@ -25735,6 +25735,169 @@
 "raison": "Le projet est un agrandissement et une rénovation d'un bâtiment, ce qui inclut potentiellement des travaux de maçonnerie et/ou de charpenterie, mais le cœur du contrat n'est pas explicitement défini.",
 "version": 3
 }
+},
+{
+"id": "c5063bcf-084a-4ed4-9d0d-45c68a2d0a0d",
+"numero": "27014-1",
+"titre": "809_RÉHABILITATION ET MISE À NIVEAU CVCA- URA-1 ET P-128– 6220 ",
+"organisme": "Collège de Maisonneuve",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": 280000,
+"dureeMois": "6",
+"surDemande": false,
+"fermeture": "2027-01-19T10:00",
+"publie": "2026-12-21T16:27",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72101510 - Maintenance ou réparation de la plomberie",
+"72101511 - Installation, maintenance ou réparation de climatiseurs"
+],
+"description": "Le COLLÈGE de Maisonneuve (ci-après nommé «\nCOLLEGE ») dans le cadre de ses\ntravaux de maintien d’actifs, souhaite procéder à la réhabilitation et mise à\nniveau du système CVCA URA-1 et P-128 au 6220 rue Sherbrooke Est, Montréal\n(Québec) H1N 1C1.\nLe projet se déroule en milieu occupé. Le\nfonctionnement pédagogique est prioritaire et le projet doit être complété\nselon un calendrier qui minimise les impacts sur le fonctionnement de\nl’ORGANISME PUBLIC. \nCalendrier de la\nvisite des lieux : \n Date de la visite des lieux\n heure\n Point de rassemblement\n 7 JANVIER 2027\n Visite\n obligatoire\n 11h00\n Adresse : 6220 rue Sherbrooke Est, Montréal\n (Québec) H1N 1C1- Devant le Bureau de sécurité",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=c5063bcf-084a-4ed4-9d0d-45c68a2d0a0d",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-01-19 Au plus tard 10:00 Heure légale du Québec",
+"adresseDepot": "3800, rue Sherbrooke Est Local D-3754 Montréal QC CAN H1X2A2",
+"ouverture": "2027-01-19 10:00 Heure légale du Québec",
+"adresseOuverture": "3800, rue Sherbrooke Est Local D-3754 Montréal QC CAN H1X2A2"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-12-21T17:22",
+"source": "SEAO",
+"visiteObligatoire": true,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"réhabilitation"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"réhabilitation"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"réhabilitation"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"réhabilitation"
+],
+"motsOk": true,
+"nouveau": true
+},
+{
+"id": "d8d9aa62-43e1-4056-a86b-4fd8108867ed",
+"numero": "AM011999",
+"titre": "Côte-Nord / Poste Manicouagan - Remplacement de transformateurs de courant 735 kV, inductances XL5 & XL6",
+"organisme": "Hydro-Québec.",
+"regions": [
+"Côte-Nord"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Garantie de soumission: 10.00 %",
+"estimation": null,
+"dureeMois": "31",
+"surDemande": false,
+"fermeture": "2027-02-01T14:00",
+"publie": "2026-12-21T15:11",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
+"72120000 - Construction de bâtiments non résidentiels",
+"72121506 - Construction de centrales électriques"
+],
+"description": "Objet : Côte-Nord / Poste Manicouagan - Remplacement de transformateurs de courant 735 kV, inductances XL5 & XL6\nÀ titre indicatif et sans engagement d'Hydro-Québec, l'ordre de grandeur incluant les options est : entre 10 000 000 $ et 20 000 000 $\nDate limite de réception des plaintes : 11/01/2027\nCommunication des plaintes : https://www.hydroquebec.com/sefco2016/fournisseurs/fourn-plainte.html\nDemande d'information : Doit être adressée au responsable au minimum trois jours ouvrables avant la date et l'heure limites fixées pour la réception des soumissions\nDescription de l'objet : Les travaux du présent contrat incluent sans s’y limiter :\nTravaux de bâtiment\n•Travaux de mécanique du bâtiment (électricité, plomberie, ventilation)\n•Etc.\nTravaux civils\n•Fondations en béton armé; \n•Déblais/remblais; \n•Charpente métallique;\n•Caniveaux;\n•Etc.\nTravaux d’implantation électrique\n•Remplacement d’appareillage électrique;\n•Jeux de barres;\n•MALT;\n•Etc.\nTravaux de commande\n•Démantèlement de câbles\n•Installation de câbles;\n•Panneaux de commande;\n•Etc.\nChaloux, Nathalie\nCHALOUX.NATHALIE@HYDROQUEBEC.COM\nPoste : 9063\nVous pouvez consulter les documents liés à cet avis et soumissionner à partir du lien suivant :\nhttps://fournisseurs.hydroquebec.com/page.aspx/fr/bpm/process_manage_extranet/28250\nHydro-Québec ne s'engage à accepter aucune des propositions reçues.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=d8d9aa62-43e1-4056-a86b-4fd8108867ed",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2027-02-01 Au plus tard 14:00 Heure légale du Québec",
+"adresseDepot": "1500, Robert-Bourassa, 8e Montréal QC CAN H3A3S7",
+"ouverture": null,
+"adresseOuverture": "1500, Robert-Bourassa, 8e Montréal QC CAN H3A3S7"
+},
+"conditions": [],
+"vuLe": "2026-12-21T17:23",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"béton"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"béton",
+"charpente",
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"béton",
+"charpente",
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bâtiment",
+"béton",
+"charpente"
+],
+"motsOk": true,
+"nouveau": true
 },
 {
 "id": "merx-3495149355",
@@ -84586,7 +84749,46 @@
 }
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-15"
+"fermeLe": "2026-12-15",
+"fourchette": null,
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-15T15:14",
+"soumissions": [
+{
+"nom": "LE GROUPE DECAREL INC.",
+"montant": 29145000.0
+},
+{
+"nom": "CONSTRUCTIONS BÂTIMENTS QUÉBEC (BQ) INC.",
+"montant": 29427851.25
+},
+{
+"nom": "MARIEVILLE CONSTRUCTION INC.",
+"montant": 29471885.27
+},
+{
+"nom": "Construction Richelieu",
+"montant": 29606062.5
+},
+{
+"nom": "CONSTRUCTION G.C.P. INC.",
+"montant": 29988944.6
+},
+{
+"nom": "LES CONSTRUCTIONS LAVACON INC.",
+"montant": 31022612.62
+},
+{
+"nom": "SIDCAN INC.",
+"montant": 31271820.3
+},
+{
+"nom": "MAGIL CONSTRUCTION EST DU CANADA INC.",
+"montant": 32124015.0
+}
+]
+}
 },
 {
 "id": "d7be5230-671d-403a-9d39-9f824749e41f",
@@ -87110,7 +87312,41 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-16"
+"fermeLe": "2026-12-16",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-16T15:50",
+"soumissions": [
+{
+"nom": "9496-1687 Québec inc.",
+"montant": 849170.0
+},
+{
+"nom": "PROCOVA INC.",
+"montant": 882000.0
+},
+{
+"nom": "Anjalec Construction Inc.",
+"montant": 906688.0
+},
+{
+"nom": "Concept P.V.R. Inc.",
+"montant": 944868.0
+},
+{
+"nom": "PROCONSTRUCTION",
+"montant": 1041765.0
+},
+{
+"nom": "CONSTRUCTION PIERRE LALANDE INC.",
+"montant": 1163163.0
+},
+{
+"nom": "CONSTRUCTION MAJU LTÉE",
+"montant": 1318200.0
+}
+]
+}
 },
 {
 "id": "da8ebabf-8651-46a8-a795-59af684f9a2d",
