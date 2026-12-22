@@ -1,42 +1,12 @@
 {
  "meta": {
-  "date": "2026-12-22T12:35",
+  "date": "2026-12-22T18:10",
   "source": "AchatsCanada (CanadaBuys), données ouvertes du gouvernement du Canada",
   "licence": "Licence du gouvernement ouvert – Canada",
   "url": "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
   "lus": 952
  },
  "avis": [
-  {
-   "id": "ac-WS5967738782-Doc5973178348",
-   "source": "Achats Canada",
-   "numero": "WS5967738782",
-   "titre": "EJ196-251407_Entretien des portes basculantes_Shirley's Bay",
-   "organisme": "Ministère des Travaux publics et des Services gouvernementaux (SPAC)",
-   "regions": [
-    "Outaouais"
-   ],
-   "typeAvis": "Demande de propositions",
-   "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "000",
-   "cautionSoumission": "Voir les documents",
-   "estimation": null,
-   "fermeture": "2026-12-22T14:00",
-   "publie": "2026-11-23",
-   "debutPrevu": null,
-   "categorie": "Fédéral – construction",
-   "unspsc": [
-    "Services de construction, maintenance et réparation de bâtiment et services complémentaires",
-    "Services complémentaires au bâtiment",
-    "Service d'entretien des bâtiments"
-   ],
-   "livraison": [
-    "Région de la capitale nationale (RCN)"
-   ],
-   "contact": "Richard, Caroline (SPAC/PSPC) (elle-la / she-her) · caroline.richard@tpsgc-pwgsc.gc.ca",
-   "description": "MODIFICATION DE L'HEURE DE CLÔTURE: Veuillez ignorer l'heure de clôture de la date limite de réponse de la publication Ariba Discovery et l'heure de clôture de la publication AchatsCanada. Toutes les pièces justificatives requises et la soumission doivent être soumises au plus tard le mardi 22 décembre 2026 avant 14h00 HNE. Toutes les soumissions soumises après 14h00 HAE seront déclaré non conforme. Fournir les services entretien préventif des portes basculantes à Shirley’s Bay, situé au 3701 avenue Carling, Ottawa On., conformément à l’énoncé des travaux. - Aucune visite des lieux n’est prévue pour cette DDP.",
-   "lien": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032227?anId=ANONYMOUS"
-  },
   {
    "id": "ac-cb-165-25227243",
    "source": "Achats Canada",
