@@ -56632,7 +56632,21 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-15"
+"fermeLe": "2026-12-15",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-16T10:13",
+"soumissions": [
+{
+"nom": "CONSTRUCTION MARC BOLDUC INC.",
+"montant": 459900.0
+},
+{
+"nom": "CONSTRUCTIONS BSL INC.",
+"montant": 473357.0
+}
+]
+}
 },
 {
 "id": "f7c4a838-63b4-45dd-9736-9abea0c78098",

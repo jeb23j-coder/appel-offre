@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-22T15:42",
+"date": "2026-12-22T18:40",
 "seaoLus": 291,
 "retenus": 293,
-"nouveaux": 3,
+"nouveaux": 0,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -26083,7 +26083,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -26183,7 +26183,7 @@
 "charpente"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Hors sujet",
@@ -26268,7 +26268,7 @@
 "bois"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -83090,7 +83090,21 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-15"
+"fermeLe": "2026-12-15",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-16T10:13",
+"soumissions": [
+{
+"nom": "CONSTRUCTION MARC BOLDUC INC.",
+"montant": 459900.0
+},
+{
+"nom": "CONSTRUCTIONS BSL INC.",
+"montant": 473357.0
+}
+]
+}
 },
 {
 "id": "f7c4a838-63b4-45dd-9736-9abea0c78098",
