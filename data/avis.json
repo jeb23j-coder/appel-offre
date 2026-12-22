@@ -26083,7 +26083,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le remplacement du poste à carburant au CA de St-Jovite. Les travaux incluent la fourniture de main-d'œuvre, matériaux, équipements et services pour cette tâche.",
+"pointsAttention": [
+"Montant estimé entre 1 000 000 $ et 3 000 000 $"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat ne concerne pas les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "9210f493-0ec0-4d56-a199-951f5e20f5b1",
@@ -26171,7 +26183,19 @@
 "charpente"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne la construction et la maintenance de postes électriques et installations connexes pour Hydro-Québec dans la région de Lanaudière. Les travaux incluent la démolition de fondations, des travaux civils, la charpente métallique et l'installation d'appareillage électrique.",
+"pointsAttention": [
+"Montant estimé entre 60 000 000 $ et 80 000 000 $"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le contrat est centré sur les travaux d'infrastructure électrique et de génie civil, et non sur la maçonnerie ou la charpenterie/menuiserie comme cœur de métier.",
+"version": 3
+}
 },
 {
 "id": "8197dc8f-a6ff-4f2b-960e-491ddb00adfe",
@@ -26244,7 +26268,23 @@
 "bois"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'avis concerne la location, la disponibilité et le maintien en service d'équipements temporaires de ventilation et de traitement d'air pour une clinique. Le projet implique des équipements de ventilation, de refroidissement, de chauffage, et des tuyauteries.",
+"pointsAttention": [
+"visite obligatoire",
+"délai court",
+"cote de sécurité",
+"milieu occupé",
+"contrat sur demande"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le besoin concerne la ventilation et les systèmes mécaniques, ce qui est hors du champ de compétences de la maçonnerie, du briquetage et de la charpenterie/menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
