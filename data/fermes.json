@@ -38645,7 +38645,29 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-30"
+"fermeLe": "2026-11-30",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-08T11:56",
+"soumissions": [
+{
+"nom": "CONSTRUCTION ATCO INC.",
+"montant": 194614.97
+},
+{
+"nom": "CONSTRUCTION BENOÎT MOREAU INC.",
+"montant": 246638.6
+},
+{
+"nom": "Construction Danoco inc.",
+"montant": 338191.18
+},
+{
+"nom": "FM CONSTRUCTION ENTREPRENEUR GÉNÉRAL INC.",
+"montant": 464534.85
+}
+]
+}
 },
 {
 "id": "0146d856-9cab-44ca-bc12-87c31e6ddf4d",
