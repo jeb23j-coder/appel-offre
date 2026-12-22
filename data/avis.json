@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-21T17:25",
+"date": "2026-12-21T20:13",
 "seaoLus": 287,
 "retenus": 289,
-"nouveaux": 2,
+"nouveaux": 0,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -25813,7 +25813,7 @@
 "réhabilitation"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -25910,7 +25910,7 @@
 "charpente"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 30,
 "type": "Hors sujet",
@@ -30972,386 +30972,6 @@
 ]
 },
 "estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "e39f300e-53d4-4ab2-908f-649aeb998b7c",
-"source": "SEAO",
-"numero": "1673-2026-01",
-"titre": "Réfection logements #01, #15, #16 et #22 HLM Ste-Justine",
-"organisme": "Office d'habitation du Sud des Appalaches",
-"regions": [
-"Chaudière-Appalaches"
-],
-"fermeture": "2026-09-22T15:00",
-"publie": "2026-08-31T09:37",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=e39f300e-53d4-4ab2-908f-649aeb998b7c",
-"fermeArchive": true,
-"fermeLe": "2026-09-22",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-22T15:11",
-"soumissions": [
-{
-"nom": "CONSTRUCTION JL GROLEAU INC.",
-"montant": 244756.0
-},
-{
-"nom": "EXPERTS CONSTRUCTIONS MG INC.",
-"montant": 257400.0
-}
-]
-},
-"estimation": null,
-"fourchette": "139 000 $ à 347 399 $",
-"estimationVerifiee": true
-},
-{
-"id": "07227555-0700-462a-969d-fddf74d12106",
-"source": "SEAO",
-"numero": "APL00019774",
-"titre": "Rénovation des classes A210 et A211",
-"organisme": "Cégep Édouard-Montpetit",
-"regions": [
-"Montérégie"
-],
-"fermeture": "2026-09-22T14:00",
-"publie": "2026-09-03T11:35",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=07227555-0700-462a-969d-fddf74d12106",
-"fermeArchive": true,
-"fermeLe": "2026-09-22",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-22T16:11",
-"soumissions": [
-{
-"nom": "SENTERRE INC.",
-"montant": 479246.16
-},
-{
-"nom": "Gestion et Construction Senterre inc.",
-"montant": 537251.0
-},
-{
-"nom": "Corrado Entrepreneur Général",
-"montant": 555000.0
-},
-{
-"nom": "CONSTRUCTION EMERY PAQUETTE INC.",
-"montant": 579700.0
-},
-{
-"nom": "CONSTRUCTION L. MORIN INC.",
-"montant": 590425.0
-},
-{
-"nom": "130132 CANADA INC.",
-"montant": 663100.0
-}
-]
-},
-"estimation": 620000,
-"fourchette": "368 000 $ à 653 199 $",
-"estimationVerifiee": true
-},
-{
-"id": "5931c38b-1770-41b3-a822-9856ca56b5c5",
-"source": "SEAO",
-"numero": "7000017741",
-"titre": "Réfection des systèmes de ventilation au pavillon Richelieu",
-"organisme": "Ville de Trois-Rivières",
-"regions": [
-"Mauricie"
-],
-"fermeture": "2026-09-22T11:00",
-"publie": "2026-09-03T11:20",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=5931c38b-1770-41b3-a822-9856ca56b5c5",
-"fermeArchive": true,
-"fermeLe": "2026-09-22",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-22T14:41",
-"soumissions": [
-{
-"nom": "MULTI-ENERGIE BEST INC.",
-"montant": 120919.21
-},
-{
-"nom": "GESTION SEPTEM INC.",
-"montant": 130726.58
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "35bc0481-2104-4953-ac21-c583425d8032",
-"source": "SEAO",
-"numero": "307000",
-"titre": "Déconstruction complète et reconstruction de l’immeuble, Habitations Chester ",
-"organisme": "OMH de Montréal (OMHM)",
-"regions": [
-"Montréal"
-],
-"fermeture": "2026-09-22T11:00",
-"publie": "2026-08-03T19:21",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=35bc0481-2104-4953-ac21-c583425d8032",
-"fermeArchive": true,
-"fermeLe": "2026-09-22",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-28T14:16",
-"soumissions": [
-{
-"nom": "GESTION KARMAT",
-"montant": 7860170.45
-},
-{
-"nom": "GROUPE GEYSER INC.",
-"montant": 8355233.25
-},
-{
-"nom": "Piché Construction / Groupe Piché Construction Inc.",
-"montant": 9122710.92
-},
-{
-"nom": "MA2D CONSTRUCTION INC.",
-"montant": 9296165.66
-},
-{
-"nom": "CONSTRUCTION BLENDA INC.",
-"montant": 9437000.0
-},
-{
-"nom": "IMMOBILIER BELMON INC.",
-"montant": 9521975.44
-},
-{
-"nom": "EMJ CONSTRUCTION INC.",
-"montant": 9677638.91
-},
-{
-"nom": "SENI CONSTRUCTIONS",
-"montant": 9685935.63
-},
-{
-"nom": "GROUPE MODULE CONSTRUCTION INC.",
-"montant": 10038064.84
-},
-{
-"nom": "CONSTRUCTION DI PAOLO INC.",
-"montant": 11482592.57
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "bc876c62-ab31-4b79-9fb1-ff7ed10b684e",
-"source": "SEAO",
-"numero": "INV-9956-175-JPV",
-"titre": "Réfection de la toiture bassins A3, A4 et B | École primaire de l’Aquarelle",
-"organisme": "Centre de services scolaire des Patriotes",
-"regions": [
-"Montérégie"
-],
-"fermeture": "2026-09-22T11:00",
-"publie": "2026-08-19T15:27",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=bc876c62-ab31-4b79-9fb1-ff7ed10b684e",
-"fermeArchive": true,
-"fermeLe": "2026-09-22",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-22T13:14",
-"soumissions": [
-{
-"nom": "LES COUVERTURES ST-LÉONARD INC.",
-"montant": 302100.0
-},
-{
-"nom": "TOITURE ALPHA",
-"montant": 334294.46
-},
-{
-"nom": "TOITURES DURATEK INC.",
-"montant": 410000.0
-},
-{
-"nom": "LES ENTREPRISES CLOUTIER & GAGNON (1988) LTÉE",
-"montant": 425870.0
-}
-]
-},
-"estimation": 438200.0,
-"fourchette": "368 000 $ à 653 199 $",
-"estimationVerifiee": true
-},
-{
-"id": "cbbadb22-bb08-4b1d-b237-e0166a520706",
-"source": "SEAO",
-"numero": "2026-116-AO-GIR",
-"titre": "Réfection de l’enveloppe extérieure au 1230, rue Villeray à Montréal",
-"organisme": "Société d'habitation et de développement de Montréal",
-"regions": [
-"Montréal"
-],
-"fermeture": "2026-09-22T10:30",
-"publie": "2026-07-29T09:47",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=cbbadb22-bb08-4b1d-b237-e0166a520706",
-"fermeArchive": true,
-"fermeLe": "2026-09-22",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-22T16:23",
-"soumissions": [
-{
-"nom": "ACI- PONTS ET OUVRAGES D'ART INC.",
-"montant": 998444.05
-},
-{
-"nom": "CONSTRUCTION M.B. (2014) INC.",
-"montant": 1113379.81
-},
-{
-"nom": "S.A. CONSTRUCTION INC.",
-"montant": 1123204.57
-},
-{
-"nom": "XO Construction Inc.",
-"montant": 1240120.35
-},
-{
-"nom": "Groupe Balex inc.",
-"montant": 1286915.18
-},
-{
-"nom": "CONSTRUCTION J.-G. LESSARD & FILS INC.",
-"montant": 1413434.8
-},
-{
-"nom": "MAÇONNERIE RAINVILLE & FRÈRES INC.",
-"montant": 1414453.49
-},
-{
-"nom": "SETCO INC.",
-"montant": 1481935.77
-},
-{
-"nom": "GROUPE ERM INC.",
-"montant": 1576087.65
-},
-{
-"nom": "NORGEREQ LTÉE",
-"montant": 1598152.5
-},
-{
-"nom": "Construction PMM inc.",
-"montant": 1611058.44
-},
-{
-"nom": "CORPORATION DE CONSTRUCTION GERMANO",
-"montant": 1877005.97
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "31873e1b-9891-4bc0-934d-978c905ff378",
-"source": "SEAO",
-"numero": "AO-5364",
-"titre": "PDC – Démolition et reconstruction des aménagements du sous-sol",
-"organisme": "Société de télédiffusion du Québec.",
-"regions": [
-"Montréal"
-],
-"fermeture": "2026-09-22T10:00",
-"publie": "2026-06-30T18:14",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=31873e1b-9891-4bc0-934d-978c905ff378",
-"fermeArchive": true,
-"fermeLe": "2026-09-22",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-22T12:20",
-"soumissions": [
-{
-"nom": "EMJ CONSTRUCTION INC.",
-"montant": 5694347.58
-},
-{
-"nom": "MAÇONNERIE RAINVILLE & FRÈRES INC.",
-"montant": 5853320.0
-},
-{
-"nom": "GROUPE GEYSER INC.",
-"montant": 5875000.0
-},
-{
-"nom": "CONSTRUCTION GENFOR LTÉE",
-"montant": 5927000.0
-},
-{
-"nom": "CONSTRUCTION L. MORIN INC.",
-"montant": 5948965.0
-},
-{
-"nom": "CORPORATION DE CONSTRUCTION GERMANO",
-"montant": 6006072.0
-},
-{
-"nom": "PROCOVA INC.",
-"montant": 6382000.0
-},
-{
-"nom": "CONSTRUCTION SÉLECTION SRJ INC.",
-"montant": 6416939.25
-},
-{
-"nom": "Concept P.V.R. Inc.",
-"montant": 6999222.0
-},
-{
-"nom": "CONSTRUCTION T.J.L. INC.",
-"montant": 7137888.0
-}
-]
-},
-"estimation": 9700000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "e1f276ae-fe00-47ec-8422-f5d0ed3b388b",
-"source": "SEAO",
-"numero": "571-2601",
-"titre": "Rénovation du secteur PETF de l'école secondaire des Grandes-Marées",
-"organisme": "Centre de services scolaire des Rives-du-Saguenay",
-"regions": [
-"Saguenay–Lac-Saint-Jean"
-],
-"fermeture": "2026-09-22T09:00",
-"publie": "2026-08-31T10:10",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=e1f276ae-fe00-47ec-8422-f5d0ed3b388b",
-"fermeArchive": true,
-"fermeLe": "2026-09-22",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-22T09:11",
-"soumissions": [
-{
-"nom": "9042-5976 QUÉBEC INC.",
-"montant": 173500.0
-}
-]
-},
-"estimation": 200000,
 "fourchette": null,
 "estimationVerifiee": true
 },
@@ -87452,7 +87072,21 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-16"
+"fermeLe": "2026-12-16",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-16T15:30",
+"soumissions": [
+{
+"nom": "Filtrum inc.",
+"montant": 710085.61
+},
+{
+"nom": "NORDMEC CONSTRUCTION INC.",
+"montant": 819625.05
+}
+]
+}
 },
 {
 "id": "14110d7d-8962-4c96-a0d2-2454b71a2042",
