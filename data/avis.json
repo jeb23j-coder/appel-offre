@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-21T20:13",
-"seaoLus": 287,
-"retenus": 289,
-"nouveaux": 0,
+"date": "2026-12-22T12:53",
+"seaoLus": 288,
+"retenus": 290,
+"nouveaux": 3,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -11032,82 +11032,6 @@
 }
 },
 {
-"id": "96d2476d-a26c-437c-bd46-11f2a46653bc",
-"numero": "7002420",
-"titre": "Service d'entrepreneur général à exécution sur demande pour entretien et réparations",
-"organisme": "Université du Québec à Montréal",
-"regions": [
-"Montréal"
-],
-"typeAvis": "Avis d’appel d’offres",
-"cautionSoumission": "Cautionnement, Lettre de garantie irrévocable, Le SOUMISSIONNAIRE\ndoit accompagner sa Soumission d’une garantie de soumission équivalant à DIX\nPOUR CENT (10%) du prix total proposé dans sa Soumission.",
-"estimation": 2750000.0,
-"dureeMois": "36",
-"surDemande": true,
-"fermeture": "2026-12-22T11:00",
-"publie": "2026-11-27T16:33",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72000000 - Construction et maintenance de bâtiments ou d’installations",
-"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
-"72101500 - Services de maintenance et de réparation des bâtiments"
-],
-"description": "L'UQAM désire lancer un Appel d'Offres se rapportant à l'acquisition d'un service d'entrepreneur général à exécution sur demande, pour des Travaux d'entretien et de réparations, pour ses différents sites.\nL'UQAM suggère fortement aux Soumissionnaires d'avoir recours au dépôt d'une Soumission par voie électronique.\nTout Soumission doit être reçue, au plus tard à la date et à l'heure limites indiquées dans le présent avis d'Appel d'Offres, à l'endroit suivant :\nUniversité du Québec à Montréal\nDirection des approvisionnements \"Soumission\"\n1200 rue Berri (Quai de réception des marchandises)\nMontréal (Québec) Canada H2L 4S6\nLes Documents d'Appel d'Offres et ses Addendas ont préséance sur le présent avis.",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=96d2476d-a26c-437c-bd46-11f2a46653bc",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Dépôt électronique sur SEAO",
-"lienAutreSysteme": null,
-"limite": "2026-12-22 Au plus tard 11:00 Heure légale du Québec",
-"adresseDepot": "1200 rue Berri (UQAM) Montréal QC CAN H2L4S6",
-"ouverture": "2026-12-22 11:30 Heure légale du Québec",
-"adresseOuverture": "UQAM, Direction des approvisionnements 1430, rue St-Denis D-4200 (4e étage) Montréal QC CAN H2X3J8"
-},
-"conditions": [
-"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables."
-],
-"vuLe": "2026-11-27T18:13",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-}
-},
-"motsTrouves": [],
-"motsOk": false,
-"nouveau": false,
-"analyse": {
-"pertinence": 50,
-"type": "Hors sujet",
-"resume": "L'UQAM lance un appel d'offres pour un service d'entrepreneur général à exécution sur demande concernant l'entretien et les réparations de ses différents sites. Le montant estimé est de 2 750 000,00 $ sur une durée prévue de 36 mois.",
-"pointsAttention": [
-"Contrat sur demande"
-],
-"recommandation": "À vérifier",
-"mode": "Sous-traitance",
-"raison": "L'avis concerne un entrepreneur général pour entretien et réparations, ce qui pourrait inclure des lots de maçonnerie ou charpenterie, mais le cœur du contrat n'est pas spécifié.",
-"version": 3
-}
-},
-{
 "id": "2eed2646-e057-4d69-b0a8-6ddd1614cd8f",
 "numero": "2026-169-AO-DGA",
 "titre": "Remplacement du système de gicleurs dans le stationnement public de l'immeuble Chaussegros-de-Léry situé au 303, Notre-Dame Est à Montréal",
@@ -15350,78 +15274,6 @@
 "recommandation": "Go",
 "mode": "Sous-traitance",
 "raison": "Le cœur du contrat est la réfection de la façade impliquant directement la maçonnerie, ce qui correspond parfaitement à l'expertise de l'entreprise.",
-"version": 3
-}
-},
-{
-"id": "8c01ab56-4a74-4fbe-8280-88f88d9df376",
-"numero": "AIN2026-72023",
-"titre": "Complexe modulaire de recherche au pavillon Lehman à l’IUSMD ",
-"organisme": "Santé Québec Ouest de l'ile de Montréal-Universitaire",
-"regions": [
-"Montréal"
-],
-"typeAvis": "Avis d’intention",
-"cautionSoumission": "Non précisé sur l'avis",
-"estimation": null,
-"dureeMois": "7",
-"surDemande": false,
-"fermeture": "2026-12-21T23:59",
-"publie": "2026-12-03T23:59",
-"categorie": "C01 - Bâtiments",
-"unspsc": [
-"72000000 - Construction et maintenance de bâtiments ou d’installations"
-],
-"description": "Contrat visant la conception, la\n fabrication, la livraison, l’installation et la mise en service d’un complexe\n modulaire temporaire,\n avec une mise en service prévue en juin 2027.",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=8c01ab56-4a74-4fbe-8280-88f88d9df376",
-"fourchette": null,
-"cautionExecution": "Non précisé sur l'avis",
-"cautionGages": null,
-"depot": {
-"mode": "Voir les documents d'appel d'offres",
-"lienAutreSysteme": null,
-"limite": "2026-12-21",
-"adresseDepot": null,
-"ouverture": null,
-"adresseOuverture": null
-},
-"conditions": [],
-"vuLe": "2026-12-04T14:37",
-"source": "SEAO",
-"visiteObligatoire": false,
-"profils": {
-"jonathan": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"patrick": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-},
-"traian": {
-"motsTrouves": [],
-"motsOk": false,
-"familles": [],
-"tropCher": false
-}
-},
-"motsTrouves": [],
-"motsOk": false,
-"nouveau": false,
-"analyse": {
-"pertinence": 50,
-"type": "Bâtiment (nos métiers en partie)",
-"resume": "Le contrat vise la conception, la fabrication, la livraison, l'installation et la mise en service d'un complexe modulaire temporaire. La mise en service est prévue pour juin 2027.",
-"pointsAttention": [
-"Montant estimé non publié"
-],
-"recommandation": "À vérifier",
-"mode": "Sous-traitance",
-"raison": "Le projet concerne la construction et l'installation d'un bâtiment, ce qui pourrait inclure des lots de maçonnerie ou de charpenterie, mais le rôle exact de l'entreprise n'est pas précisé.",
 "version": 3
 }
 },
@@ -25923,6 +25775,210 @@
 "raison": "Le contrat est centré sur des travaux électriques et civils lourds, et n'a pas pour cœur de métier la maçonnerie ou la charpenterie/menuiserie.",
 "version": 3
 }
+},
+{
+"id": "b8d99be1-9060-4289-911c-ff272b592eb0",
+"numero": "2026-058",
+"titre": "Remplacement de la caméra gamma",
+"organisme": "Santé Québec Abitibi-Témiscamingue",
+"regions": [
+"Abitibi-Témiscamingue"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Traite bancaire, Chèque visé (certifié), Mandat postal, Lettre de garantie irrévocable, DIX POUR CENT (10%) du montant de la soumission",
+"estimation": 500000,
+"dureeMois": "7",
+"surDemande": false,
+"fermeture": "2027-01-28T15:00",
+"publie": "2026-12-22T10:22",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "Avis d’appel d’offres – Travaux de\nconstruction\nTitre\ndu contrat : Remplacement de la caméra gamma (no2026-058)\nSanté Québec Abitibi-Témiscamingue procède à un appel d’offres public se\nrapportant à l’exécution de travaux d’adaptation des locaux et des\ninfrastructures connexes pour le remplacement d’un appareil gamma à l’Hôpital\nde Val-d’Or. Les travaux\nincluent notamment l’architecture intérieure, le blindage et la protection\nradiologique, la mécanique du bâtiment (ventilation, climatisation et\nplomberie), l’électricité, les télécommunications, les contrôles, l’intégration\ndes équipements spécialisés, les essais et la mise en service. Le projet vise\nla modernisation des installations de médecine nucléaire et le maintien de la\nqualité des services.\nL’Entrepreneur devra coordonner ses travaux avec l’ensemble des\nintervenants identifiés aux plans et devis, incluant les fournisseurs des\néquipements et autres parties prenantes impliquées dans le projet. La caméra\ngamma sera installée par le fournisseur GE HealthCare.\nL’Organisme public ayant la\nfaculté d’adjuger à d'autres entrepreneurs, par contrats distincts, certains\ntravaux, l’Entrepreneur devra, le cas échéant, coordonner ses travaux avec ceux\ndes autres entrepreneurs et assurer les raccordements prévus ou indiqués dans\nleurs contrats. Il devra aussi leur fournir l’assistance et les services qu’il\nfournit habituellement à ses Sous-Contractants en plus d’assumer auprès d’eux\nles obligations de maître d’œuvre telles que définies dans la Loi sur la santé\net de la sécurité du travail (RLRQ, chapitre S-2.1).\nListe des travaux\ndistincts : \n- Câblage réseaux\nLes travaux\ndoivent être exécutés durant les heures normales de travail. Toutefois, lorsque\nrequis par les plans et devis ou en raison des contraintes opérationnelles du\nsite, des travaux en dehors des heures normales (soir) devront être prévus et\ncoordonnés par l’Entrepreneur.\nLes travaux\ndevront être réalisés en respectant la procédure de contrôle des infections\n(PCI) liée aux travaux de construction de l’Organisme public.\nTout soumissionnaire devra se\nconformer aux exigences contenues aux documents contractuels. Ceux-ci ne\npeuvent être obtenus que par l’intermédiaire du système électronique d’appel\nd’offres SEAO à l’adresse www.seao.gouv.qc.ca.\nAdresse de l’immeuble : \nHôpital de Val-d'Or\n725, 6e Rue\nVal-d'Or (Québec) J9P 3Y1\nAccords\napplicables : \nAccord\nde commerce et de coopération entre le Québec et l’Ontario (ACCQO) et Accord de\nlibre-échange canadien (ALEC)\nGarantie de soumissions :\nLa soumission doit être\naccompagnée d’une garantie de soumission correspondant à dix pour cent (10%) du\nmontant de la soumission.\nGarantie\nd’exécution :\nSous\npeine de se voir retirer le Contrat, l’Entrepreneur doit, dans les QUINZE (15)\njours à compter de la date de l’envoi de l’Avis d’adjudication, fournir à l’Organisme\npublic une garantie d’exécution et une garantie des obligations de\nl’Entrepreneur pour gages, matériaux et services qui doivent être fournies e",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=b8d99be1-9060-4289-911c-ff272b592eb0",
+"fourchette": null,
+"cautionExecution": "Oui (taux aux documents)",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-01-28 Avant 15:00 Heure légale du Québec",
+"adresseDepot": "1, 9e Rue (Pavillon Gabrielle-Laramée) Rouyn-Noranda QC CAN J9X2A9",
+"ouverture": null,
+"adresseOuverture": "1, 9e Rue (Pavillon Gabrielle-Laramée) Rouyn-Noranda QC CAN J9X2A9"
+},
+"conditions": [
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables.",
+"Le fournisseur doit déposer avec sa soumission une attestation valide délivrée par Revenu Québec relative à ses obligations fiscales."
+],
+"vuLe": "2026-12-22T12:51",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"construction d",
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"construction d",
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bâtiment",
+"construction d"
+],
+"motsOk": true,
+"nouveau": true
+},
+{
+"id": "28e11f8b-f9a4-4b81-9f92-c5bf0ddb47a8",
+"numero": "2027-CP-005",
+"titre": "Travaux de remplacement du quai de déchargement à la station de traitement des eaux usées",
+"organisme": "Ville de Repentigny.",
+"regions": [
+"Lanaudière"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "1",
+"surDemande": false,
+"fermeture": "2027-01-26T10:00",
+"publie": "2026-12-22T10:08",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
+"72101500 - Services de maintenance et de réparation des bâtiments",
+"72150000 - Travaux et maintenance liés aux métiers du bâtiment"
+],
+"description": "La ville de Repentigny requiert des soumissions pour les travaux de remplacement du quai de déchargement à la station de traitement des eaux usées.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=28e11f8b-f9a4-4b81-9f92-c5bf0ddb47a8",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-01-26 Au plus tard 10:00 Heure légale du Québec",
+"adresseDepot": "435 boul, Iberville Repentigny QC CAN J6A2B6",
+"ouverture": "2027-01-26 11:00 Heure légale du Québec",
+"adresseOuverture": "435 boul, Iberville Repentigny QC CAN J6A2B6"
+},
+"conditions": [
+"Conditions de conformité et autres conditions"
+],
+"vuLe": "2026-12-22T12:51",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": true
+},
+{
+"id": "35486313-040f-4342-a283-3f3226cbce32",
+"numero": "97082",
+"titre": "Travaux d'inspection et d'entretien des systèmes d'alimentation statique sans coupure",
+"organisme": "Ville de Québec",
+"regions": [
+"Capitale-Nationale"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "24",
+"surDemande": true,
+"fermeture": "2027-01-19T10:30",
+"publie": "2026-12-22T08:41",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72101500 - Services de maintenance et de réparation des bâtiments",
+"72151500 - Installations électriques",
+"72151514 - Maintenance de systèmes d’alimentation de secours"
+],
+"description": "La Ville demande des soumissions pour la fourniture de biens et/ou services qui consiste\nprincipalement en ce qui suit :\nInspection et travaux d'entretien des systèmes d'alimentation statique sans coupure (ASSC).\nPour plus de détails, voir le devis technique.\nSaviez-vous que la Ville de\nQuébec diffuse sur son site Internet une vitrine inversée qui permet d’avoir un\naperçu de certains appels d’offres à venir avant leur publication sur le\nSystème électronique d’appels d’offres (SEAO)? Saviez-vous aussi que vous\npouvez demander à recevoir un avis lorsqu’un projet d’appel d’offres présent à\nla vitrine inversée est publié sur SEAO? La vitrine inversée peut être\nconsultée :\nhttps://www.ville.quebec.qc.ca/gens_affaires/fournisseur/vitrine-inversee.aspx",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=35486313-040f-4342-a283-3f3226cbce32",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-01-19 Au plus tard 10:30 Heure légale du Québec",
+"adresseDepot": "50, rue Marie-de-l'Incarnation Entrée principale Québec QC CAN G1N3E7",
+"ouverture": null,
+"adresseOuverture": "50, rue Marie-de-l'Incarnation Entrée principale Québec QC CAN G1N3E7"
+},
+"conditions": [
+"Conditions de conformité et autres conditions"
+],
+"vuLe": "2026-12-22T12:51",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": true
 },
 {
 "id": "merx-3495149355",
@@ -47841,7 +47897,66 @@
 }
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-12"
+"fermeLe": "2026-11-12",
+"fourchette": null,
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-22T10:28",
+"soumissions": [
+{
+"nom": "Construction Citadelle Inc.",
+"montant": 0.0
+},
+{
+"nom": "CONSTRUCTION DURAND INC.",
+"montant": 0.0
+},
+{
+"nom": "CONSTRUCTION PIERRE BLOUIN INC.",
+"montant": 0.0
+},
+{
+"nom": "EBC INC.",
+"montant": 0.0
+},
+{
+"nom": "GROUPE AXOR INC.",
+"montant": 0.0
+},
+{
+"nom": "GROUPE GEYSER INC.",
+"montant": 0.0
+},
+{
+"nom": "Kamco constuction inc",
+"montant": 0.0
+},
+{
+"nom": "L.F.G. CONSTRUCTION",
+"montant": 0.0
+},
+{
+"nom": "LES CONSTRUCTIONS BELAND & LAPOINTE INC.",
+"montant": 0.0
+},
+{
+"nom": "Magil Construction Est du Canada inc.",
+"montant": 0.0
+},
+{
+"nom": "MARCEL CHAREST ET FILS INC.",
+"montant": 0.0
+},
+{
+"nom": "POMERLEAU INC.",
+"montant": 0.0
+},
+{
+"nom": "TISSEUR INC.",
+"montant": 0.0
+}
+]
+}
 },
 {
 "id": "0ce0ae40-6d3e-48e2-a6b3-bb168e5c13bc",
@@ -64376,7 +64491,21 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-11-30"
+"fermeLe": "2026-11-30",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-01T09:10",
+"soumissions": [
+{
+"nom": "ELB Construction",
+"montant": 98850.0
+},
+{
+"nom": "Constructions Envergure Inc.",
+"montant": 115000.0
+}
+]
+}
 },
 {
 "id": "689ad396-d613-49ef-8c8e-2b1c8996f4f3",
@@ -92458,6 +92587,158 @@
 },
 "fermeArchive": true,
 "fermeLe": "2026-12-21"
+},
+{
+"id": "96d2476d-a26c-437c-bd46-11f2a46653bc",
+"numero": "7002420",
+"titre": "Service d'entrepreneur général à exécution sur demande pour entretien et réparations",
+"organisme": "Université du Québec à Montréal",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Cautionnement, Lettre de garantie irrévocable, Le SOUMISSIONNAIRE\ndoit accompagner sa Soumission d’une garantie de soumission équivalant à DIX\nPOUR CENT (10%) du prix total proposé dans sa Soumission.",
+"estimation": 2750000.0,
+"dureeMois": "36",
+"surDemande": true,
+"fermeture": "2026-12-22T11:00",
+"publie": "2026-11-27T16:33",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72100000 - Services de construction, de réparation et d’entretien d’immeubles",
+"72101500 - Services de maintenance et de réparation des bâtiments"
+],
+"description": "L'UQAM désire lancer un Appel d'Offres se rapportant à l'acquisition d'un service d'entrepreneur général à exécution sur demande, pour des Travaux d'entretien et de réparations, pour ses différents sites.\nL'UQAM suggère fortement aux Soumissionnaires d'avoir recours au dépôt d'une Soumission par voie électronique.\nTout Soumission doit être reçue, au plus tard à la date et à l'heure limites indiquées dans le présent avis d'Appel d'Offres, à l'endroit suivant :\nUniversité du Québec à Montréal\nDirection des approvisionnements \"Soumission\"\n1200 rue Berri (Quai de réception des marchandises)\nMontréal (Québec) Canada H2L 4S6\nLes Documents d'Appel d'Offres et ses Addendas ont préséance sur le présent avis.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=96d2476d-a26c-437c-bd46-11f2a46653bc",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2026-12-22 Au plus tard 11:00 Heure légale du Québec",
+"adresseDepot": "1200 rue Berri (UQAM) Montréal QC CAN H2L4S6",
+"ouverture": "2026-12-22 11:30 Heure légale du Québec",
+"adresseOuverture": "UQAM, Direction des approvisionnements 1430, rue St-Denis D-4200 (4e étage) Montréal QC CAN H2X3J8"
+},
+"conditions": [
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables."
+],
+"vuLe": "2026-11-27T18:13",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": false,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'UQAM lance un appel d'offres pour un service d'entrepreneur général à exécution sur demande concernant l'entretien et les réparations de ses différents sites. Le montant estimé est de 2 750 000,00 $ sur une durée prévue de 36 mois.",
+"pointsAttention": [
+"Contrat sur demande"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "L'avis concerne un entrepreneur général pour entretien et réparations, ce qui pourrait inclure des lots de maçonnerie ou charpenterie, mais le cœur du contrat n'est pas spécifié.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-22"
+},
+{
+"id": "8c01ab56-4a74-4fbe-8280-88f88d9df376",
+"numero": "AIN2026-72023",
+"titre": "Complexe modulaire de recherche au pavillon Lehman à l’IUSMD ",
+"organisme": "Santé Québec Ouest de l'ile de Montréal-Universitaire",
+"regions": [
+"Montréal"
+],
+"typeAvis": "Avis d’intention",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "7",
+"surDemande": false,
+"fermeture": "2026-12-21T23:59",
+"publie": "2026-12-03T23:59",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "Contrat visant la conception, la\n fabrication, la livraison, l’installation et la mise en service d’un complexe\n modulaire temporaire,\n avec une mise en service prévue en juin 2027.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=8c01ab56-4a74-4fbe-8280-88f88d9df376",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2026-12-21",
+"adresseDepot": null,
+"ouverture": null,
+"adresseOuverture": null
+},
+"conditions": [],
+"vuLe": "2026-12-04T14:37",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": false,
+"analyse": {
+"pertinence": 50,
+"type": "Bâtiment (nos métiers en partie)",
+"resume": "Le contrat vise la conception, la fabrication, la livraison, l'installation et la mise en service d'un complexe modulaire temporaire. La mise en service est prévue pour juin 2027.",
+"pointsAttention": [
+"Montant estimé non publié"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le projet concerne la construction et l'installation d'un bâtiment, ce qui pourrait inclure des lots de maçonnerie ou de charpenterie, mais le rôle exact de l'entreprise n'est pas précisé.",
+"version": 3
+},
+"fermeArchive": true,
+"fermeLe": "2026-12-22"
 }
 ]
 }
