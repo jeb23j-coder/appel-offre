@@ -38738,7 +38738,17 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-01"
+"fermeLe": "2026-12-01",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-01T16:26",
+"soumissions": [
+{
+"nom": "R.T. & TONY ELECTRIQUE INC.",
+"montant": 1136520.0
+}
+]
+}
 },
 {
 "id": "07a6c892-30aa-4f7d-906a-779519572a3d",
