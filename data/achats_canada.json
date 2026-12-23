@@ -1,10 +1,10 @@
 {
  "meta": {
-  "date": "2026-12-22T18:10",
+  "date": "2026-12-23T12:22",
   "source": "AchatsCanada (CanadaBuys), données ouvertes du gouvernement du Canada",
   "licence": "Licence du gouvernement ouvert – Canada",
   "url": "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
-  "lus": 952
+  "lus": 932
  },
  "avis": [
   {
@@ -70,16 +70,16 @@
    ],
    "livraison": [
     "Colombie-Britannique",
-    "Ontario (sauf RCN)",
     "Canada",
+    "Ontario (sauf RCN)",
+    "Alberta",
+    "Terre-Neuve-et-Labrador",
+    "Île-du-Prince-Édouard",
     "Nouvelle-Écosse",
     "Région de la capitale nationale (RCN)",
-    "Île-du-Prince-Édouard",
-    "Saskatchewan",
-    "Terre-Neuve-et-Labrador",
-    "Alberta",
-    "Québec (sauf RCN)",
     "Nouveau-Brunswick",
+    "Saskatchewan",
+    "Québec (sauf RCN)",
     "Manitoba"
    ],
    "contact": "Timothy Berg · timothy.berg@cra-arc.gc.ca · (343) 294-7324",
@@ -97,7 +97,7 @@
    ],
    "typeAvis": "Demande de propositions",
    "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "006",
+   "modification": "007",
    "cautionSoumission": "Voir les documents",
    "estimation": null,
    "fermeture": "2027-01-06T14:00",
@@ -110,8 +110,8 @@
    ],
    "livraison": [
     "Québec",
-    "Gaspésie–Îles-de-la-Madeleine",
     "Gaspé",
+    "Gaspésie–Îles-de-la-Madeleine",
     "Québec (sauf RCN)"
    ],
    "contact": "Alexandre Parenteau · alexandre.parenteau@dec-ced.gc.ca · (438) 458-3165",
@@ -214,7 +214,7 @@
    ],
    "typeAvis": "Demande de propositions",
    "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "006",
+   "modification": "007",
    "cautionSoumission": "Voir les documents",
    "estimation": null,
    "fermeture": "2027-01-07T14:00",
@@ -227,8 +227,8 @@
    ],
    "livraison": [
     "Québec",
-    "Québec (sauf RCN)",
     "Gaspésie–Îles-de-la-Madeleine",
+    "Québec (sauf RCN)",
     "Gaspé"
    ],
    "contact": "Alexandre Parenteau · alexandre.parenteau@dec-ced.gc.ca · (438) 458-3165",
@@ -421,7 +421,7 @@
    ],
    "typeAvis": "Demande de propositions",
    "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "000",
+   "modification": "001",
    "cautionSoumission": "Voir les documents",
    "estimation": null,
    "fermeture": "2027-01-19T14:00",
@@ -449,7 +449,7 @@
    ],
    "typeAvis": "Demande de propositions",
    "methode": "Concurrentielle - Invitation ouverte à soumissionner",
-   "modification": "004",
+   "modification": "005",
    "cautionSoumission": "Voir les documents",
    "estimation": null,
    "fermeture": "2027-01-20T14:00",
@@ -650,8 +650,8 @@
     "Services de location et de crédit-bail de machinerie et de matériel de construction"
    ],
    "livraison": [
-    "Québec (sauf RCN)",
-    "Canada"
+    "Canada",
+    "Québec (sauf RCN)"
    ],
    "contact": "Marc-Antoine Cuerrier · marc-antoine.cuerrier@bgis.com · (343) 571-8867",
    "description": "Avis#1\r\nLes documents suivants sont publiés à titre d'information générale: \r\n\r\nPresentation: Optional Information Session \r\nNom du document: \r\nRFP BCH2026-250-01 Optional Information Session EN BCH 2026-12-07.PDF \r\n\r\nPrésentation: Session d’information facultative \r\nNom du document: \r\nDDP BCH2026-250-01 Session d’Information facultative FR MC 2026-12-07.PDF",
@@ -683,8 +683,8 @@
    ],
    "livraison": [
     "Canada",
-    "Région de la capitale nationale (RCN)",
-    "Ottawa"
+    "Ottawa",
+    "Région de la capitale nationale (RCN)"
    ],
    "contact": "Alexandra Cleave · acleave@bch-mc.ca",
    "description": "Cette demande de propositions (DDP) est lancée afin d’obtenir les services professionnels d’un entrepreneur pour la propriété située au 1495, chemin Heron, à Ottawa (Ontario).",
