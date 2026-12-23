@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-22T18:40",
-"seaoLus": 291,
-"retenus": 293,
-"nouveaux": 0,
+"date": "2026-12-23T12:46",
+"seaoLus": 293,
+"retenus": 295,
+"nouveaux": 2,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -26287,6 +26287,139 @@
 }
 },
 {
+"id": "c48a4e9f-19b2-4041-9c10-8a6fdedc0bc3",
+"numero": "AE-AO-2026122",
+"titre": "ACHAT ET INSTALLATION D'UN BÂTIMENT PRÉFABRIQUÉ",
+"organisme": "Santé Québec Laurentides",
+"regions": [
+"Laurentides"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": 250000,
+"dureeMois": "2",
+"surDemande": false,
+"fermeture": "2027-01-21T11:00",
+"publie": "2026-12-23T11:31",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "le 1er décembre 2024, Santé Québec a été\ncréé en vertu de la Loi sur la gouvernance du système de santé et de services\nsociaux (L.R.Q., c. G-1.021). \n Santé Québec Laurentides à titre\nd’établissement de Santé Québec est réparti sur plus de 100 installations\nsituées sur un territoire de 20 500 km2. Il compte plus de 17 900 employés et\nplus de 1 100 médecins qui offrent des soins et services en santé à une\npopulation de près de 685 000 personne\nSanté Québec Laurentides souhaite solliciter le marché en vue de\nl’octroi d’un contrat à un entrepreneur pour le démantèlement du bâtiment\nmodulaire existant ainsi que la fourniture et l’installation d’un nouveau\nbâtiment préfabriqué à l’Hôpital de Saint-Jérôme.\n La durée prévue au contrat\nest de 2 mois.\nLieu des travaux :\nHôpital de\nSt-Jérôme\n290 de\n Montigny\nSt-Jérôme\n(QC) J7Z 5T3\nAucune garantie de soumission ni garantie d’exécution n’est exigée dans\nle cadre du présent appel d’offres.\n TOUS LES DOCUMENTS D’APPEL D’OFFRES ONT ÉTÉ\nDÉPOSÉS SUR LE SITE WWW.SEAO.CA ET\nLE SOUMISSIONNAIRE DOIT LES ACQUÉRIR SUR CE SITE.\nModalités pour le dépôt\ndes Soumissions\nLe dépôt de soumission\npar voie électronique est permis, selon les modalités décrites dans les\ndocuments d’appel d’offres;\nOu, \nLe dépôt d’une\nsoumission en format papier est permis. L’adresse de réception est la suivante\n: \nCENTRE INTÉGRÉ DE SANTÉ\nET DE SERVICES SOCIAUX\nService de\nl'approvisionnement, Porte 2\n 1000, rue Labelle\n Saint-Jérôme\n(Québec) J7Z 5N6\nInstruction pour vous\nsituer où est la porte 2 au 1000 Labelle, si vous êtes en face de la bâtisse,\nla porte 2 est située à votre droite. Veuillez entrer par cette porte, la\npremière porte à droite est la clinique Ambulatoire vous devez y déposer votre\nsoumission une personne fera la réception de votre soumission. Si vous désirez\nassister à l’ouverture, vous devez attendre la personne responsable du dossier\nqui viendra chercher votre soumission quelques minutes avant l’ouverture.\nLa date limite\nest : Le 21 Janvier 2027 \nL’heure limite\nest : 11h\nLa date limite de dépôt\ndes soumissions est de rigueur et l’ouverture publique des soumissions aura\nlieu immédiatement par la suite.\nInformations\ncomplémentaires\nLa date limite fixée\npour la réception des plaintes formulées en vertu de l’article 21.0.4 de la Loi\nsur les contrats des organismes publics (LCOP) est le 07 Janvier 2027\nL’appel d’offres et,\nconséquemment, le contrat sont assujettis à L’Accord de commerce et de\ncoopération entre le Québec et de l'Ontario (ACCQO) .\nSanté Québec Laurentides\nne s’engage pas à accepter, la plus basse, ni aucune des soumissions, ni à\nréaliser en partie ou en totalité l’objet de l’appel d’offres.\nPour toutes informations supplémentaires, veuillez\ncommuniquer avec Mme Amel Errajhi par courrier électronique au: amel.errajhi.cissslau@ssss.gouv.qc.ca",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=c48a4e9f-19b2-4041-9c10-8a6fdedc0bc3",
+"fourchette": null,
+"cautionExecution": "Oui (taux aux documents)",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-01-21 Au plus tard 11:00 Heure légale du Québec",
+"adresseDepot": "1000 boul Labelle Porte 2, local 1001 (réception) Saint-Jérôme QC CAN J7Z5N6",
+"ouverture": "2027-01-21 11:00 Heure légale du Québec",
+"adresseOuverture": "1000, rue Labelle Porte 3, local SS001 Saint-Jérôme QC CAN J7Z5N6"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables."
+],
+"vuLe": "2026-12-23T12:44",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"familles": [
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"bâtiment"
+],
+"motsOk": true,
+"nouveau": true
+},
+{
+"id": "792ed504-a6b4-4068-b87d-658780400ad2",
+"numero": "532-12015-2602",
+"titre": "ACQUISITION, FOURNITURE ET INSTALLATION D’UN SYSTÈME DE RÉFRIGÉRATION DE PATINOIRE",
+"organisme": "Ville de Saint-Antonin",
+"regions": [
+"Bas-Saint-Laurent"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "4",
+"surDemande": false,
+"fermeture": "2027-02-04T11:00",
+"publie": "2026-12-23T10:00",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72151205 - Construction de systèmes de réfrigération (cvc)"
+],
+"description": "La Ville de Saint-Antonin (ci-après, la « Ville ») sollicite des soumissions par procédure ouverte afin de procéder à l’acquisition, la fourniture et l’installation d’un système de réfrigération de patinoire.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=792ed504-a6b4-4068-b87d-658780400ad2",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2027-02-04 Au plus tard 11:00 Heure légale du Québec",
+"adresseDepot": "261, rue Principale Saint-Antonin QC CAN G0L2J0",
+"ouverture": "2027-02-04 11:15 Heure légale du Québec",
+"adresseOuverture": "261, rue Principale Saint-Antonin QC CAN G0L2J0"
+},
+"conditions": [],
+"vuLe": "2026-12-23T12:44",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": true
+},
+{
 "id": "merx-3495149355",
 "source": "Merx",
 "numero": "3495149355",
@@ -31106,234 +31239,6 @@
 ]
 },
 "estimation": 7800000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "6164e0f6-7355-442e-be43-d9a7bb97e861",
-"source": "SEAO",
-"numero": "25-3269P",
-"titre": "Mise à niveau CVAC de la cuisine de l'école des Métiers de l'aérospatiale de Montréal",
-"organisme": "Centre de services scolaire de Montréal / BDA",
-"regions": [
-"Montréal"
-],
-"fermeture": "2026-09-23T14:00",
-"publie": "2026-08-19T08:33",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=6164e0f6-7355-442e-be43-d9a7bb97e861",
-"fermeArchive": true,
-"fermeLe": "2026-09-23",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-23T16:44",
-"soumissions": [
-{
-"nom": "9496-1687 Québec inc.",
-"montant": 288210.0
-},
-{
-"nom": "Construction Alben inc.",
-"montant": 292700.0
-},
-{
-"nom": "Anjalec Construction Inc.",
-"montant": 295967.0
-},
-{
-"nom": "GESTION SEPTEM INC.",
-"montant": 299700.0
-},
-{
-"nom": "Antagon construction inc.",
-"montant": 320817.73
-},
-{
-"nom": "ROLAND GRENIER CONSTRUCTION LIMITÉE",
-"montant": 327215.0
-},
-{
-"nom": "CONSTRUCTION MATTEAU INC.",
-"montant": 348368.65
-},
-{
-"nom": "Gestion Gama Construction inc.",
-"montant": 495400.0
-}
-]
-},
-"estimation": 330280,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "b7d90474-3a30-4190-a133-54a41e8657a5",
-"source": "SEAO",
-"numero": "S26-06-09-777",
-"titre": "Réfection partielle du mur rideau et de la dalle de béton – Entrée 255A",
-"organisme": "Cegep du Vieux-Montréal",
-"regions": [
-"Montréal"
-],
-"fermeture": "2026-09-23T14:00",
-"publie": "2026-08-28T16:34",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=b7d90474-3a30-4190-a133-54a41e8657a5",
-"fermeArchive": true,
-"fermeLe": "2026-09-23",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-25T09:23",
-"soumissions": [
-{
-"nom": "CORPORATION DE CONSTRUCTION GERMANO",
-"montant": 136520.0
-},
-{
-"nom": "MGB ASSOCIÉS INC.",
-"montant": 167444.0
-}
-]
-},
-"estimation": 150000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "9a521e76-7316-4201-99ae-0acf0926ece7",
-"source": "SEAO",
-"numero": "20260444AO",
-"titre": "Réhabilitation des balcons et la brique des façades à l'HSCM",
-"organisme": "Santé Québec Nord-de-l'Île-de-Montréal – Universitaire",
-"regions": [
-"Montréal"
-],
-"fermeture": "2026-09-23T11:30",
-"publie": "2026-08-10T10:31",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=9a521e76-7316-4201-99ae-0acf0926ece7",
-"fermeArchive": true,
-"fermeLe": "2026-09-23",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-24T15:35",
-"soumissions": [
-{
-"nom": "ATWILL-MORIN BÉTON INC",
-"montant": 630868.0
-},
-{
-"nom": "S.A. CONSTRUCTION INC.",
-"montant": 708369.0
-},
-{
-"nom": "CONSTRUCTION J.-G. LESSARD & FILS INC.",
-"montant": 738000.0
-},
-{
-"nom": "TRO-CHAÎNES INC.",
-"montant": 829777.0
-},
-{
-"nom": "CONSTRUCTION MACBEC INC.",
-"montant": 1027180.0
-}
-]
-},
-"estimation": 533046.78,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "4f0d52fc-8445-48c6-80e9-a2c30fbd05fe",
-"source": "SEAO",
-"numero": "2026/27-005",
-"titre": "Revitalisation de la cour - École Georges-Vanier",
-"organisme": "Centre de services scolaire de Laval.",
-"regions": [
-"Laval"
-],
-"fermeture": "2026-09-23T11:00",
-"publie": "2026-07-14T09:08",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=4f0d52fc-8445-48c6-80e9-a2c30fbd05fe",
-"fermeArchive": true,
-"fermeLe": "2026-09-23",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-23T16:19",
-"soumissions": [
-{
-"nom": "LES EXCAVATIONS SUPER INC.",
-"montant": 5345253.18
-},
-{
-"nom": "LANCO AMÉNAGEMENT INC.",
-"montant": 5489162.0
-},
-{
-"nom": "CHAREX INC.",
-"montant": 5740291.37
-},
-{
-"nom": "SALVEX INC.",
-"montant": 5789452.0
-},
-{
-"nom": "BAU-QUÉBEC LTÉE",
-"montant": 5792865.61
-},
-{
-"nom": "Gestion S Forget",
-"montant": 6413396.39
-},
-{
-"nom": "CONCEPTION PLHP INC.",
-"montant": 7203367.0
-}
-]
-},
-"estimation": 5853592.64,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "ee2b61d8-a6f4-4dd7-aff8-dd43afb84b95",
-"source": "SEAO",
-"numero": "DSA54-26-11",
-"titre": "Travaux de restauration et de sécurisation d’une sortie de secours située sur l’avenue Laurier au Centre du Plateau",
-"organisme": "Ville de Montréal - Arrondissement Le Plateau-Mont-Royal",
-"regions": [
-"Montréal"
-],
-"fermeture": "2026-09-23T10:30",
-"publie": "2026-08-13T11:01",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=ee2b61d8-a6f4-4dd7-aff8-dd43afb84b95",
-"fermeArchive": true,
-"fermeLe": "2026-09-23",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-23T10:48",
-"soumissions": [
-{
-"nom": "MGB ASSOCIÉS INC.",
-"montant": 314392.24
-},
-{
-"nom": "ROLAND GRENIER CONSTRUCTION LIMITÉE",
-"montant": 314901.58
-},
-{
-"nom": "ABRITA CONSTRUCTION INC.",
-"montant": 333105.57
-},
-{
-"nom": "CONSTRUCTION SAVCO INC.",
-"montant": 335203.86
-},
-{
-"nom": "9140-2594 QUÉBEC INC.",
-"montant": 441389.03
-}
-]
-},
-"estimation": null,
 "fourchette": null,
 "estimationVerifiee": true
 },
