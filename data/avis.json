@@ -26357,7 +26357,19 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 50,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne le démantèlement d'un bâtiment modulaire existant et la fourniture/installation d'un nouveau bâtiment préfabriqué pour l'Hôpital de Saint-Jérôme. La durée prévue du contrat est de 2 mois pour un montant estimé de 250 000 $.",
+"pointsAttention": [
+"Visite obligatoire"
+],
+"recommandation": "À vérifier",
+"mode": "Sous-traitance",
+"raison": "Le contrat concerne la construction/démantèlement d'un bâtiment, ce qui pourrait inclure des lots de maçonnerie ou de charpenterie, mais le titre et la description ne précisent pas clairement que ces métiers sont le cœur du projet.",
+"version": 3
+}
 },
 {
 "id": "792ed504-a6b4-4068-b87d-658780400ad2",
@@ -26417,7 +26429,19 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 0,
+"type": "Hors sujet",
+"resume": "L'appel d'offres concerne l'acquisition, la fourniture et l'installation d'un système de réfrigération pour une patinoire.",
+"pointsAttention": [
+"non précisé sur l'avis"
+],
+"recommandation": "No-go",
+"mode": "Aucun",
+"raison": "Le projet n'a aucun lien avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
