@@ -54711,7 +54711,53 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-11"
+"fermeLe": "2026-12-11",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-23T14:28",
+"soumissions": [
+{
+"nom": "Construction Doverco Inc",
+"montant": 3586070.25
+},
+{
+"nom": "GESTION KARMAT",
+"montant": 3725138.95
+},
+{
+"nom": "CONSTRUCTION SAVCO INC.",
+"montant": 4098015.12
+},
+{
+"nom": "2633-2312 Québec Inc Arthier",
+"montant": 4136800.5
+},
+{
+"nom": "P4 Construction",
+"montant": 4138732.68
+},
+{
+"nom": "Groupe Laverdure Construction",
+"montant": 4328327.23
+},
+{
+"nom": "JOMACO inc.",
+"montant": 4477835.15
+},
+{
+"nom": "Piché Construction / Groupe Piché Construction Inc.",
+"montant": 4522715.87
+},
+{
+"nom": "Construction Scandium Inc.",
+"montant": 4645152.92
+},
+{
+"nom": "ST-DENIS THOMPSON INC. - 2",
+"montant": 5146175.22
+}
+]
+}
 },
 {
 "id": "ec17c3bd-5875-4a91-922a-891da3fbb683",

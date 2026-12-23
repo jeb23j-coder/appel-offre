@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-23T12:46",
-"seaoLus": 293,
-"retenus": 295,
-"nouveaux": 2,
+"date": "2026-12-23T15:28",
+"seaoLus": 294,
+"retenus": 296,
+"nouveaux": 1,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -26357,7 +26357,7 @@
 "bâtiment"
 ],
 "motsOk": true,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 50,
 "type": "Hors sujet",
@@ -26429,7 +26429,7 @@
 },
 "motsTrouves": [],
 "motsOk": false,
-"nouveau": true,
+"nouveau": false,
 "analyse": {
 "pertinence": 0,
 "type": "Hors sujet",
@@ -26442,6 +26442,68 @@
 "raison": "Le projet n'a aucun lien avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
 "version": 3
 }
+},
+{
+"id": "6a338a30-eab1-4af7-8c9b-8c8c0daf4fa7",
+"numero": "AM012009",
+"titre": "Abitibi-Témiscamingue / Rouyn-Noranda - Remplacement réservoirs poste à carburant",
+"organisme": "Hydro-Québec.",
+"regions": [
+"Abitibi-Témiscamingue"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Non précisé sur l'avis",
+"estimation": null,
+"dureeMois": "8",
+"surDemande": false,
+"fermeture": "2027-02-09T14:00",
+"publie": "2026-12-23T14:20",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations",
+"72101500 - Services de maintenance et de réparation des bâtiments",
+"72121507 - Construction et entretien de réservoirs"
+],
+"description": "Objet\n : Abitibi-Témiscamingue / Rouyn-Noranda - Remplacement réservoirs poste à\n carburant\n À titre indicatif et sans engagement d'Hydro-Québec, l'ordre de grandeur\n incluant les options est : entre 100 000 $ et 500 000 $\n Demande d'information : Doit être adressée au responsable au minimum trois\n jours ouvrables avant la date et l'heure limites fixées pour la réception des\n soumissions\n Description de l'objet : Les travaux consistent principalement en la\n fourniture de la main-d'œuvre, des matériaux, des équipements, du matériel et\n des services nécessaires pour exécuter des travaux de remplacement des\n réservoirs d’essence.\n Cloutier, François\n CLOUTIER.FRANCOIS6@HYDROQUEBEC.COM\n Poste : 8013\n Vous pouvez consulter les documents liés à cet avis et soumissionner à\n partir du lien suivant :\n https://fournisseurs.hydroquebec.com/page.aspx/fr/bpm/process_manage_extranet/28284\n Hydro-Québec ne s'engage à accepter aucune des propositions reçues.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=6a338a30-eab1-4af7-8c9b-8c8c0daf4fa7",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Voir les documents d'appel d'offres",
+"lienAutreSysteme": null,
+"limite": "2027-02-09 Au plus tard 14:00 Heure légale du Québec",
+"adresseDepot": "Espace approvisionnement d'Hydro-Québec Montréal QC CAN H2L4L8",
+"ouverture": null,
+"adresseOuverture": "Espace approvisionnement d'Hydro-Québec Montréal QC CAN H2L4L8"
+},
+"conditions": [],
+"vuLe": "2026-12-23T15:27",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [],
+"motsOk": false,
+"familles": [],
+"tropCher": false
+}
+},
+"motsTrouves": [],
+"motsOk": false,
+"nouveau": true
 },
 {
 "id": "merx-3495149355",
@@ -81326,7 +81388,53 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-11"
+"fermeLe": "2026-12-11",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-23T14:28",
+"soumissions": [
+{
+"nom": "Construction Doverco Inc",
+"montant": 3586070.25
+},
+{
+"nom": "GESTION KARMAT",
+"montant": 3725138.95
+},
+{
+"nom": "CONSTRUCTION SAVCO INC.",
+"montant": 4098015.12
+},
+{
+"nom": "2633-2312 Québec Inc Arthier",
+"montant": 4136800.5
+},
+{
+"nom": "P4 Construction",
+"montant": 4138732.68
+},
+{
+"nom": "Groupe Laverdure Construction",
+"montant": 4328327.23
+},
+{
+"nom": "JOMACO inc.",
+"montant": 4477835.15
+},
+{
+"nom": "Piché Construction / Groupe Piché Construction Inc.",
+"montant": 4522715.87
+},
+{
+"nom": "Construction Scandium Inc.",
+"montant": 4645152.92
+},
+{
+"nom": "ST-DENIS THOMPSON INC. - 2",
+"montant": 5146175.22
+}
+]
+}
 },
 {
 "id": "ec17c3bd-5875-4a91-922a-891da3fbb683",
