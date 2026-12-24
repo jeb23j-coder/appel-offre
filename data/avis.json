@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-24T12:35",
+"date": "2026-12-24T15:29",
 "seaoLus": 294,
 "retenus": 296,
 "nouveaux": 0,
@@ -69186,7 +69186,49 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-03"
+"fermeLe": "2026-12-03",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-03T12:00",
+"soumissions": [
+{
+"nom": "Automatisation D2E Inc.",
+"montant": 709710.53
+},
+{
+"nom": "Systèmes Urbains Inc.",
+"montant": 752695.34
+},
+{
+"nom": "9559-0063 quebec inc",
+"montant": 848779.69
+},
+{
+"nom": "Ebacher Électrique inc.",
+"montant": 853344.75
+},
+{
+"nom": "Laurin Laurin 1991 Inc.",
+"montant": 855988.88
+},
+{
+"nom": "QUANTUM ÉLECTRIQUE INC.",
+"montant": 860817.83
+},
+{
+"nom": "Concept P.V.R. Inc.",
+"montant": 927848.25
+},
+{
+"nom": "Lambert Somec inc.",
+"montant": 1161982.45
+},
+{
+"nom": "J.N.A. LEBLANC ÉLECTRIQUE INC.",
+"montant": 1222069.28
+}
+]
+}
 },
 {
 "id": "2e2a34d7-4f1b-4079-85c4-ab40083b51c1",
