@@ -38787,7 +38787,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-02"
+"fermeLe": "2026-12-02",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-01T11:17",
+"soumissions": [
+{
+"nom": "ROLAND GRENIER CONSTRUCTION LIMITÉE",
+"montant": 2821218.01
+},
+{
+"nom": "CONSTRUCTION L. MORIN INC.",
+"montant": 3762000.0
+},
+{
+"nom": "CONSTRUCTION CHRISTIAN LÉVESQUE INC.",
+"montant": 3880325.0
+},
+{
+"nom": "Construction Serge Bergeron inc.",
+"montant": 3999060.0
+},
+{
+"nom": "Les Constructions Serbec Inc.",
+"montant": 4000000.0
+}
+]
+}
 },
 {
 "id": "af63b5c4-71ac-4f94-95e3-3bfab0a55a68",
