@@ -4112,86 +4112,6 @@
 "estimationVerifiee": true
 },
 {
-"id": "a2d49513-a274-4684-99f2-4025b72e37e4",
-"source": "SEAO",
-"numero": "13647 20260817",
-"titre": "Réserve faunique des Chic-Chocs/ Bâtiments et aménagement paysager",
-"organisme": "Société des établissements de plein air du Québec (Sépaq).",
-"regions": [
-"Gaspésie–Îles-de-la-Madeleine"
-],
-"fermeture": "2026-09-25T09:30",
-"publie": "2026-08-20T13:40",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=a2d49513-a274-4684-99f2-4025b72e37e4",
-"fermeArchive": true,
-"fermeLe": "2026-09-25",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-25T10:07",
-"soumissions": [
-{
-"nom": "Marin Construction Inc",
-"montant": 932529.0
-},
-{
-"nom": "LES CONSTRUCTIONS SCANDINAVES INC.",
-"montant": 1007000.0
-},
-{
-"nom": "CONSTRUCTION RENÉ BOUCHARD INC.",
-"montant": 1117000.0
-}
-]
-},
-"estimation": 1010990,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "6ebc45e8-5559-49da-8737-6cdafd40b0db",
-"source": "SEAO",
-"numero": "17492-2",
-"titre": "Réfection des bâtiments de traitement des eaux",
-"organisme": "Société des établissements de plein air du Québec (Sépaq).",
-"regions": [
-"Outaouais"
-],
-"fermeture": "2026-09-25T09:30",
-"publie": "2026-09-02T10:59",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=6ebc45e8-5559-49da-8737-6cdafd40b0db",
-"fermeArchive": true,
-"fermeLe": "2026-09-25",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-25T10:28",
-"soumissions": [
-{
-"nom": "Groupe H&L",
-"montant": 292669.11
-},
-{
-"nom": "Call Fred Inc ( Appelle Fred )",
-"montant": 652054.0
-},
-{
-"nom": "NORDMEC CONSTRUCTION INC.",
-"montant": 668335.0
-},
-{
-"nom": "Brébeuf mécanique de procédé inc.",
-"montant": 740585.0
-},
-{
-"nom": "D.L.S. CONSTRUCTION INC.",
-"montant": 941225.0
-}
-]
-},
-"estimation": 482000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
 "id": "22e7f986-8851-4704-ae25-0402aa953fb8",
 "numero": "7000018353",
 "titre": "Hôtel de ville - Réfection d'un bassin de toiture ",
@@ -51955,7 +51875,53 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-10"
+"fermeLe": "2026-12-10",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-14T12:05",
+"soumissions": [
+{
+"nom": "RA Léveillé Inc.",
+"montant": 5170937.39
+},
+{
+"nom": "CONSTRUCTION G.C.P. INC.",
+"montant": 5518274.98
+},
+{
+"nom": "AXE CONSTRUCTION INC.",
+"montant": 5558426.66
+},
+{
+"nom": "CONSTRUCTION CPB INC.",
+"montant": 5573873.02
+},
+{
+"nom": "Construction Richelieu",
+"montant": 5576287.5
+},
+{
+"nom": "Groupe Balex inc.",
+"montant": 5581904.03
+},
+{
+"nom": "Construction Melma Inc.",
+"montant": 5659069.5
+},
+{
+"nom": "Afcor Construction Inc.",
+"montant": 5856826.5
+},
+{
+"nom": "LE GROUPE DRUMCO CONSTRUCTION INC.",
+"montant": 5977412.28
+},
+{
+"nom": "CONSTRUCTIONS R.D.J. INC.",
+"montant": 6230286.75
+}
+]
+}
 },
 {
 "id": "d0f6c023-c10c-42cf-8b2d-c21dfccfa77c",
