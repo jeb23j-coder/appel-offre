@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-25T15:26",
+"date": "2026-12-25T18:18",
 "seaoLus": 294,
 "retenus": 296,
 "nouveaux": 0,
@@ -65834,7 +65834,29 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-02"
+"fermeLe": "2026-12-02",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-01T11:19",
+"soumissions": [
+{
+"nom": "N. & R. DUGUAY CONSTRUCTION INC.",
+"montant": 423700.0
+},
+{
+"nom": "MFT & Fils inc.",
+"montant": 516800.0
+},
+{
+"nom": "9248-7933 Québec inc. ",
+"montant": 570000.0
+},
+{
+"nom": "CONSTRUCTION COTTON INC.",
+"montant": 574400.0
+}
+]
+}
 },
 {
 "id": "87ddcfbb-6e5f-4b1f-bafc-afa1d89fa29e",
