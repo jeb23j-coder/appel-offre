@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-25T12:31",
+"date": "2026-12-25T15:26",
 "seaoLus": 294,
 "retenus": 296,
 "nouveaux": 0,
@@ -65720,7 +65720,41 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-02"
+"fermeLe": "2026-12-02",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-01T14:19",
+"soumissions": [
+{
+"nom": "9496-1687 Québec inc.",
+"montant": 838888.0
+},
+{
+"nom": "Construction Bralteck (2025) Inc.",
+"montant": 929187.0
+},
+{
+"nom": "Anjalec Construction Inc.",
+"montant": 943008.0
+},
+{
+"nom": "Construction MLSR inc.",
+"montant": 955599.04
+},
+{
+"nom": "Humaco Construction inc.",
+"montant": 959900.0
+},
+{
+"nom": "NORGEREQ LTÉE",
+"montant": 992000.0
+},
+{
+"nom": "CORPORATION DE CONSTRUCTION GERMANO",
+"montant": 1032785.0
+}
+]
+}
 },
 {
 "id": "5d2df65a-2ddf-4de1-a875-bf9014e5bca1",
