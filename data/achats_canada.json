@@ -1,6 +1,6 @@
 {
  "meta": {
-  "date": "2026-12-25T17:58",
+  "date": "2026-12-26T11:27",
   "source": "AchatsCanada (CanadaBuys), données ouvertes du gouvernement du Canada",
   "licence": "Licence du gouvernement ouvert – Canada",
   "url": "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
@@ -69,15 +69,15 @@
     "Services de systèmes de sécurité"
    ],
    "livraison": [
+    "Colombie-Britannique",
     "Ontario (sauf RCN)",
     "Canada",
-    "Colombie-Britannique",
+    "Saskatchewan",
     "Terre-Neuve-et-Labrador",
     "Nouvelle-Écosse",
     "Île-du-Prince-Édouard",
     "Région de la capitale nationale (RCN)",
     "Nouveau-Brunswick",
-    "Saskatchewan",
     "Alberta",
     "Québec (sauf RCN)",
     "Manitoba"
@@ -109,10 +109,10 @@
     "Service d'installation ou de reconfiguration de mobilier de bureau"
    ],
    "livraison": [
-    "Gaspésie–Îles-de-la-Madeleine",
-    "Gaspé",
     "Québec",
-    "Québec (sauf RCN)"
+    "Gaspé",
+    "Québec (sauf RCN)",
+    "Gaspésie–Îles-de-la-Madeleine"
    ],
    "contact": "Alexandre Parenteau · alexandre.parenteau@dec-ced.gc.ca · (438) 458-3165",
    "description": "Le présent APM est émis conformément à l’arrangement en matière d’approvisionnement (AMA) no E60PQ-120001/H de TPSGC, et il concerne un besoin des catégories suivantes définies dans l’AMA :\r\n\r\n- Catégorie Fauteuils de bureau\r\n\r\nDéveloppement économique Canada pour les régions du Québec a un besoin d’acheter des produits d’ameublement et de les faire livrer et installer à Gaspé, Québec, Gaspésie-Îles-de-la-Madeleine avant le 15 mars 2027.\r\n\r\nLe présent APM concerne un besoin devant faire l’objet d’une demande de soumissions auprès des fournisseurs généraux (titulaires d’un AMA). Toutefois, si 2 entreprises autochtones ou plus présentent une soumission, le marché est réservé dans le cadre de la SAEA (seules les entreprises autochtones qui ont présenté une soumission seraient évaluées).\r\n\r\nCe besoin ne comporte aucune exigence relative à la sécurité. Pour de plus amples renseignements, veuillez consulter le document de demande de soumissions",
@@ -171,8 +171,8 @@
    ],
    "livraison": [
     "Québec",
-    "Gaspésie–Îles-de-la-Madeleine",
     "Québec (sauf RCN)",
+    "Gaspésie–Îles-de-la-Madeleine",
     "Gaspé"
    ],
    "contact": "Alexandre Parenteau · alexandre.parenteau@dec-ced.gc.ca · (438) 458-3165",
@@ -709,8 +709,8 @@
     "Services de location et de crédit-bail de machinerie et de matériel de construction"
    ],
    "livraison": [
-    "Canada",
-    "Québec (sauf RCN)"
+    "Québec (sauf RCN)",
+    "Canada"
    ],
    "contact": "Marc-Antoine Cuerrier · marc-antoine.cuerrier@bgis.com · (343) 571-8867",
    "description": "Avis#1\r\nLes documents suivants sont publiés à titre d'information générale: \r\n\r\nPresentation: Optional Information Session \r\nNom du document: \r\nRFP BCH2026-250-01 Optional Information Session EN BCH 2026-12-07.PDF \r\n\r\nPrésentation: Session d’information facultative \r\nNom du document: \r\nDDP BCH2026-250-01 Session d’Information facultative FR MC 2026-12-07.PDF",
