@@ -47283,7 +47283,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-08"
+"fermeLe": "2026-12-08",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-08T13:39",
+"soumissions": [
+{
+"nom": "Construction Richelieu",
+"montant": 3427800.0
+},
+{
+"nom": "Groupe Balex inc.",
+"montant": 3624800.0
+},
+{
+"nom": "NORGEREQ LTÉE",
+"montant": 3795000.0
+},
+{
+"nom": "XO Construction Inc.",
+"montant": 4044650.0
+},
+{
+"nom": "Afcor Construction Inc.",
+"montant": 5245000.0
+}
+]
+}
 },
 {
 "id": "e61012a5-a87f-4662-b0a2-77e7da95fa68",
