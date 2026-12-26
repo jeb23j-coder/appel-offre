@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-25T18:18",
+"date": "2026-12-26T11:47",
 "seaoLus": 294,
 "retenus": 296,
 "nouveaux": 0,
@@ -65952,7 +65952,49 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-02"
+"fermeLe": "2026-12-02",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-01T14:35",
+"soumissions": [
+{
+"nom": "Toitures Jules Chabot  Inc",
+"montant": 267000.0
+},
+{
+"nom": "LAURENT VERREAULT INC.",
+"montant": 301950.0
+},
+{
+"nom": "SÉLECT TOITURE INC.",
+"montant": 343800.0
+},
+{
+"nom": "MULTI-TOITS M.F. INC.",
+"montant": 352750.0
+},
+{
+"nom": "TOITURE ULTRATOIT INC.",
+"montant": 377500.0
+},
+{
+"nom": "TOITURE QUÉBEC / 9201-0800 Québec inc.",
+"montant": 389600.0
+},
+{
+"nom": "9501-5640 Québec inc.",
+"montant": 421500.0
+},
+{
+"nom": "TOITURES QUATRE-SAISONS INC.",
+"montant": 432100.0
+},
+{
+"nom": "TOITURE ALPHA",
+"montant": 492000.0
+}
+]
+}
 },
 {
 "id": "78f531f0-ec76-49b5-a8bd-dc2f3cc3eef4",
