@@ -39783,7 +39783,25 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-02"
+"fermeLe": "2026-12-02",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-01T13:54",
+"soumissions": [
+{
+"nom": "EXCAVATION DOLBEAU INC.",
+"montant": 51727.25
+},
+{
+"nom": "CP CONSTRUCTION",
+"montant": 91922.51
+},
+{
+"nom": "Meunier Excavation",
+"montant": 109226.25
+}
+]
+}
 },
 {
 "id": "2a356b26-9a72-450a-a6e1-3802d3dd7daf",
