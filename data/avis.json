@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-27T12:18",
+"date": "2026-12-27T14:28",
 "seaoLus": 294,
 "retenus": 296,
 "nouveaux": 0,
@@ -75445,7 +75445,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-08"
+"fermeLe": "2026-12-08",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-08T14:16",
+"soumissions": [
+{
+"nom": "Automatisation D2E Inc.",
+"montant": 277319.7
+},
+{
+"nom": "LES ENTREPRISES GUY BEAULIEU 2009 INC.",
+"montant": 277871.58
+},
+{
+"nom": "J.N.A. LEBLANC ÉLECTRIQUE INC.",
+"montant": 296865.45
+},
+{
+"nom": "J.L. PRIEST INC.",
+"montant": 366178.28
+},
+{
+"nom": "Gilles et fils électrique",
+"montant": 399768.08
+}
+]
+}
 },
 {
 "id": "ba603dcb-b0e1-44e7-a6df-f5f7d5222e7c",
