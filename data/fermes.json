@@ -58435,7 +58435,37 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-15"
+"fermeLe": "2026-12-15",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-15T12:02",
+"soumissions": [
+{
+"nom": "CONSTRUCTIONS BÂTIMENTS QUÉBEC (BQ) INC.",
+"montant": 27007627.5
+},
+{
+"nom": "CONSTRUCTION CPB INC.",
+"montant": 27529321.52
+},
+{
+"nom": "CONSTRUCTIONS R.D.J. INC.",
+"montant": 27970198.2
+},
+{
+"nom": "MARIEVILLE CONSTRUCTION INC.",
+"montant": 28060290.79
+},
+{
+"nom": "SUTERA INC.",
+"montant": 28739909.84
+},
+{
+"nom": "PROCOVA INC.",
+"montant": 28849527.0
+}
+]
+}
 },
 {
 "id": "eb712a14-5ce5-4a9a-b6d6-076401ce8da0",
