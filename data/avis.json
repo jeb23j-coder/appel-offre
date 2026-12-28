@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-27T17:47",
+"date": "2026-12-28T16:24",
 "seaoLus": 294,
 "retenus": 296,
 "nouveaux": 0,
@@ -30577,222 +30577,6 @@
 {
 "nom": "9004-1856 QUÉBEC INC.",
 "montant": 981886.5
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "30e77a6c-01af-4825-b5ed-82acf38df5f5",
-"source": "SEAO",
-"numero": "APP-25-053-GE",
-"titre": "Travaux d'aménagement des bureaux au garage municipal de la ville de Saint-Amable",
-"organisme": "Ville de Saint-Amable",
-"regions": [
-"Montérégie"
-],
-"fermeture": "2026-09-28T15:00",
-"publie": "2026-08-14T09:53",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=30e77a6c-01af-4825-b5ed-82acf38df5f5",
-"fermeArchive": true,
-"fermeLe": "2026-09-28",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-29T09:33",
-"soumissions": [
-{
-"nom": "Construction Melma Inc.",
-"montant": 792309.97
-},
-{
-"nom": "LE GROUPE DRUMCO CONSTRUCTION INC.",
-"montant": 826532.28
-},
-{
-"nom": "CONSTRUCTIONS R.D.J. INC.",
-"montant": 828739.8
-},
-{
-"nom": "Nexa Construction inc.",
-"montant": 848624.44
-},
-{
-"nom": "Groupe KTP",
-"montant": 873577.78
-},
-{
-"nom": "ACI- PONTS ET OUVRAGES D'ART INC.",
-"montant": 931067.55
-},
-{
-"nom": "130132 CANADA INC.",
-"montant": 989364.47
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "05f99757-8699-4182-906e-cd0e0bef8c3d",
-"source": "SEAO",
-"numero": "2425-SCG-01",
-"titre": "Réfection de la toiture bassins (A-B-C)",
-"organisme": "Centre de services scolaire de Saint-Hyacinthe",
-"regions": [
-"Montérégie"
-],
-"fermeture": "2026-09-28T14:00",
-"publie": "2026-08-27T14:12",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=05f99757-8699-4182-906e-cd0e0bef8c3d",
-"fermeArchive": true,
-"fermeLe": "2026-09-28",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-29T14:35",
-"soumissions": [
-{
-"nom": "TOITURES DURATEK INC.",
-"montant": 272000.0
-},
-{
-"nom": "TOITURE ALPHA",
-"montant": 529800.0
-},
-{
-"nom": "LES COUVERTURES ST-LÉONARD INC.",
-"montant": 530900.0
-}
-]
-},
-"estimation": 381021,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "bc7d850a-f195-4a57-8d50-09f536303919",
-"source": "SEAO",
-"numero": "26-7603",
-"titre": "Modernisation de la chaufferie, retrait de la génératrice et transfert des charges du réseau d'urgence des ailes A et C vers l'agrandissement - Centre d'hébergement Domaine Saint-Dominique - CHDSD-1213-25",
-"organisme": "Santé Québec Capitale-Nationale – Universitaire",
-"regions": [
-"Capitale-Nationale"
-],
-"fermeture": "2026-09-28T14:00",
-"publie": "2026-08-27T13:59",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=bc7d850a-f195-4a57-8d50-09f536303919",
-"fermeArchive": true,
-"fermeLe": "2026-09-28",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-28T15:16",
-"soumissions": [
-{
-"nom": "LÉVESQUE & ASSOCIÉS CONSTRUCTION INC.",
-"montant": 876399.0
-},
-{
-"nom": "LES ENTREPRISES QUÉBECHAB LTÉE",
-"montant": 985280.0
-},
-{
-"nom": "GROUPE SYMACO INC.",
-"montant": 1079290.0
-}
-]
-},
-"estimation": 1007565.42,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "760aaffe-7215-41e5-a1f6-24532e1802af",
-"source": "SEAO",
-"numero": "2026-2528",
-"titre": "Travaux de démolition et de construction de la plomberie aux Travaux publics, Phase 2",
-"organisme": "Ville de Boisbriand.",
-"regions": [
-"Laurentides"
-],
-"fermeture": "2026-09-28T11:00",
-"publie": "2026-09-09T10:54",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=760aaffe-7215-41e5-a1f6-24532e1802af",
-"fermeArchive": true,
-"fermeLe": "2026-09-28",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-28T11:56",
-"soumissions": [
-{
-"nom": "CONSTRUCTION PIERRE LALANDE INC.",
-"montant": 227394.0
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "c45d801f-10b8-4a10-ab5e-d89900688963",
-"source": "SEAO",
-"numero": "2026-007",
-"titre": "Réfection des toitures ",
-"organisme": "Santé Québec des Îles",
-"regions": [
-"Gaspésie–Îles-de-la-Madeleine"
-],
-"fermeture": "2026-09-28T10:00",
-"publie": "2026-08-25T15:31",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=c45d801f-10b8-4a10-ab5e-d89900688963",
-"fermeArchive": true,
-"fermeLe": "2026-09-28",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-28T10:17",
-"soumissions": [
-{
-"nom": "TOITURE ALPHA",
-"montant": 2573000.0
-},
-{
-"nom": "CONSTRUCTIONS RDA INC.",
-"montant": 3055777.0
-}
-]
-},
-"estimation": 2000000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "f5c0a14b-267c-41b4-9e55-483403279c47",
-"source": "SEAO",
-"numero": "2026-564",
-"titre": "IMPERMÉABILISATION DES GALERIES ET RENFORT STRUCTURAL AU PAVILLON ROSAIRE-GAUTHIER /Arrondissement de Chicoutimi",
-"organisme": "Ville de Saguenay",
-"regions": [
-"Saguenay–Lac-Saint-Jean"
-],
-"fermeture": "2026-09-28T10:00",
-"publie": "2026-09-10T15:54",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=f5c0a14b-267c-41b4-9e55-483403279c47",
-"fermeArchive": true,
-"fermeLe": "2026-09-28",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-28T10:28",
-"soumissions": [
-{
-"nom": "PAUL PEDNEAULT INC.",
-"montant": 399772.51
-},
-{
-"nom": "LES CONSTRUCTIONS CR",
-"montant": 631787.63
 }
 ]
 },
@@ -79431,7 +79215,25 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-10"
+"fermeLe": "2026-12-10",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-10T15:25",
+"soumissions": [
+{
+"nom": "LAPLANTE CONSTRUCTION (2006) INC.",
+"montant": 360973.0
+},
+{
+"nom": "Nova Construction M.P. inc.",
+"montant": 387654.0
+},
+{
+"nom": "SERVICE D'EXTINCTEURS NEUFCHATEL INC. (Bon compte)",
+"montant": 489955.0
+}
+]
+}
 },
 {
 "id": "0262208b-4edb-4a8e-93da-78dcf4df569c",
