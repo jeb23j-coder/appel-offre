@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-28T19:06",
+"date": "2026-12-28T21:10",
 "seaoLus": 294,
 "retenus": 296,
 "nouveaux": 0,
@@ -65489,7 +65489,29 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-02"
+"fermeLe": "2026-12-02",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-01T17:26",
+"soumissions": [
+{
+"nom": "LÉVESQUE & ASSOCIÉS CONSTRUCTION INC.",
+"montant": 834000.0
+},
+{
+"nom": "CONSTRUCTION DURAND INC.",
+"montant": 834438.0
+},
+{
+"nom": "LES ENTREPRISES QUÉBECHAB LTÉE",
+"montant": 868132.0
+},
+{
+"nom": "LABERGE & ALLARD INC.",
+"montant": 1158000.0
+}
+]
+}
 },
 {
 "id": "9306eea0-850b-4a67-af3b-00a6af5fe792",
