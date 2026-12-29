@@ -1,9 +1,9 @@
 {
 "meta": {
-"date": "2026-12-29T13:33",
-"seaoLus": 294,
-"retenus": 296,
-"nouveaux": 0,
+"date": "2026-12-29T16:46",
+"seaoLus": 295,
+"retenus": 297,
+"nouveaux": 1,
 "portee": "Maçonnerie / briquetage et charpenterie / menuiserie · Bâtiment · Tout le Québec · max. 15 M$",
 "modele": "gemma4:e2b",
 "empreinte": "5ba1e08981"
@@ -26516,6 +26516,96 @@
 "raison": "Le projet n'a aucun lien avec les métiers de la maçonnerie, du briquetage, de la charpenterie ou de la menuiserie.",
 "version": 3
 }
+},
+{
+"id": "601dccee-42b8-4bd5-82bd-d84ba650b46b",
+"numero": "26-SQMC-086",
+"titre": "HHR-24-021 – Réfection des façades de l’Hôpital du Haut-Richelieu",
+"organisme": "Santé Québec Montérégie-Centre  ",
+"regions": [
+"Montérégie"
+],
+"typeAvis": "Avis d’appel d’offres",
+"cautionSoumission": "Lettre de garantie irrévocable, CAUTIONNEMENT : DIX (10) %\nDU MONTANT DE LA SOUMISSION\nOU \nLETTRE\nDE GARANTIE IRRÉVOCABLE :\nCINQ (5) % DU MONTANT DE LA SOUMISSION",
+"estimation": 4900000,
+"dureeMois": "12",
+"surDemande": false,
+"fermeture": "2027-02-04T11:00",
+"publie": "2026-12-29T15:35",
+"categorie": "C01 - Bâtiments",
+"unspsc": [
+"72000000 - Construction et maintenance de bâtiments ou d’installations"
+],
+"description": "ÉTABLISSEMENT : Santé Québec\nMontérégie-Centre\nINSTALLATION : Hôpital du\nHaut-Richelieu\nVILLE : Hôpital du Haut-Richelieu\n# APPEL D’OFFRES : 26-SQMC-086\nPROJET : HHR-24-021 – Réfection\ndes façades de l’Hôpital du Haut-Richelieu\nL’ORGANISME PUBLIC, le Centre Intégré de Santé\net de Services Sociaux de la Montérégie-Centre, ayant son siège au 3141\nboulevard Taschereau, bureau 220, Greenfield Park, Québec, J4V 2H2 demande des\nsoumissions pour les travaux de construction du projet mentionné en titre.\nSommaire du projet\nSanté\nQuébec Montérégie-Centre désire lancer un appel d’offres public visant la\nréalisation de travaux de construction pour la réfection des façades de\nl’Hôpital du Haut-Richelieu. Le tout tel que spécifié dans les différentes\nsections du devis administratif, descriptif, et ce dans le respect des\nrèglements municipaux, normes et lois en vigueur applicables à ce projet.\nLes personnes intéressées ne peuvent se\nprocurer les documents d’appel d’offres que par l’intermédiaire du système\nélectronique d’appel d’offres (SEAO) (https://seao.gouv.qc.ca).\nMODE D’ADJUDICATION : Prix le plus bas\nDÉLAI DE RÉALISATION DES TRAVAUX : 28 semaines excluant\nles vacances de la construction\nGARANTIE\nDE SOUMISSION :\nOUI\nTRANSMISSION\nDES SOUMISSIONS : Les soumissions peuvent être transmises par voie\nélectronique ou sur support papier (voir le détail dans les documents d’appel\nd’offres).\nRÉCEPTION\nDES SOUMISSIONS : Pour être valides et considérées, les soumissions doivent être\nadressées au gestionnaire de dossier et reçues au plus tard à la date et\nl’heure indiquées dans l’avis d’appel d’offres.\nVISITE D’INFORMATION : \nPendant la période d’appel d’offres, l’ORGANISME\nPUBLIC organisera une visite d’information à\nl’Hôpital du Haut-Richelieu, 920\nboul. du Séminaire N, St-Jean-sur-Richelieu (Qc) J3A 1B7, le 20 janvier 2027 à 10h00. Le point de rendez-aura lieu à l’intérieur, à\nl’entrée principale à proximité du poste des Agents de sécurité.\nLors\nde cette visite, ni les représentants de\nl’ORGANISME PUBLIC ni le(s) Professionnel(s) ne répondront aux questions\ndes soumissionnaires dont les\ninformations ne sont pas aux plans et devis. \nLes questions posées lors de la visite seront notées et les questions\nrépondues via addenda. Tous les\nsoumissionnaires, entrepreneurs et sous-traitants seront considérés comme\nayant visité les lieux et aucune réclamation pour manque de connaissance des\nlieux ne pourra être soumise ni acceptée.",
+"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=601dccee-42b8-4bd5-82bd-d84ba650b46b",
+"fourchette": null,
+"cautionExecution": "Non précisé sur l'avis",
+"cautionGages": null,
+"depot": {
+"mode": "Dépôt électronique sur SEAO",
+"lienAutreSysteme": null,
+"limite": "2027-02-04 Au plus tard 11:00 Heure légale du Québec",
+"adresseDepot": "2727 Boul. Taschereau, suite 303 Saint-Hubert QC CAN J4T2E6",
+"ouverture": "2027-02-04 11:00 Heure légale du Québec",
+"adresseOuverture": "2727 Boul. Taschereau, suite 303 Saint-Hubert QC CAN J4T2E6"
+},
+"conditions": [
+"Le fournisseur ne doit pas être une personne qui a participé à la réalisation du contrat portant sur ni être une entreprise contrôlée directement ou indirectement par une telle personne.",
+"L’offre doit être présentée par un fournisseur ayant un établissement au Québec ou dans un des territoires visés par les accords applicables."
+],
+"vuLe": "2026-12-29T16:44",
+"source": "SEAO",
+"visiteObligatoire": false,
+"profils": {
+"jonathan": {
+"motsTrouves": [
+"façade",
+"réfection des façades",
+"réfection"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie"
+],
+"tropCher": false
+},
+"patrick": {
+"motsTrouves": [
+"façade",
+"réfection des façades",
+"réfection",
+"construction d"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+},
+"traian": {
+"motsTrouves": [
+"façade",
+"réfection des façades",
+"réfection",
+"construction d"
+],
+"motsOk": true,
+"familles": [
+"Maçonnerie",
+"Charpenterie"
+],
+"tropCher": false
+}
+},
+"motsTrouves": [
+"construction d",
+"façade",
+"réfection",
+"réfection des façades"
+],
+"motsOk": true,
+"nouveau": true
 },
 {
 "id": "merx-3495149355",
@@ -65808,7 +65898,29 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-02"
+"fermeLe": "2026-12-02",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-02T09:09",
+"soumissions": [
+{
+"nom": "Bourget et Tremblay Construction",
+"montant": 139830.0
+},
+{
+"nom": "LOUIS FECTEAU INC.",
+"montant": 146631.0
+},
+{
+"nom": "MENUISERIE D. POULIOT INC.",
+"montant": 150800.0
+},
+{
+"nom": "GROUPE SYMACO INC.",
+"montant": 157290.0
+}
+]
+}
 },
 {
 "id": "1530734c-42ec-4563-aef1-2fdabda1b3ea",

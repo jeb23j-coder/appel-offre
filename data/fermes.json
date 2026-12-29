@@ -39119,7 +39119,29 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-02"
+"fermeLe": "2026-12-02",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-02T09:09",
+"soumissions": [
+{
+"nom": "Bourget et Tremblay Construction",
+"montant": 139830.0
+},
+{
+"nom": "LOUIS FECTEAU INC.",
+"montant": 146631.0
+},
+{
+"nom": "MENUISERIE D. POULIOT INC.",
+"montant": 150800.0
+},
+{
+"nom": "GROUPE SYMACO INC.",
+"montant": 157290.0
+}
+]
+}
 },
 {
 "id": "1530734c-42ec-4563-aef1-2fdabda1b3ea",
