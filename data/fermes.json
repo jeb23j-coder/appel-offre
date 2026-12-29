@@ -38911,7 +38911,17 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-02"
+"fermeLe": "2026-12-02",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-01T16:27",
+"soumissions": [
+{
+"nom": "ALARME PROVINCIALE INC.",
+"montant": 164455.68
+}
+]
+}
 },
 {
 "id": "c0cd2675-de09-4e5b-a572-78bc256b8db3",
