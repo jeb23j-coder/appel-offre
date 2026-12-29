@@ -26605,7 +26605,19 @@
 "réfection des façades"
 ],
 "motsOk": true,
-"nouveau": true
+"nouveau": true,
+"analyse": {
+"pertinence": 95,
+"type": "Maçonnerie",
+"resume": "L'appel d'offres concerne la réfection des façades de l'Hôpital du Haut-Richelieu. Les travaux sont prévus sur une durée de 28 semaines et le montant estimé est de 4 900 000 $.",
+"pointsAttention": [
+"Visite obligatoire"
+],
+"recommandation": "Go",
+"mode": "Sous-traitance",
+"raison": "Le cœur du projet est la réfection des façades, ce qui correspond directement aux compétences de maçonnerie et de réfection de façade recherchées.",
+"version": 3
+}
 },
 {
 "id": "merx-3495149355",
