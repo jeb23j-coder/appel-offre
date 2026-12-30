@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-29T19:06",
+"date": "2026-12-30T13:19",
 "seaoLus": 295,
 "retenus": 297,
 "nouveaux": 0,
@@ -69593,7 +69593,17 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-03"
+"fermeLe": "2026-12-03",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-04T10:04",
+"soumissions": [
+{
+"nom": "9042-5976 QUÉBEC INC.",
+"montant": 499500.0
+}
+]
+}
 },
 {
 "id": "1d5ab876-8f90-4acc-b5b9-dd2bdf6b9369",
@@ -69779,7 +69789,29 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-03"
+"fermeLe": "2026-12-03",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-04T09:55",
+"soumissions": [
+{
+"nom": "Construction PMD",
+"montant": 126449.51
+},
+{
+"nom": "9004-1856 QUÉBEC INC.",
+"montant": 189593.77
+},
+{
+"nom": "Construction Sébastien Dubé Inc.",
+"montant": 193962.82
+},
+{
+"nom": "CONSTRUCTION ALBERT INC.",
+"montant": 200625.63
+}
+]
+}
 },
 {
 "id": "66f2930f-a866-4635-b261-aa8cd8d306b1",
