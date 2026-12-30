@@ -3325,170 +3325,6 @@
 "estimationVerifiee": true
 },
 {
-"id": "cbbead25-843f-484b-8ad8-f690a799c1b8",
-"source": "SEAO",
-"numero": "AI20260901-3",
-"titre": "Entrepreneur spécialisé - Mécanique du bâtiment  - Palais de justice de Montréal – Remplacement de mur-rideau en mode de réalisation de projet intégrée (RPI)",
-"organisme": "Société québécoise des infrastructures",
-"regions": [
-"Montréal"
-],
-"fermeture": "2026-09-30T23:45",
-"publie": "2026-09-01T17:34",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=cbbead25-843f-484b-8ad8-f690a799c1b8",
-"fermeArchive": true,
-"fermeLe": "2026-09-30",
-"nouveau": false
-},
-{
-"id": "adb25b63-911d-4b1d-8510-e522865fbeb0",
-"source": "SEAO",
-"numero": "44546903",
-"titre": "Remplacement du parement et fenêtres situé au 128, Route 132 Ouest, New Richmond (Québec) G0C 2B0",
-"organisme": "SQI-Direction immobilière du Bas-Saint-Laurent et de la Gaspésie-Îles-de-la-Madeleine",
-"regions": [
-"Gaspésie–Îles-de-la-Madeleine"
-],
-"fermeture": "2026-09-30T15:00",
-"publie": "2026-08-20T10:51",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=adb25b63-911d-4b1d-8510-e522865fbeb0",
-"fermeArchive": true,
-"fermeLe": "2026-09-30",
-"nouveau": false,
-"resultats": {
-"publie": "2026-10-01T09:54",
-"soumissions": [
-{
-"nom": "LES CONSTRUCTIONS SCANDINAVES INC.",
-"montant": 275234.0
-},
-{
-"nom": "FOURNIER CONSTRUCTION (9368-0239 Québec inc.)",
-"montant": 377101.0
-},
-{
-"nom": "L.F.G. CONSTRUCTION",
-"montant": 378744.0
-},
-{
-"nom": "LES ENTREPRISES PROTEAU ET GARNEAU INC.",
-"montant": 450905.0
-}
-]
-},
-"estimation": 409195.69,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "5882304d-4255-447f-8f2e-c3b6989a3d3e",
-"source": "SEAO",
-"numero": "202600057",
-"titre": "Construction d’une école de 35 classes dans le secteur de Limoilou",
-"organisme": "Centre de services scolaires de la Capitale",
-"regions": [
-"Capitale-Nationale"
-],
-"fermeture": "2026-09-30T15:00",
-"publie": "2026-07-17T13:00",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=5882304d-4255-447f-8f2e-c3b6989a3d3e",
-"fermeArchive": true,
-"fermeLe": "2026-09-30",
-"nouveau": false
-},
-{
-"id": "f9b40c45-8ea9-4dac-b52e-e80cb7763e92",
-"source": "SEAO",
-"numero": "437-68340-2627",
-"titre": "Modification entrée électrique, École secondaire Saint-Marc, Saint-Marc des Carrières",
-"organisme": "Centre de services scolaire de Portneuf.",
-"regions": [
-"Capitale-Nationale"
-],
-"fermeture": "2026-09-30T12:45",
-"publie": "2026-08-28T10:56",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=f9b40c45-8ea9-4dac-b52e-e80cb7763e92",
-"fermeArchive": true,
-"fermeLe": "2026-09-30",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-30T15:26",
-"soumissions": [
-{
-"nom": "LES INSTALLATIONS ELECTRIQUES MONSIEUR WATT (CANADA) INC.",
-"montant": 497414.0
-},
-{
-"nom": "QUALITECK ÉLECTRIQUE INC.",
-"montant": 537400.0
-},
-{
-"nom": "ROBERT GINGRAS INC.",
-"montant": 556537.0
-},
-{
-"nom": "Construction Danoco inc.",
-"montant": 561130.0
-},
-{
-"nom": "LES ENTREPRISES QUÉBECHAB LTÉE",
-"montant": 578000.0
-},
-{
-"nom": "PAGUI INC.",
-"montant": 600335.0
-}
-]
-},
-"estimation": 700000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "45b8d30f-02c9-4112-967e-06de7d594bde",
-"source": "SEAO",
-"numero": "260700006",
-"titre": "réfection des lignes de gaz école NDL St-Jean",
-"organisme": "Centre de services scolaire des Hautes-Rivières",
-"regions": [
-"Montérégie"
-],
-"fermeture": "2026-09-30T10:00",
-"publie": "2026-09-14T14:33",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=45b8d30f-02c9-4112-967e-06de7d594bde",
-"fermeArchive": true,
-"fermeLe": "2026-09-30",
-"nouveau": false,
-"resultats": {
-"publie": "2026-09-30T11:28",
-"soumissions": [
-{
-"nom": "PLOMBERIE CARILLON INC.",
-"montant": 36994.36
-},
-{
-"nom": "LE GROUPE CENTCO INC.",
-"montant": 43115.63
-},
-{
-"nom": "Plomberie Chauffage Optimum inc.",
-"montant": 46898.3
-},
-{
-"nom": "MÉCANICACTION INC.",
-"montant": 55696.19
-},
-{
-"nom": "TUYAUTERIE EXPERT INC.",
-"montant": 67001.68
-}
-]
-},
-"estimation": 60000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
 "id": "22e7f986-8851-4704-ae25-0402aa953fb8",
 "numero": "7000018353",
 "titre": "Hôtel de ville - Réfection d'un bassin de toiture ",
@@ -44198,7 +44034,33 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-04"
+"fermeLe": "2026-12-04",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-04T15:38",
+"soumissions": [
+{
+"nom": "DENIS ET STÉPHANE GINCE INC.",
+"montant": 119.93
+},
+{
+"nom": "CONSTRUCTION L. MORIN INC.",
+"montant": 120.0
+},
+{
+"nom": "Le Groupe Ultra",
+"montant": 129.38
+},
+{
+"nom": "Groupe Renocivarc",
+"montant": 168.32
+},
+{
+"nom": "LES PEINTRES MICHEL TRÉPANIER INC.",
+"montant": 168.75
+}
+]
+}
 },
 {
 "id": "5b6ffc3b-ae98-40ba-aff6-bbe676a8d479",
@@ -47459,7 +47321,45 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-08"
+"fermeLe": "2026-12-08",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-08T18:00",
+"soumissions": [
+{
+"nom": "CONSTRUCTION CHA-RIC INC.",
+"montant": 583538.37
+},
+{
+"nom": "Constructions Envergure Inc.",
+"montant": 606000.0
+},
+{
+"nom": "Enexco inc.",
+"montant": 771827.18
+},
+{
+"nom": "Construction Danoco inc.",
+"montant": 787463.78
+},
+{
+"nom": "LIXM ENTREPRENEUR GÉNÉRAL INC.",
+"montant": 807428.03
+},
+{
+"nom": "A PLUS CONSTRUCTION INC.",
+"montant": 844776.51
+},
+{
+"nom": "CONSTRUCTION LAVIGNE &amp; BARIL INC.",
+"montant": 856706.32
+},
+{
+"nom": "CONSTRUCTION CMA",
+"montant": 973838.25
+}
+]
+}
 },
 {
 "id": "e3af4c04-f7dd-411e-8d16-296af4a6537b",
