@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-30T13:19",
+"date": "2026-12-30T16:04",
 "seaoLus": 295,
 "retenus": 297,
 "nouveaux": 0,
@@ -83360,7 +83360,25 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-15"
+"fermeLe": "2026-12-15",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-15T09:13",
+"soumissions": [
+{
+"nom": "FDF Construction",
+"montant": 2457474.0
+},
+{
+"nom": "Nortaq Construction inc.",
+"montant": 2665000.0
+},
+{
+"nom": "LES CONSTRUCTIONS HYDROSPEC INC.",
+"montant": 2681691.0
+}
+]
+}
 },
 {
 "id": "27ae60aa-dadb-4f8c-94ec-81fd0ebd55cd",
