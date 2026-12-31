@@ -1,6 +1,6 @@
 {
 "meta": {
-"date": "2026-12-30T16:04",
+"date": "2026-12-30T19:19",
 "seaoLus": 295,
 "retenus": 297,
 "nouveaux": 0,
@@ -29780,338 +29780,6 @@
 ]
 },
 "estimation": 899500,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "d6772bd4-ccf0-4d0f-a89b-46a022032246",
-"source": "SEAO",
-"numero": "26-1559",
-"titre": "Mise aux normes de la salle à peinture du garage Lebourgneuf",
-"organisme": "Réseau de transport de la Capitale.",
-"regions": [
-"Capitale-Nationale"
-],
-"fermeture": "2026-10-01T14:30",
-"publie": "2026-09-11T09:52",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=d6772bd4-ccf0-4d0f-a89b-46a022032246",
-"fermeArchive": true,
-"fermeLe": "2026-10-01",
-"nouveau": false,
-"resultats": {
-"publie": "2026-10-01T15:44",
-"soumissions": [
-{
-"nom": "CONSTRUCTION JC-7 INC.",
-"montant": 403305.86
-},
-{
-"nom": "CONSTRUCTION COUTURE & TANGUAY INC.",
-"montant": 433717.89
-},
-{
-"nom": "GROUPE SYMACO INC.",
-"montant": 461498.15
-},
-{
-"nom": "LÉVIS CONSTRUCTION INC.",
-"montant": 481655.57
-},
-{
-"nom": "Larcher Construction",
-"montant": 502440.75
-},
-{
-"nom": "MENUISERIE D. POULIOT INC.",
-"montant": 504510.3
-},
-{
-"nom": "ACTION ESTIMATION INC.",
-"montant": 535668.53
-},
-{
-"nom": "LOUIS FECTEAU INC.",
-"montant": 600572.95
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "58cc7fb5-fc64-4607-b333-eba633b44f9e",
-"source": "SEAO",
-"numero": "2026-07-520-P-CVCEC-NA2",
-"titre": "Construction d'un nouvel atelier- Phase 1",
-"organisme": "Commission scolaire New Frontiers.",
-"regions": [
-"Montérégie"
-],
-"fermeture": "2026-10-01T14:00",
-"publie": "2026-09-09T12:21",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=58cc7fb5-fc64-4607-b333-eba633b44f9e",
-"fermeArchive": true,
-"fermeLe": "2026-10-01",
-"nouveau": false,
-"resultats": {
-"publie": "2026-10-06T11:27",
-"soumissions": [
-{
-"nom": "LES CONSTRUCTIONS GMP INC.",
-"montant": 1006135.0
-},
-{
-"nom": "LES CONSTRUCTIONS B. MARTEL INC.",
-"montant": 1011785.0
-},
-{
-"nom": "IMMOBILIER BELMON INC.",
-"montant": 1024836.0
-},
-{
-"nom": "LES RÉNOVATIONS MONTPLAISIR INC.",
-"montant": 1107111.0
-},
-{
-"nom": "CONSTRUCTION G.C.P. INC.",
-"montant": 1240793.68
-}
-]
-},
-"estimation": 800000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "773fb650-a35e-4f11-b496-3fc929312dc8",
-"source": "SEAO",
-"numero": "202600113",
-"titre": "Réfection des bassins de toiture A-19, A-20, A-21 et A-22",
-"organisme": "Centre de services scolaires de la Capitale",
-"regions": [
-"Capitale-Nationale"
-],
-"fermeture": "2026-10-01T14:00",
-"publie": "2026-09-08T14:39",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=773fb650-a35e-4f11-b496-3fc929312dc8",
-"fermeArchive": true,
-"fermeLe": "2026-10-01",
-"nouveau": false,
-"resultats": {
-"publie": "2026-10-01T14:27",
-"soumissions": [
-{
-"nom": "SÉLECT TOITURE INC.",
-"montant": 476750.0
-},
-{
-"nom": "TOITURES QUATRE-SAISONS INC.",
-"montant": 769600.0
-},
-{
-"nom": "TOITURE BENOIT TREMBLAY INC",
-"montant": 794000.0
-},
-{
-"nom": "MULTI-TOITS M.F. INC.",
-"montant": 878000.0
-},
-{
-"nom": "TOITURE QUÉBEC / 9201-0800 Québec inc.",
-"montant": 925600.0
-},
-{
-"nom": "LES CONSTRUCTIONS A. CARRIER INC.",
-"montant": 967769.0
-},
-{
-"nom": "Toitures Jules Chabot  Inc",
-"montant": 1420000.0
-}
-]
-},
-"estimation": 550000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "5cf12433-1769-427a-9268-2a8dcb7f4c33",
-"source": "SEAO",
-"numero": "2026SP238",
-"titre": " Réaménagement des vestiaires - Chalet Bisson et Chalet Manoir des Trembles",
-"organisme": "Ville de Gatineau.",
-"regions": [
-"Outaouais"
-],
-"fermeture": "2026-10-01T14:00",
-"publie": "2026-08-06T13:04",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=5cf12433-1769-427a-9268-2a8dcb7f4c33",
-"fermeArchive": true,
-"fermeLe": "2026-10-01",
-"nouveau": false,
-"resultats": {
-"publie": "2026-10-01T14:31",
-"soumissions": [
-{
-"nom": "D.L.S. CONSTRUCTION INC.",
-"montant": 1068462.68
-},
-{
-"nom": "LALONDE CANTIN CONSTRUCTION & ASSOCIÉS CANADA INC.",
-"montant": 1071222.08
-},
-{
-"nom": "6739741 CANADA INC.",
-"montant": 1181879.76
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "8e581199-39db-4940-b0bf-6a1cf716fa6e",
-"source": "SEAO",
-"numero": "621252301 Travaux",
-"titre": "La Concorde (Senneterre) - Réfection bassins de toiture",
-"organisme": "CENTRE DE SERVICES SCOLAIRE DE L’OR-ET-DES-BOIS",
-"regions": [
-"Abitibi-Témiscamingue"
-],
-"fermeture": "2026-10-01T14:00",
-"publie": "2026-09-04T10:04",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=8e581199-39db-4940-b0bf-6a1cf716fa6e",
-"fermeArchive": true,
-"fermeLe": "2026-10-01",
-"nouveau": false,
-"resultats": {
-"publie": "2026-10-01T15:41",
-"soumissions": [
-{
-"nom": "LES TOITURES RAYMOND ET ASSOCIÉS INC.",
-"montant": 116475.0
-},
-{
-"nom": "CONSTRUCTION TREM-NOR INC.",
-"montant": 265500.0
-},
-{
-"nom": "TOITURE ALPHA",
-"montant": 297157.88
-}
-]
-},
-"estimation": 600000,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "87a5c326-b76f-4b4d-8b91-e2bb73af11e2",
-"source": "SEAO",
-"numero": "24-3113-161.L-ASME",
-"titre": "RÉNOVATION ET PÉRENNITÉ – 161 AVENUE LOISEL, PASPÉBIAC",
-"organisme": "Office d'Habitation Baie des Chaleurs",
-"regions": [
-"Gaspésie–Îles-de-la-Madeleine"
-],
-"fermeture": "2026-10-01T11:00",
-"publie": "2026-09-02T22:38",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=87a5c326-b76f-4b4d-8b91-e2bb73af11e2",
-"fermeArchive": true,
-"fermeLe": "2026-10-01",
-"nouveau": false,
-"resultats": {
-"publie": "2026-10-02T11:09",
-"soumissions": [
-{
-"nom": "LES CONSTRUCTIONS SCANDINAVES INC.",
-"montant": 2254000.0
-},
-{
-"nom": "N. & R. DUGUAY CONSTRUCTION INC.",
-"montant": 2457092.09
-},
-{
-"nom": "MFT & Fils inc.",
-"montant": 2788599.26
-}
-]
-},
-"estimation": null,
-"fourchette": null,
-"estimationVerifiee": true
-},
-{
-"id": "e5296845-7c18-4ba1-985d-3abce165d3ce",
-"source": "SEAO",
-"numero": "DOS-3797",
-"titre": "Travaux de réparation de béton de petites et moyennes envergures",
-"organisme": "Ville de Laval",
-"regions": [
-"Laval"
-],
-"fermeture": "2026-10-01T10:30",
-"publie": "2026-08-31T08:51",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=e5296845-7c18-4ba1-985d-3abce165d3ce",
-"fermeArchive": true,
-"fermeLe": "2026-10-01",
-"nouveau": false
-},
-{
-"id": "66a80afc-4def-42bf-a6e5-2c2af9de9c4a",
-"source": "SEAO",
-"numero": "DDG 2026-07",
-"titre": "Travaux de Remplacement des génératrices du centre récréatif et du garage municipal",
-"organisme": "Ville de Montréal-Est",
-"regions": [
-"Montréal"
-],
-"fermeture": "2026-10-01T10:00",
-"publie": "2026-09-01T09:41",
-"lien": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=66a80afc-4def-42bf-a6e5-2c2af9de9c4a",
-"fermeArchive": true,
-"fermeLe": "2026-10-01",
-"nouveau": false,
-"resultats": {
-"publie": "2026-10-01T11:26",
-"soumissions": [
-{
-"nom": "LA CIE LOOMEX ÉLECTRIQUE LTÉE",
-"montant": 1445481.76
-},
-{
-"nom": "J.N.A. LEBLANC ÉLECTRIQUE INC.",
-"montant": 1554018.2
-},
-{
-"nom": "Laurin Laurin 1991 Inc.",
-"montant": 1591956.5
-},
-{
-"nom": "Astral électrique ",
-"montant": 1647591.75
-},
-{
-"nom": "QUANTUM ÉLECTRIQUE INC.",
-"montant": 1704051.37
-},
-{
-"nom": "ÉLECTRICITÉ KINGSTON INC.",
-"montant": 1855975.89
-},
-{
-"nom": "J.Y. MOREAU ÉLECTRIQUE INC.",
-"montant": 1882259.39
-},
-{
-"nom": "LAVYTECH ELECTRIQUE INC.",
-"montant": 2011775.06
-}
-]
-},
-"estimation": null,
 "fourchette": null,
 "estimationVerifiee": true
 },
@@ -68764,7 +68432,41 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-03"
+"fermeLe": "2026-12-03",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-03T11:16",
+"soumissions": [
+{
+"nom": "LE GROUPE CENTCO INC.",
+"montant": 326529.0
+},
+{
+"nom": "NÉVÉ RÉFRIGÉRATION INC.",
+"montant": 348604.2
+},
+{
+"nom": "9374-2377 Québec inc.",
+"montant": 354123.0
+},
+{
+"nom": "VENTILATION MANIC INC.",
+"montant": 389230.62
+},
+{
+"nom": "Tuyauterie Expert inc",
+"montant": 434835.45
+},
+{
+"nom": "MÉCANICACTION INC.",
+"montant": 456843.96
+},
+{
+"nom": "GILCA INC.",
+"montant": 541969.93
+}
+]
+}
 },
 {
 "id": "ef794f0e-c43a-4956-9574-a4fd3c481bc1",
