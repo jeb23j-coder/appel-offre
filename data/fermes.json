@@ -45677,7 +45677,17 @@
 "version": 3
 },
 "fermeArchive": true,
-"fermeLe": "2026-12-07"
+"fermeLe": "2026-12-07",
+"estimationVerifiee": true,
+"resultats": {
+"publie": "2026-12-07T12:52",
+"soumissions": [
+{
+"nom": "INDUSCO ISOLATION INC.",
+"montant": 821863.41
+}
+]
+}
 },
 {
 "id": "0e4b3f65-dfd3-42e1-a289-3e0e6fd242a5",
